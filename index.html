@@ -190,6 +190,49 @@ tr:hover td{background:var(--sur2)}
 .q-exp.show{display:block}
 /* Read time */
 .rtime{font-size:.75rem;color:var(--txm);margin-bottom:1.25rem;display:flex;align-items:center;gap:.35rem}
+/* XP system */
+.xp-wrap{display:flex;align-items:center;gap:.4rem;font-size:.7rem;color:var(--txm);background:var(--sur2);padding:.25rem .6rem;border-radius:20px;border:1px solid var(--bd)}
+.xp-track{width:55px;height:5px;background:var(--bd);border-radius:3px;overflow:hidden}
+.xp-fill{height:100%;width:0;background:linear-gradient(90deg,#f59e0b,#ef4444);border-radius:3px;transition:width .4s}
+.xp-lbl{font-weight:700;color:#f59e0b;white-space:nowrap}
+/* Streak */
+.streak-wrap{display:flex;align-items:center;gap:.3rem;font-size:.75rem;font-weight:700;color:#f59e0b;background:#fef3c711;border:1px solid #fcd34d55;padding:.25rem .6rem;border-radius:20px;white-space:nowrap}
+/* Font size controls */
+.fs-wrap{display:flex;align-items:center;gap:.2rem}
+.fs-btn{background:var(--sur2);border:1px solid var(--bd);border-radius:4px;color:var(--txm);cursor:pointer;padding:.15rem .45rem;font-size:.75rem;line-height:1.5;transition:.15s}
+.fs-btn:hover{border-color:var(--p);color:var(--p)}
+/* Badges */
+.badges-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:.75rem;margin-top:1rem}
+.badge-card{border:2px solid var(--bd);border-radius:var(--r);padding:1rem .75rem;text-align:center;background:var(--sur2);transition:.2s}
+.badge-card.earned{border-color:#f59e0b;background:#fef3c711;box-shadow:0 0 14px #fcd34d33}
+.badge-card.locked{opacity:.4;filter:grayscale(1)}
+.badge-ico{font-size:2rem;display:block;margin-bottom:.4rem}
+.badge-name{font-size:.8rem;font-weight:700;margin-bottom:.2rem;color:var(--tx)}
+.badge-desc{font-size:.7rem;color:var(--txm)}
+/* Certificate */
+.cert-wrap{text-align:center}
+.cert-name-row{display:flex;gap:.5rem;max-width:420px;margin:1rem auto}
+.cert-name-row input{flex:1;padding:.5rem .75rem;border:1px solid var(--bd);border-radius:var(--r);background:var(--sur2);color:var(--tx);font-size:.88rem;outline:none;transition:.2s border-color}
+.cert-name-row input:focus{border-color:var(--p)}
+/* Bookmark */
+.bm-btn{background:none;border:none;cursor:pointer;font-size:1.15rem;color:var(--txm);transition:.15s;padding:.1rem .25rem;line-height:1;vertical-align:middle}
+.bm-btn:hover,.bm-btn.bookmarked{color:#f59e0b}
+/* Leaderboard */
+.lb-row{display:flex;align-items:center;gap:.75rem;padding:.6rem .75rem;border-radius:var(--r);margin-bottom:.4rem;background:var(--sur2);font-size:.88rem}
+.lb-rank{font-weight:800;min-width:28px;font-size:1rem}
+.lb-name{flex:1;font-weight:600}
+.lb-xp{font-weight:700;color:#f59e0b}
+/* Quiz score */
+.quiz-score{margin-top:.75rem;padding:.55rem .9rem;border-radius:var(--r);font-size:.85rem;font-weight:600;text-align:center;animation:slin .3s ease}
+.quiz-score.perfect{background:#d1fae5;color:#065f46}
+.quiz-score.good{background:#fef3c7;color:#92400e}
+.quiz-score.retry{background:#fef2f2;color:#991b1b}
+[data-theme=dark] .quiz-score.perfect{background:#064e3b44;color:#6ee7b7}
+[data-theme=dark] .quiz-score.good{background:#78350f44;color:#fcd34d}
+[data-theme=dark] .quiz-score.retry{background:#7f1d1d44;color:#fca5a5}
+/* Page fade transition */
+#content{transition:opacity .18s ease}
+#content.fading{opacity:0}
 </style>
 
 </style>
@@ -206,12 +249,25 @@ tr:hover td{background:var(--sur2)}
     <div class="sres" id="srchRes"></div>
   </div>
   <div class="hdr-acts">
+    <div class="streak-wrap" id="streakBadge" title="Daily streak">&#128293; 0 days</div>
+    <div class="xp-wrap" title="Experience points">
+      <span class="xp-lbl" id="xpLbl">Lv.1</span>
+      <div class="xp-track"><div class="xp-fill" id="xpFill"></div></div>
+    </div>
     <div class="pbadge">Progress&nbsp;<b id="hdrPct">0%</b></div>
+    <div class="fs-wrap">
+      <button class="fs-btn" onclick="changeFontSize(-1)" title="Decrease font">A-</button>
+      <button class="fs-btn" onclick="changeFontSize(1)" title="Increase font">A+</button>
+    </div>
+    <button class="ibtn" onclick="showBookmarks()" title="Bookmarks">&#128278;</button>
+    <button class="ibtn" onclick="openModal('badgesModal')" title="Badges">&#127942;</button>
     <button class="ibtn" onclick="openModal('glosModal')" title="Glossary">&#128214;</button>
     <button class="ibtn" onclick="openModal('csModal')" title="Cheat Sheet">&#9000;</button>
     <button class="ibtn" onclick="openModal('tsModal')" title="Troubleshooting">&#128295;</button>
+    <button class="ibtn" onclick="openModal('certModal')" title="Certificate">&#127891;</button>
+    <button class="ibtn" onclick="openModal('lbModal')" title="Leaderboard">&#127942;</button>
     <button class="ibtn" id="thBtn" onclick="toggleTheme()" title="Toggle theme">&#127769;</button>
-    <button class="ibtn" onclick="resetProgress()" title="Reset progress" style="font-size:.75rem;width:auto;padding:0 .6rem;gap:.25rem">&#128473; Reset</button>
+    <button class="ibtn" onclick="resetProgress()" title="Reset progress" style="font-size:.75rem;width:auto;padding:0 .6rem">&#128473;</button>
   </div>
 </header>
 
@@ -240,6 +296,47 @@ tr:hover td{background:var(--sur2)}
   <div class="modal">
     <div class="m-hdr"><h2 class="m-title">&#128295; Troubleshooting Guide</h2><button class="m-cls" onclick="closeModal('tsModal')">&#215;</button></div>
     <div id="tsContent"></div>
+  </div>
+</div>
+<!-- Badges Modal -->
+<div class="moverlay" id="badgesModal" onclick="if(event.target===this)closeModal('badgesModal')">
+  <div class="modal">
+    <div class="m-hdr"><h2 class="m-title">&#127942; Badges</h2><button class="m-cls" onclick="closeModal('badgesModal')">&#215;</button></div>
+    <p style="font-size:.85rem;color:var(--txm);margin-bottom:.5rem">Earn badges by completing lessons, quizzes, and streaks.</p>
+    <div class="badges-grid" id="badgesGrid"></div>
+  </div>
+</div>
+<!-- Certificate Modal -->
+<div class="moverlay" id="certModal" onclick="if(event.target===this)closeModal('certModal')">
+  <div class="modal">
+    <div class="m-hdr"><h2 class="m-title">&#127891; Certificate</h2><button class="m-cls" onclick="closeModal('certModal')">&#215;</button></div>
+    <div class="cert-wrap">
+      <p style="font-size:.88rem;color:var(--txm);margin-bottom:.5rem">Enter your name to generate your certificate.</p>
+      <div class="cert-name-row">
+        <input type="text" id="certName" placeholder="Your full name" maxlength="40">
+        <button class="btn btn-p" onclick="generateCertificate()">&#9999; Generate</button>
+      </div>
+      <canvas id="certCanvas" style="max-width:100%;border-radius:var(--r);margin:.75rem 0;display:none"></canvas>
+      <button class="btn btn-ok" id="certDlBtn" onclick="downloadCertificate()" style="display:none">&#8595; Download PNG</button>
+    </div>
+  </div>
+</div>
+<!-- Leaderboard Modal -->
+<div class="moverlay" id="lbModal" onclick="if(event.target===this)closeModal('lbModal')">
+  <div class="modal">
+    <div class="m-hdr"><h2 class="m-title">&#127942; Leaderboard</h2><button class="m-cls" onclick="closeModal('lbModal')">&#215;</button></div>
+    <div style="display:flex;gap:.5rem;margin-bottom:1rem">
+      <input type="text" id="lbNameIn" placeholder="Your name" maxlength="30" style="flex:1;padding:.5rem .75rem;border:1px solid var(--bd);border-radius:var(--r);background:var(--sur2);color:var(--tx);font-size:.85rem;outline:none">
+      <button class="btn btn-p" onclick="addToLeaderboard()">Add me</button>
+    </div>
+    <div id="lbList"></div>
+  </div>
+</div>
+<!-- Bookmarks Modal -->
+<div class="moverlay" id="bmModal" onclick="if(event.target===this)closeModal('bmModal')">
+  <div class="modal">
+    <div class="m-hdr"><h2 class="m-title">&#128278; Bookmarks</h2><button class="m-cls" onclick="closeModal('bmModal')">&#215;</button></div>
+    <div id="bmList"></div>
   </div>
 </div>
 <div class="tc" id="tc"></div>
@@ -1026,6 +1123,66 @@ var MODULES = [
  ]
 }
 
+,
+{id:'real-world', icon:'&#127758;', title:'Real World Workflows', desc:'CI/CD, code reviews, refactoring, and team workflows',
+ lessons:[
+  {id:'rw-cicd', title:'Claude Code in CI/CD Pipelines', tags:'CI CD pipeline github actions automation test deploy headless',
+   goal:'Learn how to run Claude Code headlessly inside CI/CD pipelines for automated code review and fixes',
+   content: function() { return [
+    '<h2>Running Claude Code Non-Interactively</h2>',
+    '<p>Claude Code can run in <strong>headless mode</strong> inside automated pipelines &mdash; no terminal, no interaction.</p>',
+    cb('bash','# Basic headless usage\nclaude --print "Review this diff for bugs" < diff.txt\n\n# With a specific task\nclaude --print "Fix all TypeScript errors" --allowedTools Edit,Read\n\n# Pipe output to a file\nclaude --print "Generate tests for src/auth.ts" > tests/auth.test.ts','Headless Mode'),
+    '<h2>GitHub Actions Example</h2>',
+    cb('yaml','name: AI Code Review\non: [pull_request]\njobs:\n  review:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v3\n      - name: Run Claude Review\n        env:\n          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}\n        run: |\n          claude --print "Review this PR for bugs and style issues" \\\n            --allowedTools Read,Glob','CI/CD Pipeline'),
+    '<h2>Key Flags for Automation</h2>',
+    tbl(['Flag','Purpose'],
+      [['<code>--print</code>','Output response to stdout instead of interactive mode'],
+       ['<code>--allowedTools</code>','Whitelist only specific tools for safety'],
+       ['<code>--model</code>','Choose the model (default: claude-sonnet-4-6)'],
+       ['<code>--maxTokens</code>','Limit response size for cost control']]),
+    quizBlock([
+      {q:'Which flag makes Claude Code run non-interactively in a pipeline?',opts:['--silent','--print','--batch','--ci'],ans:1,exp:'--print outputs the result to stdout and exits without interactive prompts.'},
+      {q:'What environment variable must be set for Claude Code in CI?',opts:['CLAUDE_KEY','API_KEY','ANTHROPIC_API_KEY','CC_TOKEN'],ans:2,exp:'ANTHROPIC_API_KEY is required for Claude Code to authenticate with the Anthropic API.'}
+    ])
+   ].join(''); }
+  },
+  {id:'rw-review', title:'AI-Powered Code Reviews', tags:'code review pull request PR diff feedback quality',
+   goal:'Use Claude Code to review pull requests and get structured feedback on code quality',
+   content: function() { return [
+    '<h2>Reviewing a Pull Request</h2>',
+    '<p>Claude Code excels at structured code review. Give it context about what to look for.</p>',
+    cb('bash','# Review staged changes\ngit diff --staged | claude --print "Review this for: bugs, security issues, missing tests, and style"\n\n# Review a specific file\nclaude "Review src/auth.ts for security vulnerabilities"\n\n# Compare branches\ngit diff main...feature/login | claude --print "What are the risks in this change?"','Code Review Commands'),
+    '<h2>Writing a Review Prompt</h2>',
+    '<p>Structure your review requests for best results:</p>',
+    cb('text','Review this code and check for:\n1. Logic bugs or edge cases\n2. Security vulnerabilities (SQL injection, XSS, auth bypass)\n3. Missing error handling\n4. Performance issues\n5. Test coverage gaps\n6. Style / naming inconsistencies\n\nReturn findings as: [CRITICAL] [WARNING] [SUGGESTION]','Structured Review Prompt'),
+    '<h2>Auto-fix Mode</h2>',
+    cb('bash','# Ask Claude to fix what it finds\nclaude "Review and fix all issues in src/utils.ts"\n\n# Review then confirm before fixing\nclaude "List every bug in this file, then ask me which ones to fix"','Auto-fix'),
+    quizBlock([
+      {q:'Best way to get Claude to review a specific PR diff?',opts:['Copy-paste the code','git diff | claude --print "review"','Open a new session','Use the GUI'],ans:1,exp:'Piping git diff output to claude --print gives Claude the exact changes to review.'},
+      {q:'What prefix makes a review finding most urgent?',opts:['[NOTE]','[TODO]','[CRITICAL]','[FYI]'],ans:2,exp:'[CRITICAL] signals something that must be fixed before merging.'}
+    ])
+   ].join(''); }
+  },
+  {id:'rw-refactor', title:'Large-Scale Refactoring', tags:'refactor rename extract method refactoring large codebase',
+   goal:'Apply Claude Code to safely refactor large codebases with multi-file edits and verification',
+   content: function() { return [
+    '<h2>Refactoring Strategy with Claude Code</h2>',
+    '<p>Large refactors need a plan. Use Claude Code&rsquo;s multi-step abilities.</p>',
+    cb('bash','# Step 1: Understand the scope\nclaude "Find all usages of the User class across the codebase"\n\n# Step 2: Plan the refactor\nclaude "I want to rename User to Account. What files need to change?"\n\n# Step 3: Execute with verification\nclaude "Rename User to Account in all files. After each file, run: npx tsc --noEmit"','Refactor in Steps'),
+    '<h2>Safe Refactoring Patterns</h2>',
+    '<ul><li><strong>One file at a time:</strong> Ask Claude to change one file and verify before the next</li><li><strong>Run tests after each step:</strong> Include test commands in your instructions</li><li><strong>Use git checkpoints:</strong> Commit working states so you can roll back</li><li><strong>Write tests first:</strong> Ask Claude to write tests before refactoring</li></ul>',
+    cb('bash','# Write tests first, then refactor\nclaude "Write tests for the current UserService, then refactor it to use the Repository pattern"\n\n# Incremental rename with git checkpoints\nclaude "Rename authMiddleware to verifyToken in auth.ts only. Then run: npm test"','Safe Patterns'),
+    '<h2>CLAUDE.md for Refactors</h2>',
+    '<p>Add a <code>REFACTOR.md</code> file (reference it in CLAUDE.md) with the target architecture so Claude always knows the goal.</p>',
+    quizBlock([
+      {q:'What is the safest way to do a large rename refactor?',opts:['Change all files at once','One file at a time with tests','Ask Claude to guess','Rename manually'],ans:1,exp:'Incremental changes with verification after each step prevents introducing new bugs.'},
+      {q:'Why write tests BEFORE refactoring?',opts:['Tests slow Claude down','Tests verify behavior is preserved after the refactor','Tests are not needed','To impress your team'],ans:1,exp:'Tests act as a safety net — they confirm the refactor did not break existing behavior.'}
+    ])
+   ].join(''); }
+  }
+ ]
+}
+
 ]; // end MODULES
 
 // â”€â”€ Glossary â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
@@ -1126,6 +1283,199 @@ window.onerror = function(msg, src, line) {
 var _codes = {};
 var currentLessonId = '';
 
+// XP / Streak / Badges / Features v2
+var xpData      = JSON.parse(localStorage.getItem('cc-xp')         || '{"total":0,"level":1}');
+var earnedBadges= JSON.parse(localStorage.getItem('cc-badges')     || '[]');
+var bookmarks   = JSON.parse(localStorage.getItem('cc-bookmarks')  || '[]');
+var leaderboard = JSON.parse(localStorage.getItem('cc-leaderboard')|| '[]');
+
+// XP
+function awardXP(amount){
+  xpData.total+=amount;
+  var nl=Math.floor(xpData.total/500)+1;
+  if(nl>xpData.level){xpData.level=nl;toast('🎉 Level up! You are now Level '+nl+'!');}
+  localStorage.setItem('cc-xp',JSON.stringify(xpData));
+  updateXPUI();
+}
+function updateXPUI(){
+  var lbl=document.getElementById('xpLbl');
+  var fill=document.getElementById('xpFill');
+  if(lbl) lbl.textContent='Lv.'+xpData.level+' · '+xpData.total+'XP';
+  if(fill) fill.style.width=((xpData.total%500)/500*100)+'%';
+}
+
+// Streak
+function initStreak(){
+  var today=new Date().toDateString();
+  var yest=new Date(Date.now()-86400000).toDateString();
+  var sd=JSON.parse(localStorage.getItem('cc-streak')||'{"count":0,"last":""}');
+  if(sd.last===today){/* same day */}
+  else if(sd.last===yest){sd.count++;}
+  else{sd.count=1;}
+  sd.last=today;
+  localStorage.setItem('cc-streak',JSON.stringify(sd));
+  var el=document.getElementById('streakBadge');
+  if(el) el.innerHTML='🔥 '+sd.count+' day'+(sd.count!==1?'s':'');
+}
+function getStreak(){
+  return JSON.parse(localStorage.getItem('cc-streak')||'{"count":0}').count;
+}
+
+// Badges
+var BADGES=[
+  {id:'first-step', ico:'🐣',name:'First Step',    desc:'Complete your first lesson',         chk:function(){return completedLessons()>=1;}},
+  {id:'quiz-5',     ico:'🧠',name:'Quiz Starter',  desc:'Answer 5 quiz questions correctly',  chk:function(){return getCorrectAnswers()>=5;}},
+  {id:'quiz-master',ico:'🧠',name:'Quiz Master',   desc:'Answer 20 quiz questions correctly', chk:function(){return getCorrectAnswers()>=20;}},
+  {id:'halfway',    ico:'🏃',name:'Halfway There', desc:'Complete 50% of all lessons',        chk:function(){return completedLessons()>=totalLessons()/2;}},
+  {id:'streak-3',   ico:'🔥',name:'Dedicated',     desc:'Maintain a 3-day streak',            chk:function(){return getStreak()>=3;}},
+  {id:'streak-7',   ico:'🔥',name:'On Fire',       desc:'Maintain a 7-day streak',            chk:function(){return getStreak()>=7;}},
+  {id:'note-taker', ico:'📝',name:'Note Taker',    desc:'Write notes on 3 lessons',           chk:function(){return getNoteCount()>=3;}},
+  {id:'bookmarker', ico:'🔖',name:'Bookmarker',    desc:'Bookmark 3 lessons',                 chk:function(){return bookmarks.length>=3;}},
+  {id:'graduate',   ico:'🎓',name:'Graduate',      desc:'Complete every lesson in the course',chk:function(){return completedLessons()>=totalLessons();}}
+];
+function checkBadges(){
+  var newOnes=[];
+  BADGES.forEach(function(b){
+    if(earnedBadges.indexOf(b.id)<0 && b.chk()){earnedBadges.push(b.id);newOnes.push(b);}
+  });
+  if(newOnes.length){
+    localStorage.setItem('cc-badges',JSON.stringify(earnedBadges));
+    newOnes.forEach(function(b,i){setTimeout(function(){badgeToast(b);},i*1200);});
+    renderBadgesGrid();
+  }
+}
+function badgeToast(b){
+  var tc=document.getElementById('tc');
+  var t=document.createElement('div');
+  t.className='toast';
+  t.innerHTML=b.ico+' <strong>Badge: '+b.name+'</strong><br><span style="font-size:.78rem;color:var(--txm)">'+b.desc+'</span>';
+  tc.appendChild(t);
+  setTimeout(function(){t.style.opacity='0';t.style.transition='opacity .3s';setTimeout(function(){t.remove();},300);},4000);
+}
+function renderBadgesGrid(){
+  var grid=document.getElementById('badgesGrid');if(!grid)return;
+  grid.innerHTML=BADGES.map(function(b){
+    var earned=earnedBadges.indexOf(b.id)>=0;
+    return '<div class="badge-card '+(earned?'earned':'locked')+'">'+'<span class="badge-ico">'+b.ico+'</span>'+'<div class="badge-name">'+b.name+'</div>'+'<div class="badge-desc">'+b.desc+'</div>'+(earned?'<div style="font-size:.7rem;color:#f59e0b;margin-top:.3rem">✓ Earned</div>':'')+'</div>';
+  }).join('');
+}
+function getCorrectAnswers(){
+  var state=JSON.parse(localStorage.getItem('cc-quiz')||'{}');var n=0;
+  Object.keys(state).forEach(function(k){var ls=state[k];Object.keys(ls).forEach(function(qi){if(ls[qi].ok)n++;});});
+  return n;
+}
+function getNoteCount(){
+  var n=0;for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&k.startsWith('cc-note-')&&(localStorage.getItem(k)||'').trim())n++;}return n;
+}
+
+// Font size
+function changeFontSize(d){
+  var cur=parseInt(localStorage.getItem('cc-fontsize')||'16');
+  var nxt=Math.max(13,Math.min(22,cur+d));
+  document.body.style.fontSize=nxt+'px';
+  localStorage.setItem('cc-fontsize',nxt);
+}
+(function(){var fs=localStorage.getItem('cc-fontsize');if(fs)document.body.style.fontSize=fs+'px';})();
+
+// Quiz score
+function checkQuizScore(qItem){
+  var quiz=qItem.closest('.quiz');if(!quiz)return;
+  var items=quiz.querySelectorAll('.q-item');
+  var allDone=items.length&&Array.from(items).every(function(it){return it.querySelector('.q-opt.disabled');});
+  if(!allDone)return;
+  var correct=Array.from(items).filter(function(it){return !it.querySelector('.q-opt.wrong');}).length;
+  var pct=Math.round(correct/items.length*100);
+  var cls=pct===100?'perfect':pct>=60?'good':'retry';
+  var msg=pct===100?'🏆 Perfect! '+correct+'/'+items.length+' correct':pct>=60?'👍 '+correct+'/'+items.length+' correct — good job!':'💪 '+correct+'/'+items.length+' — review and try again';
+  var sc=quiz.querySelector('.quiz-score');
+  if(!sc){sc=document.createElement('div');quiz.appendChild(sc);}
+  sc.className='quiz-score '+cls;sc.innerHTML=msg;
+  awardXP(pct===100?20:5);checkBadges();
+}
+
+// Page fade
+function fadeNav(fn){
+  var el=document.getElementById('content');
+  if(!el){fn();return;}
+  el.classList.add('fading');
+  setTimeout(function(){fn();setTimeout(function(){el.classList.remove('fading');},30);},180);
+}
+
+// Bookmarks
+function toggleBookmark(lesId,modId){
+  var idx=bookmarks.findIndex(function(b){return b.lesId===lesId;});
+  if(idx>=0){bookmarks.splice(idx,1);toast('Bookmark removed');}
+  else{bookmarks.push({lesId:lesId,modId:modId});toast('🔖 Lesson bookmarked! +5 XP');awardXP(5);}
+  localStorage.setItem('cc-bookmarks',JSON.stringify(bookmarks));
+  var btn=document.getElementById('bmBtn');
+  if(btn){var bm=bookmarks.some(function(b){return b.lesId===lesId;});btn.classList.toggle('bookmarked',bm);btn.innerHTML=bm?'🔖':'🏟';}
+  checkBadges();
+}
+function showBookmarks(){
+  if(!bookmarks.length){toast('No bookmarks yet — bookmark a lesson first.');return;}
+  var list=bookmarks.map(function(b){
+    var mod=MODULES.find(function(m){return m.id===b.modId;});
+    var les=mod&&mod.lessons.find(function(l){return l.id===b.lesId;});
+    if(!les)return '';
+    return '<div class="lb-row" style="cursor:pointer" onclick="fadeNav(function(){navTo(\''+b.modId+'\',\''+b.lesId+'\');closeModal(\'bmModal\');})">'+
+      '<span style="font-size:1.1rem">'+mod.icon+'</span>'+
+      '<span style="flex:1"><strong>'+les.title+'</strong><br><span style="font-size:.75rem;color:var(--txm)">'+mod.title+'</span></span>'+
+      '<button onclick="event.stopPropagation();toggleBookmark(\''+b.lesId+'\',\''+b.modId+'\')" style="background:none;border:none;cursor:pointer;color:var(--err);font-size:.85rem;padding:.2rem .4rem">×</button></div>';
+  }).join('');
+  document.getElementById('bmList').innerHTML=list;
+  openModal('bmModal');
+}
+
+// Certificate
+function generateCertificate(){
+  var name=(document.getElementById('certName').value.trim())||'Claude Code Learner';
+  var canvas=document.getElementById('certCanvas');
+  canvas.style.display='block';canvas.width=800;canvas.height=560;
+  var ctx=canvas.getContext('2d');
+  var g=ctx.createLinearGradient(0,0,800,560);
+  g.addColorStop(0,'#1e3a8a');g.addColorStop(1,'#7c3aed');
+  ctx.fillStyle=g;ctx.fillRect(0,0,800,560);
+  ctx.strokeStyle='#fbbf24';ctx.lineWidth=8;ctx.strokeRect(20,20,760,520);
+  ctx.lineWidth=2;ctx.strokeRect(32,32,736,496);
+  ctx.textAlign='center';
+  ctx.fillStyle='#fbbf24';ctx.font='bold 34px Georgia,serif';ctx.fillText('⚡ Claude Code Expert',400,100);
+  ctx.fillStyle='#e2e8f0';ctx.font='17px Georgia,serif';ctx.fillText('Certificate of Completion',400,140);
+  ctx.fillStyle='#93c5fd';ctx.font='15px sans-serif';ctx.fillText('This certifies that',400,205);
+  ctx.fillStyle='#ffffff';ctx.font='bold 44px Georgia,serif';ctx.fillText(name,400,268);
+  var w=ctx.measureText(name).width;ctx.strokeStyle='#fbbf24';ctx.lineWidth=2;
+  ctx.beginPath();ctx.moveTo(400-w/2,282);ctx.lineTo(400+w/2,282);ctx.stroke();
+  ctx.fillStyle='#93c5fd';ctx.font='15px sans-serif';ctx.fillText('has successfully completed the',400,320);
+  ctx.fillStyle='#ffffff';ctx.font='bold 20px sans-serif';ctx.fillText('Claude Code Expert Interactive Course',400,355);
+  ctx.fillStyle='#94a3b8';ctx.font='13px sans-serif';
+  ctx.fillText('Completed: '+new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'}),400,420);
+  ctx.fillStyle='#fbbf24';ctx.font='bold 15px sans-serif';
+  ctx.fillText('Total XP: '+xpData.total+' · Level '+xpData.level+' · '+completedLessons()+'/'+totalLessons()+' lessons',400,455);
+  document.getElementById('certDlBtn').style.display='inline-flex';
+}
+function downloadCertificate(){
+  var a=document.createElement('a');a.download='claude-code-certificate.png';
+  a.href=document.getElementById('certCanvas').toDataURL();a.click();
+}
+
+// Leaderboard
+function addToLeaderboard(){
+  var name=(document.getElementById('lbNameIn').value||'').trim();if(!name)return;
+  var idx=leaderboard.findIndex(function(e){return e.name===name;});
+  var entry={name:name,xp:xpData.total,level:xpData.level,lessons:completedLessons()};
+  if(idx>=0)leaderboard[idx]=entry;else leaderboard.push(entry);
+  leaderboard.sort(function(a,b){return b.xp-a.xp;});
+  localStorage.setItem('cc-leaderboard',JSON.stringify(leaderboard));
+  renderLeaderboard();
+}
+function renderLeaderboard(){
+  var el=document.getElementById('lbList');if(!el)return;
+  if(!leaderboard.length){el.innerHTML='<p style="text-align:center;color:var(--txm);padding:1rem">No entries yet. Add yourself!</p>';return;}
+  var m=['🥇','🥈','🥉'];
+  el.innerHTML=leaderboard.slice(0,10).map(function(e,i){
+    return '<div class="lb-row"><span class="lb-rank">'+(m[i]||(i+1))+'</span><span class="lb-name">'+e.name+'</span><span style="font-size:.75rem;color:var(--txm);margin-right:.5rem">'+e.lessons+' lessons</span><span class="lb-xp">'+e.xp+' XP</span></div>';
+  }).join('');
+}
+
 function syntaxHL(esc, lang) {
   var l = (lang || '').toLowerCase();
   if (l === 'bash' || l === 'shell') {
@@ -1217,6 +1567,7 @@ function ansQ(el, correct) {
       qs[currentLessonId][qi] = { cidx: Array.from(opts).indexOf(el), ok: correct };
       localStorage.setItem('cc-quiz', JSON.stringify(qs));
     }
+    checkQuizScore(el);
   }
 }
 
@@ -1245,15 +1596,19 @@ var progress = JSON.parse(localStorage.getItem('cc-prog') || '{}');
 var milestones = JSON.parse(localStorage.getItem('cc-ms') || '{}');
 
 function saveProgress(){ localStorage.setItem('cc-prog', JSON.stringify(progress)); }
+function totalLessons(){ return MODULES.reduce(function(a,m){ return a+m.lessons.length; }, 0); }
+function completedLessons(){ return Object.values(progress).filter(Boolean).length; }
 function saveMilestones(){ localStorage.setItem('cc-ms', JSON.stringify(milestones)); }
 
 function markDone(lessonId) {
-  progress[lessonId] = true; saveProgress(); updateProgressUI();
-  toast('Lesson marked complete!');
+  if (!progress[lessonId]) {
+    progress[lessonId] = true; saveProgress(); updateProgressUI();
+    awardXP(50); checkBadges();
+    toast('✅ Lesson complete! +50 XP');
+  } else {
+    toast('Lesson already completed!');
+  }
 }
-
-function totalLessons(){ return MODULES.reduce(function(a,m){ return a+m.lessons.length; }, 0); }
-function completedLessons(){ return Object.values(progress).filter(Boolean).length; }
 
 function updateProgressUI() {
   var pct = totalLessons() ? Math.round(completedLessons()/totalLessons()*100) : 0;
@@ -1342,8 +1697,7 @@ function navTo(modId, lesId) {
     if (pane) pane.classList.add('open');
   }
   document.getElementById('sidebar').classList.remove('open');
-  renderLesson(mod, les);
-  window.scrollTo(0,0);
+  fadeNav(function(){ renderLesson(mod, les); window.scrollTo(0,0); });
 }
 
 function renderLesson(mod, les) {
@@ -1371,6 +1725,7 @@ function renderLesson(mod, les) {
     '<div class="notes-st" id="notesSt"></div></div></details>';
 
   var isDone = !!progress[les.id];
+  var isBm = bookmarks.some(function(b){ return b.lesId===les.id; });
   var html =
     '<div class="l-crumb"><span>' + mod.icon + ' ' + mod.title + '</span><span style="color:var(--bd)"> â€º </span><span>' + les.title + '</span></div>' +
     '<h1 class="l-title">' + les.title + '</h1>' +
@@ -1379,6 +1734,7 @@ function renderLesson(mod, les) {
     contentHtml +
     notesHtml +
     '<div class="cmp-sec"><span class="cst">' + (isDone ? '&#9989; You completed this lesson!' : 'Mark this lesson as complete when you are done.') + '</span>' +
+    '<button id="bmBtn" class="bm-btn' + (isBm?' bookmarked':'') + '" onclick="toggleBookmark(\'' + les.id + '\',\'' + mod.id + '\')" title="Bookmark">' + (isBm?'&#128278;':'&#127991;') + '</button>' +
     '<button class="btn ' + (isDone?'btn-s':'btn-ok') + '" onclick="markDone(\'' + les.id + '\')">' + (isDone?'Completed &#10003;':'Mark Complete') + '</button></div>' +
     '<div class="l-nav">' +
     (prev ? '<button class="btn btn-s" onclick="navTo(\'' + prevMod.id + '\',\'' + prev.id + '\')">&#8592; ' + prev.title + '</button>' : '<div></div>') +
@@ -1415,23 +1771,25 @@ function doSearch(q) {
 
 // â”€â”€ Welcome â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function showWelcome() {
-  document.querySelectorAll('.sb-l-btn').forEach(function(b){ b.classList.remove('active'); });
-  var pct = totalLessons() ? Math.round(completedLessons()/totalLessons()*100) : 0;
-  var cards = MODULES.map(function(m) {
-    return '<div class="wcard" onclick="navTo(\'' + m.id + '\',\'' + m.lessons[0].id + '\')">' +
-      '<div class="wcard-ico">' + m.icon + '</div><h3>' + m.title + '</h3>' +
-      '<p>' + m.lessons.length + ' lessons &middot; ' + m.desc + '</p></div>';
-  }).join('');
+  fadeNav(function(){
+    document.querySelectorAll('.sb-l-btn').forEach(function(b){ b.classList.remove('active'); });
+    var pct = totalLessons() ? Math.round(completedLessons()/totalLessons()*100) : 0;
+    var cards = MODULES.map(function(m) {
+      return '<div class="wcard" onclick="navTo(\'' + m.id + '\',\'' + m.lessons[0].id + '\')">' +
+        '<div class="wcard-ico">' + m.icon + '</div><h3>' + m.title + '</h3>' +
+        '<p>' + m.lessons.length + ' lessons &middot; ' + m.desc + '</p></div>';
+    }).join('');
 
-  document.getElementById('content').innerHTML =
-    '<div class="welcome">' +
-    '<div class="wlogo">&#9889;</div>' +
-    '<h1>Claude Code Expert</h1>' +
-    '<p class="wsub">Go from your very first terminal command to building a complete project with AI &mdash; step by step, no experience required.</p>' +
-    (pct > 0 ? cal('ok', 'Welcome back!', 'You have completed ' + completedLessons() + ' of ' + totalLessons() + ' lessons (' + pct + '%). Keep going!') : '') +
-    '<div class="wcards">' + cards + '</div>' +
-    '<p style="font-size:.82rem;color:var(--txm)">Progress is saved automatically. Use the sidebar to jump to any lesson.</p>' +
-    '</div>';
+    document.getElementById('content').innerHTML =
+      '<div class="welcome">' +
+      '<div class="wlogo">&#9889;</div>' +
+      '<h1>Claude Code Expert</h1>' +
+      '<p class="wsub">Go from your very first terminal command to building a complete project with AI &mdash; step by step, no experience required.</p>' +
+      (pct > 0 ? cal('ok', 'Welcome back! &#127881;', 'You have completed ' + completedLessons() + ' of ' + totalLessons() + ' lessons (' + pct + '%). ' + xpData.total + ' XP &bull; Level ' + xpData.level + '. Keep going!') : '') +
+      '<div class="wcards">' + cards + '</div>' +
+      '<p style="font-size:.82rem;color:var(--txm)">Progress is saved automatically. Use the sidebar to jump to any lesson.</p>' +
+      '</div>';
+  });
 }
 
 // â”€â”€ Mobile menu â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
@@ -1560,6 +1918,10 @@ document.addEventListener('keydown', function(e) {
 // â”€â”€ Init â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 buildSidebar();
 updateProgressUI();
+initStreak();
+updateXPUI();
+renderBadgesGrid();
+renderLeaderboard();
 showWelcome();
 </script>
 </body>
