@@ -1,4 +1,4 @@
----
+2---
 name: run-clude-proj
 description: Run, screenshot, navigate, and interact with the Claude Code Expert learning platform. Use this skill to start the app, take screenshots, test lessons, answer quiz questions, verify XP/badge/progress features, or smoke-test after a code change.
 ---
