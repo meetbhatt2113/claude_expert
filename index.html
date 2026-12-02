@@ -3,6 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Claude Code Expert — a free interactive course that takes you from your first terminal command to building a complete project with AI. Lessons, quizzes, XP, badges and a certificate.">
+<meta name="theme-color" content="#c15f3c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Claude Code Expert — Interactive Learning Platform">
+<meta property="og:description" content="Learn Claude Code from zero: install, prompt, review, debug, build. Interactive lessons, quizzes, XP and a shareable certificate.">
+<meta property="og:url" content="https://meetbhatt2113.github.io/claude_expert/">
+<meta property="og:image" content="https://meetbhatt2113.github.io/claude_expert/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Claude Code Expert — Interactive Learning Platform">
+<meta name="twitter:description" content="Learn Claude Code from zero: install, prompt, review, debug, build. Interactive lessons, quizzes, XP and a shareable certificate.">
+<meta name="twitter:image" content="https://meetbhatt2113.github.io/claude_expert/og-image.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.json">
 <title>Claude Code Expert — Interactive Learning Platform</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,7 +26,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
 /* Header */
-.hdr{position:fixed;top:0;left:0;right:0;height:var(--hh);background:var(--sur);border-bottom:1px solid var(--bd);display:flex;align-items:center;padding:0 1.25rem;gap:.875rem;z-index:100;box-shadow:var(--sh)}
+.hdr{position:fixed;top:0;left:0;right:0;height:var(--hh);background:color-mix(in srgb,var(--sur) 85%,transparent);-webkit-backdrop-filter:saturate(1.3) blur(10px);backdrop-filter:saturate(1.3) blur(10px);border-bottom:1px solid var(--bd);display:flex;align-items:center;padding:0 1.25rem;gap:.875rem;z-index:100;box-shadow:var(--sh)}
 .hdr-logo{font-weight:800;font-size:1.05rem;cursor:pointer;white-space:nowrap;color:var(--p)}
 .hdr-search{flex:1;max-width:380px;position:relative}
 .hdr-search input{width:100%;padding:.45rem 1rem .45rem 2.25rem;border:1px solid var(--bd);border-radius:20px;background:var(--sur2);color:var(--tx);font-size:.85rem;outline:none;transition:.2s all}
@@ -25,6 +38,21 @@ body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans
 .ibtn{width:34px;height:34px;border:1px solid var(--bd);border-radius:var(--r);background:var(--sur2);color:var(--txm);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.2s all;font-size:.9rem}
 .ibtn:hover{background:var(--pl);color:var(--p);border-color:var(--p)}
 .mnu{display:none}
+/* Resources dropdown */
+.hdr-menu{position:relative}
+.hdr-tool{display:inline-flex;align-items:center;gap:.4rem;height:34px;padding:0 .8rem;border:1px solid var(--bd);border-radius:var(--r);background:var(--sur2);color:var(--tx);cursor:pointer;font-size:.82rem;font-weight:600;font-family:inherit;white-space:nowrap;transition:.2s all}
+.hdr-tool:hover{background:var(--pl);color:var(--p);border-color:var(--p)}
+.hdr-tool .cv{font-size:.6rem;color:var(--txm);transition:transform .2s}
+.hdr-menu.open .hdr-tool{background:var(--pl);color:var(--p);border-color:var(--p)}
+.hdr-menu.open .hdr-tool .cv{transform:rotate(180deg);color:var(--p)}
+.hdr-dd{display:none;position:absolute;top:calc(100% + 6px);right:0;min-width:224px;background:var(--sur);border:1px solid var(--bd);border-radius:var(--r);padding:.35rem;z-index:150;box-shadow:var(--shl)}
+.hdr-menu.open .hdr-dd{display:block;animation:slin .18s ease}
+.dd-item{width:100%;display:flex;align-items:center;gap:.7rem;padding:.55rem .7rem;background:none;border:none;border-radius:6px;color:var(--tx);cursor:pointer;font-size:.86rem;font-weight:500;font-family:inherit;text-align:left;transition:.12s}
+.dd-item:hover{background:var(--sur2);color:var(--p)}
+.dd-item .di{font-size:1rem;width:1.4rem;text-align:center;flex-shrink:0}
+.dd-sep{height:1px;background:var(--bd);margin:.3rem .4rem}
+.dd-item.danger{color:var(--err)}.dd-item.danger:hover{background:#fef2f211;color:var(--err)}
+[data-theme=dark] .dd-item.danger:hover{background:#7f1d1d22}
 /* Layout */
 .layout{display:flex;padding-top:var(--hh);min-height:100vh}
 /* Sidebar */
@@ -136,6 +164,21 @@ tr:hover td{background:var(--sur2)}
 .wsub{font-size:1rem;color:var(--txm);max-width:580px;margin:0 auto 2rem}
 .wcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.9rem;max-width:820px;margin:0 auto 2rem;text-align:left}
 .wcard{background:var(--sur);border:1px solid var(--bd);border-radius:var(--r);padding:1.1rem;cursor:pointer;transition:.2s all}
+html{scroll-behavior:smooth}
+.wcard:hover{transform:translateY(-3px);box-shadow:var(--shl);border-color:var(--p)}
+.quiz,.exbox{transition:box-shadow .2s,transform .2s}
+.quiz:hover,.exbox:hover{box-shadow:var(--sh)}
+.resume-card{display:flex;align-items:center;gap:1rem;text-align:left;background:var(--sur);border:1px solid var(--p);border-left:4px solid var(--p);border-radius:var(--r);padding:1rem 1.25rem;max-width:560px;margin:0 auto 1.5rem;cursor:pointer;transition:.2s all;box-shadow:var(--sh)}
+.resume-card:hover{box-shadow:var(--shl);transform:translateY(-2px)}
+.resume-ico{font-size:1.6rem;line-height:1}
+.resume-meta{flex:1}
+.resume-lbl{font-size:.66rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--p)}
+.resume-title{font-size:1rem;font-weight:700;color:var(--tx);margin-top:.15rem}
+.resume-mod{font-size:.75rem;color:var(--txm);margin-top:.1rem}
+.resume-go{font-size:1.2rem;color:var(--p);font-weight:700}
+.sb-mmeta{font-size:.6rem;font-weight:600;color:var(--txm);text-transform:none;letter-spacing:0}
+:focus-visible{outline:2px solid var(--p);outline-offset:2px;border-radius:3px}
+@media (prefers-reduced-motion: reduce){*{animation-duration:.001ms !important;transition-duration:.001ms !important;scroll-behavior:auto !important}}
 .wcard:hover{border-color:var(--p);transform:translateY(-2px);box-shadow:var(--shl)}
 .wcard-ico{font-size:1.75rem;margin-bottom:.6rem}
 .wcard h3{font-size:.9rem;margin-bottom:.3rem;color:var(--p)}
@@ -170,7 +213,7 @@ tr:hover td{background:var(--sur2)}
 .cans-hint{position:fixed;top:calc(var(--hh) + .75rem);right:1.25rem;z-index:300;background:#059669;color:#fff;border-radius:var(--r);padding:.8rem 1.1rem;box-shadow:var(--shl);font-size:.85rem;max-width:270px;line-height:1.5;animation:slin .3s ease;border-left:4px solid #047857}
 .cans-hint b{display:block;font-size:.75rem;opacity:.88;margin-bottom:.3rem;letter-spacing:.03em;text-transform:uppercase}
 /* Responsive */
-@media(max-width:768px){.sb{transform:translateX(-100%)}.sb.open{transform:translateX(0);box-shadow:var(--shl)}.main{margin-left:0;max-width:100%;padding:1rem}.mnu{display:flex}.hdr-search{display:none}.l-title{font-size:1.4rem}}
+@media(max-width:768px){.sb{transform:translateX(-100%)}.sb.open{transform:translateX(0);box-shadow:var(--shl)}.main{margin-left:0;max-width:100%;padding:1rem}.mnu{display:flex}.hdr-search{display:none}.l-title{font-size:1.4rem}.hdr-acts .streak-wrap,.hdr-acts .xp-wrap,.hdr-acts .pbadge{display:none}.hdr{padding:0 .75rem;gap:.5rem}.hdr-logo .logotext{display:none}.hdr-acts{gap:.4rem;flex:0 0 auto}.hdr-tool{padding:0 .55rem;font-size:.78rem}.hdr-dd{min-width:200px}}
 ::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:var(--bd);border-radius:3px}
 /* Syntax highlighting (code blocks always dark bg) */
 .sy-cmt{color:#6ee7b7}.sy-str{color:#fca5a5}.sy-key{color:#93c5fd}
@@ -200,10 +243,6 @@ tr:hover td{background:var(--sur2)}
 .xp-lbl{font-weight:700;color:#f59e0b;white-space:nowrap}
 /* Streak */
 .streak-wrap{display:flex;align-items:center;gap:.3rem;font-size:.75rem;font-weight:700;color:#f59e0b;background:#fef3c711;border:1px solid #fcd34d55;padding:.25rem .6rem;border-radius:20px;white-space:nowrap}
-/* Font size controls */
-.fs-wrap{display:flex;align-items:center;gap:.2rem}
-.fs-btn{background:var(--sur2);border:1px solid var(--bd);border-radius:4px;color:var(--txm);cursor:pointer;padding:.15rem .45rem;font-size:.75rem;line-height:1.5;transition:.15s}
-.fs-btn:hover{border-color:var(--p);color:var(--p)}
 /* Badges */
 .badges-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:.75rem;margin-top:1rem}
 .badge-card{border:2px solid var(--bd);border-radius:var(--r);padding:1rem .75rem;text-align:center;background:var(--sur2);transition:.2s}
@@ -243,7 +282,7 @@ tr:hover td{background:var(--sur2)}
 <body>
 <header class="hdr">
   <button class="ibtn mnu" id="menuBtn">&#9776;</button>
-  <div class="hdr-logo" onclick="showWelcome()">&#9889; Claude Code Expert</div>
+  <div class="hdr-logo" onclick="showWelcome()">&#9889; <span class="logotext">Claude Code Expert</span></div>
   <div class="hdr-search">
     <span class="si">&#128269;</span>
     <input type="text" id="srchIn" placeholder="Search lessons..." autocomplete="off"
@@ -258,19 +297,24 @@ tr:hover td{background:var(--sur2)}
       <div class="xp-track"><div class="xp-fill" id="xpFill"></div></div>
     </div>
     <div class="pbadge">Progress&nbsp;<b id="hdrPct">0%</b></div>
-    <div class="fs-wrap">
-      <button class="fs-btn" onclick="changeFontSize(-1)" title="Decrease font">A-</button>
-      <button class="fs-btn" onclick="changeFontSize(1)" title="Increase font">A+</button>
+    <div class="hdr-menu" id="resMenu">
+      <button class="hdr-tool" onclick="toggleResMenu(event)" aria-haspopup="true" title="Resources">&#128218; Resources <span class="cv">&#9662;</span></button>
+      <div class="hdr-dd" role="menu">
+        <button class="dd-item" role="menuitem" onclick="pickRes(showBookmarks)"><span class="di">&#128278;</span>Bookmarks</button>
+        <button class="dd-item" role="menuitem" onclick="pickRes(function(){openModal('badgesModal')})"><span class="di">&#127942;</span>Badges</button>
+        <button class="dd-item" role="menuitem" onclick="pickRes(function(){openModal('glosModal')})"><span class="di">&#128214;</span>Glossary</button>
+        <button class="dd-item" role="menuitem" onclick="pickRes(function(){openModal('csModal')})"><span class="di">&#9000;</span>Cheat Sheet</button>
+        <button class="dd-item" role="menuitem" onclick="pickRes(function(){openModal('tsModal')})"><span class="di">&#128295;</span>Troubleshooting</button>
+        <button class="dd-item" role="menuitem" onclick="pickRes(function(){openModal('certModal')})"><span class="di">&#127891;</span>Certificate</button>
+        <button class="dd-item" role="menuitem" onclick="pickRes(function(){openModal('lbModal')})"><span class="di">&#127941;</span>Leaderboard</button>
+        <div class="dd-sep"></div>
+        <button class="dd-item" role="menuitem" onclick="pickRes(exportProgress)"><span class="di">&#128228;</span>Export progress</button>
+        <button class="dd-item" role="menuitem" onclick="pickRes(importProgress)"><span class="di">&#128229;</span>Import progress</button>
+        <div class="dd-sep"></div>
+        <button class="dd-item danger" role="menuitem" onclick="pickRes(resetProgress)"><span class="di">&#128473;</span>Reset progress</button>
+      </div>
     </div>
-    <button class="ibtn" onclick="showBookmarks()" title="Bookmarks">&#128278;</button>
-    <button class="ibtn" onclick="openModal('badgesModal')" title="Badges">&#127942;</button>
-    <button class="ibtn" onclick="openModal('glosModal')" title="Glossary">&#128214;</button>
-    <button class="ibtn" onclick="openModal('csModal')" title="Cheat Sheet">&#9000;</button>
-    <button class="ibtn" onclick="openModal('tsModal')" title="Troubleshooting">&#128295;</button>
-    <button class="ibtn" onclick="openModal('certModal')" title="Certificate">&#127891;</button>
-    <button class="ibtn" onclick="openModal('lbModal')" title="Leaderboard">&#127942;</button>
     <button class="ibtn" id="thBtn" onclick="toggleTheme()" title="Toggle theme">&#127769;</button>
-    <button class="ibtn" onclick="resetProgress()" title="Reset progress" style="font-size:.75rem;width:auto;padding:0 .6rem">&#128473;</button>
   </div>
 </header>
 
@@ -321,6 +365,7 @@ tr:hover td{background:var(--sur2)}
       </div>
       <canvas id="certCanvas" style="max-width:100%;border-radius:var(--r);margin:.75rem 0;display:none"></canvas>
       <button class="btn btn-ok" id="certDlBtn" onclick="downloadCertificate()" style="display:none">&#8595; Download PNG</button>
+      <button class="btn btn-s" id="certShareBtn" onclick="shareCertificate()" style="display:none">&#128279; Copy share text</button>
     </div>
   </div>
 </div>
@@ -346,6 +391,7 @@ tr:hover td{background:var(--sur2)}
 <div class="rpbar"><div class="rpfill" id="rpfill"></div></div>
 <button class="btt" id="bttBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">&#8679;</button>
 
+<input type="file" id="impFile" accept="application/json,.json" style="display:none">
 <script>
 var MODULES = [
 
@@ -1472,6 +1518,7 @@ window.onerror = function(msg, src, line) {
 // ── Helpers ──────────────────────────────────────────────────────────
 var _codes = {};
 var currentLessonId = '';
+var currentModId = '';
 
 // XP / Streak / Badges / Features v2
 var xpData      = JSON.parse(localStorage.getItem('cc-xp')         || '{"total":0,"level":1}');
@@ -1558,14 +1605,6 @@ function getNoteCount(){
   var n=0;for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&k.startsWith('cc-note-')&&(localStorage.getItem(k)||'').trim())n++;}return n;
 }
 
-// Font size
-function changeFontSize(d){
-  var cur=parseInt(localStorage.getItem('cc-fontsize')||'16');
-  var nxt=Math.max(13,Math.min(22,cur+d));
-  document.body.style.fontSize=nxt+'px';
-  localStorage.setItem('cc-fontsize',nxt);
-}
-(function(){var fs=localStorage.getItem('cc-fontsize');if(fs)document.body.style.fontSize=fs+'px';})();
 
 // Quiz score
 function checkQuizScore(qItem){
@@ -1617,30 +1656,52 @@ function showBookmarks(){
 }
 
 // Certificate
+function drawStar(ctx,cx,cy,spikes,outerR,innerR,color){
+  var rot=-Math.PI/2,step=Math.PI/spikes;ctx.beginPath();
+  for(var i=0;i<spikes;i++){ctx.lineTo(cx+Math.cos(rot)*outerR,cy+Math.sin(rot)*outerR);rot+=step;ctx.lineTo(cx+Math.cos(rot)*innerR,cy+Math.sin(rot)*innerR);rot+=step;}
+  ctx.closePath();ctx.fillStyle=color;ctx.fill();
+}
 function generateCertificate(){
   var name=(document.getElementById('certName').value.trim())||'Claude Code Learner';
   var canvas=document.getElementById('certCanvas');
-  canvas.style.display='block';canvas.width=800;canvas.height=560;
-  var ctx=canvas.getContext('2d');
-  var g=ctx.createLinearGradient(0,0,800,560);
-  g.addColorStop(0,'#1e3a8a');g.addColorStop(1,'#7c3aed');
-  ctx.fillStyle=g;ctx.fillRect(0,0,800,560);
-  ctx.strokeStyle='#fbbf24';ctx.lineWidth=8;ctx.strokeRect(20,20,760,520);
-  ctx.lineWidth=2;ctx.strokeRect(32,32,736,496);
-  ctx.textAlign='center';
-  ctx.fillStyle='#fbbf24';ctx.font='bold 34px Georgia,serif';ctx.fillText('⚡ Claude Code Expert',400,100);
-  ctx.fillStyle='#e2e8f0';ctx.font='17px Georgia,serif';ctx.fillText('Certificate of Completion',400,140);
-  ctx.fillStyle='#93c5fd';ctx.font='15px sans-serif';ctx.fillText('This certifies that',400,205);
-  ctx.fillStyle='#ffffff';ctx.font='bold 44px Georgia,serif';ctx.fillText(name,400,268);
-  var w=ctx.measureText(name).width;ctx.strokeStyle='#fbbf24';ctx.lineWidth=2;
-  ctx.beginPath();ctx.moveTo(400-w/2,282);ctx.lineTo(400+w/2,282);ctx.stroke();
-  ctx.fillStyle='#93c5fd';ctx.font='15px sans-serif';ctx.fillText('has successfully completed the',400,320);
-  ctx.fillStyle='#ffffff';ctx.font='bold 20px sans-serif';ctx.fillText('Claude Code Expert Interactive Course',400,355);
-  ctx.fillStyle='#94a3b8';ctx.font='13px sans-serif';
-  ctx.fillText('Completed: '+new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'}),400,420);
-  ctx.fillStyle='#fbbf24';ctx.font='bold 15px sans-serif';
-  ctx.fillText('Total XP: '+xpData.total+' · Level '+xpData.level+' · '+completedLessons()+'/'+totalLessons()+' lessons',400,455);
-  document.getElementById('certDlBtn').style.display='inline-flex';
+  var W=800,H=560,S=2,cx=400;
+  canvas.style.display='block';canvas.width=W*S;canvas.height=H*S;
+  var ctx=canvas.getContext('2d');ctx.setTransform(S,0,0,S,0,0);
+  var cream='#faf6ee',ink='#2b2420',clay='#c15f3c',clayD='#9c4226',gold='#c99a2e',mut='#8a7f76',hair='#e6dccb';
+  ctx.fillStyle=cream;ctx.fillRect(0,0,W,H);
+  ctx.strokeStyle=clay;ctx.lineWidth=3;ctx.strokeRect(26,26,W-52,H-52);
+  ctx.strokeStyle=clayD;ctx.lineWidth=1;ctx.strokeRect(38,38,W-76,H-76);
+  ctx.fillStyle=clay;[[26,26],[W-26,26],[26,H-26],[W-26,H-26]].forEach(function(pt){ctx.save();ctx.translate(pt[0],pt[1]);ctx.rotate(Math.PI/4);ctx.fillRect(-5,-5,10,10);ctx.restore();});
+  ctx.textAlign='center';ctx.textBaseline='alphabetic';
+  var ey=96;
+  ctx.beginPath();ctx.arc(cx,ey,30,0,7);ctx.fillStyle=clay;ctx.fill();
+  ctx.lineWidth=1.5;ctx.strokeStyle=gold;ctx.beginPath();ctx.arc(cx,ey,35,0,7);ctx.stroke();
+  ctx.fillStyle='#fff';ctx.beginPath();ctx.moveTo(cx+5,ey-15);ctx.lineTo(cx-9,ey+3);ctx.lineTo(cx-1,ey+3);ctx.lineTo(cx-5,ey+15);ctx.lineTo(cx+10,ey-5);ctx.lineTo(cx+2,ey-5);ctx.closePath();ctx.fill();
+  ctx.letterSpacing='4px';ctx.fillStyle=clayD;ctx.font='bold 13px Arial,sans-serif';ctx.fillText('CLAUDE CODE EXPERT',cx,ey+64);
+  ctx.letterSpacing='6px';ctx.fillStyle=ink;ctx.font='30px Georgia,serif';ctx.fillText('CERTIFICATE',cx,210);
+  ctx.letterSpacing='7px';ctx.font='14px Georgia,serif';ctx.fillStyle=clay;ctx.fillText('OF COMPLETION',cx,234);
+  ctx.letterSpacing='0px';
+  ctx.strokeStyle=gold;ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(cx-38,252);ctx.lineTo(cx+38,252);ctx.stroke();
+  ctx.fillStyle=mut;ctx.font='italic 15px Georgia,serif';ctx.fillText('This certificate is proudly presented to',cx,290);
+  var fs=44;ctx.font='bold '+fs+'px Georgia,serif';var nw=ctx.measureText(name).width;
+  if(nw>560){fs=Math.floor(fs*560/nw);ctx.font='bold '+fs+'px Georgia,serif';nw=ctx.measureText(name).width;}
+  ctx.fillStyle=ink;ctx.fillText(name,cx,340);
+  ctx.strokeStyle=clay;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(cx-nw/2-12,356);ctx.lineTo(cx+nw/2+12,356);ctx.stroke();
+  ctx.fillStyle=clay;[cx-nw/2-20,cx+nw/2+20].forEach(function(x){ctx.save();ctx.translate(x,356);ctx.rotate(Math.PI/4);ctx.fillRect(-3,-3,6,6);ctx.restore();});
+  ctx.fillStyle=mut;ctx.font='15px Georgia,serif';ctx.fillText('for successfully completing the',cx,392);
+  ctx.fillStyle=ink;ctx.font='bold 19px Georgia,serif';ctx.fillText('Claude Code — Interactive Course',cx,418);
+  var by=464;
+  ctx.strokeStyle=hair;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(150,by);ctx.lineTo(650,by);ctx.stroke();
+  ctx.fillStyle=cream;ctx.beginPath();ctx.arc(cx,by,30,0,7);ctx.fill();
+  ctx.strokeStyle=clay;ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(cx,by,26,0,7);ctx.stroke();
+  ctx.strokeStyle=gold;ctx.lineWidth=1;ctx.beginPath();ctx.arc(cx,by,20,0,7);ctx.stroke();
+  drawStar(ctx,cx,by,5,10,4.5,clay);
+  ctx.letterSpacing='2px';ctx.fillStyle=clayD;ctx.font='bold 10px Arial,sans-serif';ctx.fillText('DATE',232,by-6);ctx.fillText('ACHIEVEMENT',568,by-6);
+  ctx.letterSpacing='0px';ctx.fillStyle=ink;ctx.font='13px Georgia,serif';
+  ctx.fillText(new Date().toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'}),232,by+15);
+  ctx.fillText('Level '+xpData.level+' · '+xpData.total+' XP',568,by+15);
+  ctx.fillStyle=mut;ctx.font='11px Arial,sans-serif';ctx.fillText(completedLessons()+' of '+totalLessons()+' lessons completed',cx,516);
+  document.getElementById('certDlBtn').style.display='inline-flex';var _sb=document.getElementById('certShareBtn');if(_sb){_sb.style.display='inline-flex';}
 }
 function downloadCertificate(){
   var a=document.createElement('a');a.download='claude-code-certificate.png';
@@ -1828,6 +1889,9 @@ function toast(msg) {
 // ── Modals ─────────────────────────────────────────────────────────────
 function openModal(id){ document.getElementById(id).classList.add('open'); }
 function closeModal(id){ document.getElementById(id).classList.remove('open'); }
+function toggleResMenu(e){ if(e){e.stopPropagation();} document.getElementById('resMenu').classList.toggle('open'); }
+function pickRes(fn){ var m=document.getElementById('resMenu'); if(m){m.classList.remove('open');} fn(); }
+document.addEventListener('click',function(e){ var m=document.getElementById('resMenu'); if(m && !m.contains(e.target)){ m.classList.remove('open'); } });
 
 // ── Theme ─────────────────────────────────────────────────────────────
 function toggleTheme() {
@@ -1851,7 +1915,7 @@ function buildSidebar() {
     var done  = m.lessons.filter(function(l){ return progress[l.id]; }).length;
     var total = m.lessons.length;
     html += '<div>';
-    html += '<button class="sb-mod-btn" onclick="togMod(this)">' + m.icon + ' ' + m.title + ' <span style="margin-left:auto;font-size:.65rem">&#9660;</span></button>';
+    html += '<button class="sb-mod-btn" onclick="togMod(this)">' + m.icon + ' ' + m.title + '<span class="sb-mmeta" style="margin-left:auto">' + done + '/' + total + ' &middot; ~' + moduleMinutes(m) + 'm</span><span style="font-size:.65rem;margin-left:.45rem">&#9660;</span></button>';
     html += '<div class="sb-lessons">';
     html += '<div class="sb-prog"><div class="pbar"><div class="pfill" id="pf-' + m.id + '" style="width:' + (done/total*100) + '%"></div></div><span id="plbl-' + m.id + '">' + done + '/' + total + '</span></div>';
     m.lessons.forEach(function(l) {
@@ -1891,7 +1955,8 @@ function navTo(modId, lesId) {
 }
 
 function renderLesson(mod, les) {
-  currentLessonId = les.id;
+  currentLessonId = les.id; currentModId = mod.id;
+  try{ localStorage.setItem('cc-last', JSON.stringify({modId:mod.id,lesId:les.id})); }catch(e){}
   var liIdx  = mod.lessons.findIndex(function(l){ return l.id===les.id; });
   var modIdx = MODULES.findIndex(function(m){ return m.id===mod.id; });
   var prev   = mod.lessons[liIdx-1] || (modIdx>0 ? MODULES[modIdx-1].lessons.slice(-1)[0] : null);
@@ -1964,6 +2029,10 @@ function showWelcome() {
   fadeNav(function(){
     document.querySelectorAll('.sb-l-btn').forEach(function(b){ b.classList.remove('active'); });
     var pct = totalLessons() ? Math.round(completedLessons()/totalLessons()*100) : 0;
+    var _last=null; try{ _last=JSON.parse(localStorage.getItem('cc-last')||'null'); }catch(e){}
+    var _lm=_last&&MODULES.find(function(m){return m.id===_last.modId;});
+    var _ll=_lm&&_lm.lessons.find(function(l){return l.id===_last.lesId;});
+    var resumeHtml=_ll?('<div class="resume-card" onclick="navTo(\''+_lm.id+'\',\''+_ll.id+'\')"><div class="resume-ico">'+_lm.icon+'</div><div class="resume-meta"><div class="resume-lbl">Resume where you left off</div><div class="resume-title">'+_ll.title+'</div><div class="resume-mod">'+_lm.title+'</div></div><div class="resume-go">&#8594;</div></div>'):'';
     var cards = MODULES.map(function(m) {
       return '<div class="wcard" onclick="navTo(\'' + m.id + '\',\'' + m.lessons[0].id + '\')">' +
         '<div class="wcard-ico">' + m.icon + '</div><h3>' + m.title + '</h3>' +
@@ -1975,6 +2044,7 @@ function showWelcome() {
       '<div class="wlogo">&#9889;</div>' +
       '<h1>Claude Code Expert</h1>' +
       '<p class="wsub">Go from your very first terminal command to building a complete project with AI &mdash; step by step, no experience required.</p>' +
+      resumeHtml +
       (pct > 0 ? cal('ok', 'Welcome back! &#127881;', 'You have completed ' + completedLessons() + ' of ' + totalLessons() + ' lessons (' + pct + '%). ' + xpData.total + ' XP &bull; Level ' + xpData.level + '. Keep going!') : '') +
       '<div class="wcards">' + cards + '</div>' +
       '<p style="font-size:.82rem;color:var(--txm)">Progress is saved automatically. Use the sidebar to jump to any lesson.</p>' +
@@ -2051,6 +2121,66 @@ function resetProgress() {
   toast('Progress has been reset.');
 }
 
+// Export / Import progress
+function ccKeys(){ var k=[]; for(var i=0;i<localStorage.length;i++){ var key=localStorage.key(i); if(key&&key.indexOf('cc-')===0){ k.push(key); } } return k; }
+function exportProgress(){
+  var data={}; ccKeys().forEach(function(k){ data[k]=localStorage.getItem(k); });
+  var payload={app:'claude-code-expert',version:1,exported:new Date().toISOString(),data:data};
+  var blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
+  var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='claude-code-expert-progress.json'; a.click();
+  setTimeout(function(){ URL.revokeObjectURL(a.href); },1000); toast('Progress exported');
+}
+function importProgress(){ var f=document.getElementById('impFile'); if(f){ f.click(); } }
+function _handleImport(file){
+  var r=new FileReader();
+  r.onload=function(){
+    try{
+      var parsed=JSON.parse(r.result);
+      var data=(parsed&&parsed.data)?parsed.data:parsed;
+      if(!data||typeof data!=='object'){ throw new Error('bad'); }
+      if(!confirm('Import this progress file? It overwrites your current progress on this device.')){ return; }
+      Object.keys(data).forEach(function(k){ if(k.indexOf('cc-')===0){ localStorage.setItem(k,data[k]); } });
+      toast('Progress imported \u2014 reloading\u2026'); setTimeout(function(){ location.reload(); },800);
+    }catch(e){ alert('Could not import: that is not a valid progress file.'); }
+  };
+  r.readAsText(file);
+}
+(function(){ var f=document.getElementById('impFile'); if(f){ f.addEventListener('change',function(e){ if(e.target.files&&e.target.files[0]){ _handleImport(e.target.files[0]); } e.target.value=''; }); } })();
+
+// Share certificate
+function shareCertificate(){
+  var nm=(document.getElementById('certName').value.trim())||'I';
+  var url='https://meetbhatt2113.github.io/claude_expert/';
+  var txt='\U0001F393 '+nm+' completed the Claude Code Expert interactive course \u2014 Level '+xpData.level+' \u00b7 '+xpData.total+' XP. Learn Claude Code free: '+url;
+  if(navigator.share){ navigator.share({title:'Claude Code Expert',text:txt,url:url}).catch(function(){}); return; }
+  if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(function(){ toast('Share text copied'); },function(){ alert(txt); }); }
+  else { alert(txt); }
+}
+
+// Module time estimate (cached)
+var _modMin={};
+function moduleMinutes(m){
+  if(_modMin[m.id]!=null){ return _modMin[m.id]; }
+  var words=0;
+  m.lessons.forEach(function(l){ try{ words+=l.content().replace(/<[^>]+>/g,' ').trim().split(/\s+/).length; }catch(e){} });
+  var min=Math.max(1,Math.round(words/200)); _modMin[m.id]=min; return min;
+}
+
+// Keyboard navigation (arrows / slash / escape)
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){ var mm=document.getElementById('resMenu'); if(mm){ mm.classList.remove('open'); } document.querySelectorAll('.moverlay.open').forEach(function(o){ o.classList.remove('open'); }); return; }
+  var tag=e.target.tagName; if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT'){ return; }
+  if(e.key==='/'){ e.preventDefault(); var sc=document.getElementById('srchIn'); if(sc){ sc.focus(); } return; }
+  if(e.key==='ArrowRight'){ _navAdjacent(1); }
+  else if(e.key==='ArrowLeft'){ _navAdjacent(-1); }
+});
+function _navAdjacent(dir){
+  if(!currentLessonId){ return; }
+  var flat=[]; MODULES.forEach(function(m){ m.lessons.forEach(function(l){ flat.push({mod:m,les:l}); }); });
+  var idx=-1; for(var i=0;i<flat.length;i++){ if(flat[i].les.id===currentLessonId){ idx=i; break; } }
+  if(idx<0){ return; } var t=flat[idx+dir]; if(t){ navTo(t.mod.id,t.les.id); }
+}
+
 // ── Scroll: progress bar + back-to-top ────────────────────────────────
 window.addEventListener('scroll', function() {
   var scrollable = document.documentElement.scrollHeight - window.innerHeight;
@@ -2113,6 +2243,7 @@ updateXPUI();
 renderBadgesGrid();
 renderLeaderboard();
 showWelcome();
+if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}
 </script>
 </body>
 </html>
