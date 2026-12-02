@@ -1545,7 +1545,6 @@ function togMod(btn) {
 
 // ── Navigation ────────────────────────────────────────────────────────
 function navTo(modId, lesId) {
-  if(window.Home3D){ window.Home3D.hide(); }
   var mod = MODULES.find(function(m){ return m.id===modId; });
   var les = mod && mod.lessons.find(function(l){ return l.id===lesId; });
   if (!les) return;
@@ -1631,18 +1630,9 @@ function doSearch(q) {
 }
 
 // ── Welcome ────────────────────────────────────────────────────────────
-function setHomeView(v){ try{ localStorage.setItem('cc-view', v); }catch(e){} showWelcome(); }
 function showWelcome() {
   fadeNav(function(){
-    if(window.Home3D){ window.Home3D.hide(); }
     document.querySelectorAll('.sb-l-btn').forEach(function(b){ b.classList.remove('active'); });
-    var _view = localStorage.getItem('cc-view') || '3d';
-    if(_view !== 'list' && window.Home3D && window.Home3D.supported()){
-      var _hc = document.getElementById('content');
-      _hc.innerHTML = '<div id="home3d"><div class="home3d-ui"><div class="h3-top"><div class="h3-title">Claude Code Expert</div><div class="h3-sub">' + completedLessons() + ' / ' + totalLessons() + ' lessons &middot; Level ' + xpData.level + ' &middot; ' + xpData.total + ' XP</div></div><button class="h3-toggle" onclick="setHomeView(&#39;list&#39;)">&#9776; List view</button><div class="h3-hint">Drag to orbit &middot; scroll to zoom &middot; tap a planet to begin</div></div></div>';
-      window.Home3D.show(document.getElementById('home3d'));
-      return;
-    }
     var pct = totalLessons() ? Math.round(completedLessons()/totalLessons()*100) : 0;
     var _last=null; try{ _last=JSON.parse(localStorage.getItem('cc-last')||'null'); }catch(e){}
     var _lm=_last&&MODULES.find(function(m){return m.id===_last.modId;});
@@ -1659,7 +1649,6 @@ function showWelcome() {
       '<div class="wlogo">&#9889;</div>' +
       '<h1>Claude Code Expert</h1>' +
       '<p class="wsub">Go from your very first terminal command to building a complete project with AI &mdash; step by step, no experience required.</p>' +
-      ((window.Home3D && window.Home3D.supported()) ? '<button class="btn btn-p home3d-enter" onclick="setHomeView(&#39;3d&#39;)">&#129680; Explore modules in 3D</button>' : '') +
       resumeHtml +
       (pct > 0 ? cal('ok', 'Welcome back! &#127881;', 'You have completed ' + completedLessons() + ' of ' + totalLessons() + ' lessons (' + pct + '%). ' + xpData.total + ' XP &bull; Level ' + xpData.level + '. Keep going!') : '') +
       '<div class="wcards">' + cards + '</div>' +
