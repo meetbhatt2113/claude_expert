@@ -379,6 +379,185 @@ var MODULES = [
     ])
    ].join(''); }
   },
+  {id:'gs-terms', title:'Key Words Explained (Hooks, Harness &amp; More)', tags:'glossary words terms vocabulary harness hooks model tool permission context token agent settings plan mode headless mcp skill subagent plugin simple meaning',
+   goal:'Understand the big Claude Code words &mdash; harness, hooks, tools, permissions, context and more &mdash; in simple language, and see how each one is used',
+   content: function() { return [
+    '<h2>Why Learn These Words?</h2>',
+    '<p>When you read Claude Code docs you see words like <strong>harness</strong>, <strong>hooks</strong>, <strong>tools</strong> and <strong>context window</strong>. They sound scary, but each one is a simple idea. This lesson explains every word in plain language, gives a real-life example, and shows how you actually use it.</p>',
+    '<h2>The Big Picture in One Picture</h2>',
+    '<p>Think of Claude Code like a <strong>car</strong>:</p>',
+    tbl(['Car part','Claude Code word','What it does'],[
+      ['Engine','<strong>Model</strong> (Opus, Sonnet, Haiku)','The AI brain that thinks and writes answers'],
+      ['The whole car around the engine','<strong>Harness</strong>','The Claude Code program that connects the brain to your computer'],
+      ['Steering wheel, wipers, lights','<strong>Tools</strong>','Actions the AI can take: read a file, edit a file, run a command'],
+      ['Seat belt and brakes','<strong>Permissions</strong>','Safety checks &mdash; Claude asks you before risky actions'],
+      ['Automatic headlights','<strong>Hooks</strong>','Things that happen automatically when an event occurs'],
+      ['Driver&rsquo;s notebook in the glovebox','<strong>CLAUDE.md</strong>','Notes Claude reads every time it starts'],
+      ['How much the driver can remember on one trip','<strong>Context window</strong>','How much text Claude can keep in mind at once']
+    ]),
+    cb('text','  YOU type a prompt\n        |\n        v\n  +------------- HARNESS (Claude Code app) -------------+\n  |  1. Hooks may run   (UserPromptSubmit)               |\n  |  2. Sends prompt + CLAUDE.md + history to the MODEL  |\n  |  3. Model replies: "I want to use the Edit tool"     |\n  |  4. Hooks may run   (PreToolUse)                     |\n  |  5. Permission check -> asks YOU if needed           |\n  |  6. Harness runs the TOOL on your computer           |\n  |  7. Hooks may run   (PostToolUse)                    |\n  |  8. Result goes back to the model -> repeat          |\n  |  9. Model is done -> Hooks may run (Stop)            |\n  +------------------------------------------------------+','How one request flows'),
+
+    '<h2>Every Word, Explained</h2>',
+    '<p>Click each word to open it.</p>',
+
+    expd('Harness',
+      '<p><strong>Simple meaning:</strong> The harness is the <em>program around the AI</em>. The model only produces text. The harness is what turns that text into real actions: it reads your files, runs commands, shows you diffs, asks for permission, fires hooks and keeps the conversation history.</p>' +
+      '<p><strong>Real-life example:</strong> A horse is strong, but you need a <em>harness</em> to connect it to the cart and steer it. The model is the horse; Claude Code is the harness.</p>' +
+      '<p><strong>How you use it:</strong> You never call &ldquo;the harness&rdquo; directly &mdash; when you run <code>claude</code> you are starting it. You <em>configure</em> it with settings files and slash commands:</p>' +
+      cb('bash','claude              # start the harness in this folder\n/config             # change harness settings (theme, model, etc.)\n/permissions        # see what the harness is allowed to do\n/hooks              # see the hooks the harness will run','Talking to the harness') +
+      cal('info','Key idea','Rules in <code>settings.json</code> (permissions, hooks) are enforced by the <strong>harness</strong>, so they always happen. Text in CLAUDE.md is advice for the <strong>model</strong>, which it usually follows but is not forced to.'),
+      '&#128663;'),
+
+    expd('Model',
+      '<p><strong>Simple meaning:</strong> The AI brain that reads your prompt and decides what to say or do. Claude comes in families such as <strong>Opus</strong> (smartest), <strong>Sonnet</strong> (balanced) and <strong>Haiku</strong> (fastest, cheapest).</p>' +
+      '<p><strong>How you use it:</strong></p>' +
+      cb('bash','/model              # pick a model inside a session\nclaude --model sonnet   # start with a specific model','Choosing a model'),
+      '&#129504;'),
+
+    expd('Agent &amp; Agentic Loop',
+      '<p><strong>Simple meaning:</strong> An <em>agent</em> is an AI that does not just answer once &mdash; it works in a loop: <strong>think &rarr; act &rarr; check the result &rarr; act again</strong> until the job is done.</p>' +
+      '<p><strong>Real-life example:</strong> A chatbot is like asking a friend for directions. An agent is like a friend who drives you there, notices a closed road, and takes a different route.</p>' +
+      '<p><strong>How you use it:</strong> Give Claude a goal plus a way to check success:</p>' +
+      cb('bash','claude "Fix the failing login test. Run npm test after each change until all tests pass."','Give the agent a goal and a check'),
+      '&#128260;'),
+
+    expd('Tool &amp; Tool Call',
+      '<p><strong>Simple meaning:</strong> A <em>tool</em> is one action Claude is allowed to take. A <em>tool call</em> is Claude asking the harness: &ldquo;please run this tool for me&rdquo;.</p>' +
+      tbl(['Tool','What it does'],[
+        ['<code>Read</code>','Open and read a file'],
+        ['<code>Edit</code> / <code>Write</code>','Change a file / create a new file'],
+        ['<code>Bash</code>','Run a terminal command (tests, git, npm&hellip;)'],
+        ['<code>Glob</code> / <code>Grep</code>','Find files by name / search inside files'],
+        ['<code>WebFetch</code> / <code>WebSearch</code>','Read a web page / search the web'],
+        ['<code>Task</code> (Agent)','Start a subagent to do part of the work']
+      ]) +
+      '<p><strong>How you use it:</strong> You do not type tool names &mdash; Claude picks them. But tool names matter when you write <strong>permissions</strong> and <strong>hook matchers</strong> (see below).</p>',
+      '&#128295;'),
+
+    expd('Permissions &amp; Permission Modes',
+      '<p><strong>Simple meaning:</strong> Permissions decide what Claude may do <em>without asking you</em>. By default Claude asks before editing files or running commands.</p>' +
+      tbl(['Mode','What happens'],[
+        ['<strong>Default</strong>','Asks before edits and commands'],
+        ['<strong>Accept edits</strong>','Edits files without asking, still asks for commands'],
+        ['<strong>Plan mode</strong>','Read-only: Claude only researches and writes a plan'],
+        ['<strong>Bypass / auto</strong>','Asks rarely or never &mdash; only use in a safe sandbox']
+      ]) +
+      '<p><strong>How you use it:</strong> Press <kbd>Shift</kbd>+<kbd>Tab</kbd> to cycle modes, or save rules in settings:</p>' +
+      '<div class="sfile"><div class="sfile-name">&#128196; .claude/settings.json</div>' +
+      cb('json','{\n  "permissions": {\n    "allow": ["Bash(npm test)", "Bash(git status)"],\n    "deny":  ["Read(./.env)", "Bash(rm -rf:*)"]\n  }\n}','settings.json') + '</div>',
+      '&#128272;'),
+
+    expd('Hooks',
+      '<p><strong>Simple meaning:</strong> A hook is a <strong>&ldquo;when this happens, automatically do that&rdquo;</strong> rule. It is a shell command the harness runs by itself at a certain moment &mdash; Claude does not have to remember to do it.</p>' +
+      '<p><strong>Real-life example:</strong> A motion-sensor light. You do not press a switch; it turns on every time someone walks by. A hook can &ldquo;turn on&rdquo; every time Claude edits a file.</p>' +
+      tbl(['Hook event','When it fires','Typical use'],[
+        ['<code>SessionStart</code>','When a session starts','Load project info, print reminders'],
+        ['<code>UserPromptSubmit</code>','When you press Enter on a prompt','Add extra context, block bad prompts'],
+        ['<code>PreToolUse</code>','<em>Before</em> a tool runs','Block dangerous commands or protected files'],
+        ['<code>PostToolUse</code>','<em>After</em> a tool runs','Auto-format or lint the edited file'],
+        ['<code>Notification</code>','When Claude needs your attention','Desktop alert / sound'],
+        ['<code>Stop</code>','When Claude finishes answering','Run tests, play a &ldquo;done&rdquo; sound'],
+        ['<code>SubagentStop</code>','When a subagent finishes','Log or check the subagent result'],
+        ['<code>PreCompact</code>','Before the conversation is compacted','Save a backup of the transcript'],
+        ['<code>SessionEnd</code>','When the session ends','Cleanup, write a summary log']
+      ]) +
+      '<p><strong>How you use it:</strong> Add a <code>hooks</code> block to <code>.claude/settings.json</code>. The <code>matcher</code> says which tool it applies to (e.g. <code>Edit|Write</code>).</p>' +
+      '<div class="sfile"><div class="sfile-name">&#128196; .claude/settings.json &mdash; auto-format after every edit</div>' +
+      cb('json','{\n  "hooks": {\n    "PostToolUse": [\n      {\n        "matcher": "Edit|Write",\n        "hooks": [\n          { "type": "command", "command": "npx prettier --write ." }\n        ]\n      }\n    ]\n  }\n}','settings.json') + '</div>' +
+      '<p>A <code>PreToolUse</code> hook can <strong>block</strong> an action: if the hook script exits with code <code>2</code>, the tool call is stopped and the message the script printed to stderr is shown to Claude.</p>' +
+      cb('bash','/hooks     # view and manage your hooks inside Claude Code','Check your hooks') +
+      cal('warn','Be careful','Hooks run real shell commands with your user&rsquo;s permissions. Only add hooks you understand. See the <strong>Configuring Hooks</strong> lesson in the Advanced module for a hands-on exercise.'),
+      '&#129693;'),
+
+    expd('settings.json (the 3 levels)',
+      '<p><strong>Simple meaning:</strong> The settings file where the harness reads your permissions, hooks, model choice and environment variables.</p>' +
+      tbl(['File','Who it applies to','Commit to git?'],[
+        ['<code>~/.claude/settings.json</code>','You, in every project','No (it is in your home folder)'],
+        ['<code>.claude/settings.json</code>','Everyone on this project','Yes &mdash; shared with the team'],
+        ['<code>.claude/settings.local.json</code>','Only you, only this project','No &mdash; personal']
+      ]) +
+      '<p><strong>How you use it:</strong> Edit the JSON yourself, or use <code>/config</code>, <code>/permissions</code> and <code>/hooks</code>, which write to these files for you.</p>',
+      '&#9881;&#65039;'),
+
+    expd('Context Window &amp; Tokens',
+      '<p><strong>Simple meaning:</strong> The <em>context window</em> is Claude&rsquo;s short-term memory for the current session: your prompts, its answers, the files it read and command output. It is measured in <em>tokens</em> &mdash; small pieces of words (about 3&ndash;4 letters each).</p>' +
+      '<p><strong>Real-life example:</strong> A whiteboard. When it is full, you must erase or summarize something before you can write more.</p>' +
+      cb('bash','/context    # see how full the context window is\n/compact    # summarize the conversation to free space\n/clear      # wipe the board and start fresh','Managing context') +
+      cal('ok','Tip','Start a new task with <code>/clear</code>. Old, unrelated conversation wastes tokens and can confuse Claude.'),
+      '&#128203;'),
+
+    expd('CLAUDE.md &amp; Memory',
+      '<p><strong>Simple meaning:</strong> Long-term memory. A Markdown file Claude reads at the start of <em>every</em> session &mdash; project rules, commands to run, things to avoid.</p>' +
+      cb('bash','/init      # let Claude write a starter CLAUDE.md for your project\n/memory    # open your memory files to edit them','Working with memory'),
+      '&#128221;'),
+
+    expd('Slash Commands &amp; Skills',
+      '<p><strong>Simple meaning:</strong> A <em>slash command</em> is a shortcut that starts with <code>/</code>. Some are built in (<code>/help</code>, <code>/clear</code>). A <em>skill</em> is your own reusable recipe saved in a file, which also becomes a slash command.</p>' +
+      cb('text','.claude/skills/review/SKILL.md   ->   you type  /review','Skill file becomes a command'),
+      '&#9889;'),
+
+    expd('Subagent',
+      '<p><strong>Simple meaning:</strong> A helper Claude that the main Claude sends off to do one job with its <em>own, separate context window</em>, then reports back a short summary.</p>' +
+      '<p><strong>Real-life example:</strong> A manager asking an assistant to &ldquo;go read these 50 files and tell me which one handles login&rdquo;.</p>' +
+      cb('bash','/agents    # create and manage custom subagents','Subagents'),
+      '&#129302;'),
+
+    expd('MCP (Model Context Protocol)',
+      '<p><strong>Simple meaning:</strong> A standard &ldquo;plug&rdquo; that connects Claude to outside services &mdash; GitHub, databases, Jira, Figma &mdash; just like a USB port lets any device connect to your laptop.</p>' +
+      cb('bash','claude mcp add --transport http github https://api.githubcopilot.com/mcp/\nclaude mcp list\n/mcp       # inside a session: see connected servers','Adding an MCP server'),
+      '&#128268;'),
+
+    expd('Plugin',
+      '<p><strong>Simple meaning:</strong> A ready-made bundle that can add skills, subagents, hooks and MCP servers in one install &mdash; like an app from an app store.</p>' +
+      cb('bash','/plugin    # browse, install, enable or disable plugins','Plugins'),
+      '&#129513;'),
+
+    expd('Plan Mode',
+      '<p><strong>Simple meaning:</strong> A &ldquo;think first, touch nothing&rdquo; mode. Claude reads code and writes a plan, but cannot edit files or run changing commands until you approve.</p>' +
+      '<p><strong>How you use it:</strong> Press <kbd>Shift</kbd>+<kbd>Tab</kbd> until you see <em>plan mode</em>, then describe the task.</p>',
+      '&#128506;&#65039;'),
+
+    expd('Headless Mode (Print Mode)',
+      '<p><strong>Simple meaning:</strong> Running Claude <em>without</em> the chat screen &mdash; it does one job, prints the answer and exits. Perfect for scripts and CI/CD.</p>' +
+      cb('bash','claude -p "Summarize the changes in this branch"\ngit diff | claude -p "Review this diff for bugs"','Headless examples'),
+      '&#128421;&#65039;'),
+
+    expd('Session, Resume &amp; Rewind',
+      '<p><strong>Simple meaning:</strong> A <em>session</em> is one conversation. You can come back to an old one, or undo back to an earlier point.</p>' +
+      cb('bash','claude --continue   # continue the most recent session\nclaude --resume     # pick an older session from a list\n/rewind             # go back to an earlier point (or press Esc twice)','Sessions'),
+      '&#9200;'),
+
+    '<h2>Quick Cheat Table</h2>',
+    tbl(['Word','One-line meaning','Where / how'],[
+      ['Harness','The Claude Code program around the AI','<code>claude</code>, <code>/config</code>'],
+      ['Model','The AI brain','<code>/model</code>'],
+      ['Tool','One action Claude can take','Read, Edit, Bash&hellip;'],
+      ['Permission','What Claude may do without asking','<kbd>Shift</kbd>+<kbd>Tab</kbd>, <code>/permissions</code>'],
+      ['Hook','Auto-run command on an event','<code>.claude/settings.json</code>, <code>/hooks</code>'],
+      ['Context window','Short-term memory','<code>/context</code>, <code>/compact</code>'],
+      ['CLAUDE.md','Long-term project notes','<code>/init</code>, <code>/memory</code>'],
+      ['Skill','Your own slash command','<code>.claude/skills/name/SKILL.md</code>'],
+      ['Subagent','Helper with its own context','<code>/agents</code>'],
+      ['MCP','Plug for outside services','<code>claude mcp add</code>'],
+      ['Plugin','Installable bundle of extras','<code>/plugin</code>'],
+      ['Headless','Run once, no chat screen','<code>claude -p</code>']
+    ]),
+    exbox([
+      'Start <code>claude</code> in any project and type <code>/context</code> &mdash; see how much memory is used',
+      'Press <kbd>Shift</kbd>+<kbd>Tab</kbd> a few times and watch the permission mode change at the bottom of the screen',
+      'Type <code>/hooks</code> to see which hooks (if any) are set up',
+      'Ask: <em>&ldquo;Which tools did you use to answer my last question?&rdquo;</em>',
+      'Explain the word &ldquo;harness&rdquo; to a friend using the car or horse example'
+    ],'Try It: Spot the Words in Action'),
+    quizBlock([
+      {q:'What is the "harness" in Claude Code?',opts:['The AI model itself','The program around the model that runs tools, checks permissions and fires hooks','A type of plugin','A git branch'],ans:1,exp:'The model only thinks and writes text; the harness turns that into real actions on your computer.'},
+      {q:'What is a hook?',opts:['A prompt you type','A command that runs automatically when an event happens','A kind of model','A file Claude reads at startup'],ans:1,exp:'Hooks are "when this happens, do that" rules configured in settings.json and run by the harness.'},
+      {q:'Which hook event can block a tool before it runs?',opts:['PostToolUse','Stop','PreToolUse','SessionEnd'],ans:2,exp:'PreToolUse fires before the tool runs; exiting with code 2 blocks it.'},
+      {q:'What does /compact do?',opts:['Deletes your files','Summarizes the conversation to free context-window space','Installs a plugin','Changes the model'],ans:1,exp:'Compacting replaces the long history with a summary so you have room to keep working.'},
+      {q:'Which file should hold personal settings you do NOT want to commit?',opts:['.claude/settings.json','CLAUDE.md','.claude/settings.local.json','package.json'],ans:2,exp:'settings.local.json is for you only; settings.json is shared with the team.'}
+    ])
+   ].join(''); }
+  },
   {id:'gs-install', title:'Installation Guide', tags:'install npm node setup authentication api key',
    goal:'Install Claude Code on your computer and authenticate successfully',
    content: function() { return [
@@ -1204,7 +1383,15 @@ var GLOSSARY = [
   {t:'API key', d:'A secret credential that authenticates your requests to the Anthropic API. Never commit it to source control.'},
   {t:'Commit', d:'A saved snapshot of code changes in Git, with a message describing what changed and why.'},
   {t:'Lint', d:'Running a tool that checks code for style issues and potential bugs without executing it.'},
-  {t:'Environment variable', d:'A value stored in your shell session (not in code) used to configure applications without hardcoding sensitive values.'}
+  {t:'Environment variable', d:'A value stored in your shell session (not in code) used to configure applications without hardcoding sensitive values.'},
+  {t:'Harness', d:'The Claude Code program around the AI model. It sends your prompt to the model, runs the tools the model asks for, checks permissions, fires hooks and keeps the conversation history.'},
+  {t:'Model', d:'The AI brain (e.g. Opus, Sonnet, Haiku) that reads your prompt and decides what to do. Switch with /model.'},
+  {t:'Tool', d:'One action Claude can take through the harness, such as Read, Edit, Write, Bash, Grep or WebFetch.'},
+  {t:'Permission mode', d:'Controls what Claude may do without asking: default, accept edits, plan mode, or bypass. Cycle with Shift+Tab.'},
+  {t:'Context window', d:'Claude&rsquo;s short-term memory for the current session, measured in tokens. Check with /context, free space with /compact.'},
+  {t:'Token', d:'A small piece of text (roughly 3&ndash;4 characters) that models read and write. Context size and cost are measured in tokens.'},
+  {t:'Plan mode', d:'A read-only mode where Claude researches and writes a plan but cannot change files until you approve.'},
+  {t:'Headless mode', d:'Running Claude without the interactive screen using claude -p "prompt". Used in scripts and CI/CD.'}
 ];
 
 // â”€â”€ Cheat Sheet â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
