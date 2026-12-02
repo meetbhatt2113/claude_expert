@@ -4,11 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Claude Code Expert — Interactive Learning Platform</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--p:#2563eb;--pd:#1d4ed8;--pl:#dbeafe;--sec:#7c3aed;--ok:#059669;--warn:#d97706;--err:#dc2626;--bg:#f8fafc;--sur:#fff;--sur2:#f1f5f9;--tx:#1e293b;--txm:#64748b;--bd:#e2e8f0;--cbg:#0f172a;--ctx:#e2e8f0;--sw:280px;--hh:60px;--r:8px;--sh:0 1px 3px rgba(0,0,0,.1);--shl:0 10px 25px rgba(0,0,0,.14)}
-[data-theme=dark]{--bg:#0f172a;--sur:#1e293b;--sur2:#334155;--tx:#f1f5f9;--txm:#94a3b8;--bd:#334155;--pl:#1e3a8a;--cbg:#020617}
+:root{--p:#c15f3c;--pd:#9c4226;--pl:#f8e7df;--sec:#5b63c4;--ok:#059669;--warn:#d97706;--err:#dc2626;--bg:#f8fafc;--sur:#fff;--sur2:#f1f5f9;--tx:#1e293b;--txm:#64748b;--bd:#e2e8f0;--cbg:#0f172a;--ctx:#e2e8f0;--sw:280px;--hh:60px;--r:8px;--sh:0 1px 3px rgba(0,0,0,.1);--shl:0 10px 25px rgba(0,0,0,.14)}
+[data-theme=dark]{--bg:#0f172a;--sur:#1e293b;--sur2:#334155;--tx:#f1f5f9;--txm:#94a3b8;--bd:#334155;--pl:#45241b;--cbg:#020617}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.65;font-size:16px}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
 /* Header */
 .hdr{position:fixed;top:0;left:0;right:0;height:var(--hh);background:var(--sur);border-bottom:1px solid var(--bd);display:flex;align-items:center;padding:0 1.25rem;gap:.875rem;z-index:100;box-shadow:var(--sh)}
 .hdr-logo{font-weight:800;font-size:1.05rem;cursor:pointer;white-space:nowrap;color:var(--p)}
@@ -45,21 +48,21 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
 .ca{max-width:820px;margin:0 auto}
 /* Content */
 .l-crumb{font-size:.75rem;color:var(--txm);margin-bottom:.4rem;display:flex;align-items:center;gap:.4rem}
-.l-title{font-size:1.9rem;font-weight:800;line-height:1.2;margin-bottom:.75rem}
+.l-title{font-size:1.9rem;font-weight:800;line-height:1.2;margin-bottom:.75rem;letter-spacing:-.022em}
 .l-goal{display:flex;align-items:flex-start;gap:.65rem;background:var(--pl);border:1px solid var(--p);border-radius:var(--r);padding:.8rem 1rem;font-size:.88rem;color:var(--pd);margin-bottom:1.5rem}
-[data-theme=dark] .l-goal{color:#93c5fd}
-h2{font-size:1.35rem;font-weight:700;margin:1.75rem 0 .6rem;padding-bottom:.4rem;border-bottom:2px solid var(--bd)}
+[data-theme=dark] .l-goal{color:#e8b4a0}
+h2{font-size:1.35rem;font-weight:700;margin:1.75rem 0 .6rem;padding-bottom:.4rem;border-bottom:2px solid var(--bd);letter-spacing:-.012em}
 h3{font-size:1.05rem;font-weight:600;margin:1.25rem 0 .4rem}
 p{margin-bottom:.9rem}
 ul,ol{margin:.4rem 0 .9rem 1.5rem}li{margin-bottom:.35rem}strong{font-weight:600}
 /* Code */
 .cb{background:var(--cbg);border-radius:var(--r);margin:1rem 0;overflow:hidden;box-shadow:var(--sh)}
 .cb-hdr{display:flex;align-items:center;justify-content:space-between;padding:.45rem 1rem;background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.08);font-size:.72rem;color:#94a3b8}
-.cb pre{padding:1rem;overflow-x:auto;font-size:.84rem;line-height:1.75;color:var(--ctx);font-family:'Consolas','Monaco',monospace;white-space:pre}
+.cb pre{padding:1rem;overflow-x:auto;font-size:.84rem;line-height:1.75;color:var(--ctx);font-family:'JetBrains Mono','Consolas','Monaco',monospace;white-space:pre}
 .cpbtn{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);color:#94a3b8;cursor:pointer;padding:.2rem .55rem;border-radius:4px;font-size:.72rem}
 .cpbtn:hover{background:rgba(255,255,255,.18);color:#fff}
 .cpbtn.copied{background:var(--ok);border-color:var(--ok);color:#fff}
-code{font-family:'Consolas','Monaco',monospace;background:var(--sur2);color:var(--sec);padding:.12em .38em;border-radius:3px;font-size:.85em;border:1px solid var(--bd)}
+code{font-family:'JetBrains Mono','Consolas','Monaco',monospace;background:var(--sur2);color:var(--sec);padding:.12em .38em;border-radius:3px;font-size:.85em;border:1px solid var(--bd)}
 /* Callouts */
 .cal{border-left:4px solid;padding:.8rem 1rem;border-radius:0 var(--r) var(--r) 0;margin:1rem 0;font-size:.88rem}
 .cal-t{font-weight:700;margin-bottom:.35rem}
@@ -77,7 +80,7 @@ code{font-family:'Consolas','Monaco',monospace;background:var(--sur2);color:var(
 .expd{border:1px solid var(--bd);border-radius:var(--r);margin:.6rem 0;overflow:hidden}
 .expd summary{padding:.65rem 1rem;background:var(--sur2);cursor:pointer;font-size:.85rem;font-weight:600;list-style:none;display:flex;align-items:center;gap:.5rem}
 .expd summary:hover{background:var(--pl)}
-.expd summary::after{content:"â–¼";margin-left:auto;font-size:.7rem;color:var(--txm);transition:transform .2s}
+.expd summary::after{content:"▼";margin-left:auto;font-size:.7rem;color:var(--txm);transition:transform .2s}
 details.expd[open] summary::after{transform:rotate(180deg)}
 .expd-cnt{padding:1rem;background:var(--sur);border-top:1px solid var(--bd);font-size:.88rem}
 /* Quiz */
@@ -1364,7 +1367,7 @@ var MODULES = [
 
 ]; // end MODULES
 
-// â”€â”€ Glossary â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Glossary ──────────────────────────────────────────────────────────
 var GLOSSARY = [
   {t:'Agent', d:'A system that can take multi-step actions autonomously to accomplish a goal. Claude Code is an agentic tool.'},
   {t:'CLAUDE.md', d:'A Markdown file in a project (or globally) that Claude Code reads at startup for project context, conventions, and constraints.'},
@@ -1394,7 +1397,7 @@ var GLOSSARY = [
   {t:'Headless mode', d:'Running Claude without the interactive screen using claude -p "prompt". Used in scripts and CI/CD.'}
 ];
 
-// â”€â”€ Cheat Sheet â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Cheat Sheet ───────────────────────────────────────────────────────
 var CHEAT_SHEET = [
   {section:'Starting Claude Code', rows:[
     ['claude','Start an interactive session in the current folder'],
@@ -1432,7 +1435,7 @@ var CHEAT_SHEET = [
   ]}
 ];
 
-// â”€â”€ Troubleshooting â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Troubleshooting ───────────────────────────────────────────────────
 var TROUBLESHOOTING = [
   {q:'npm install fails with EACCES permission error',
    a:'On macOS/Linux try: <code>sudo npm install -g @anthropic-ai/claude-code</code><br>Better: use <strong>nvm</strong> to install Node.js without needing sudo.'},
@@ -1457,7 +1460,7 @@ var TROUBLESHOOTING = [
 ];
 
 
-// â”€â”€ Error safety net â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Error safety net ──────────────────────────────────────────────────
 window.onerror = function(msg, src, line) {
   document.getElementById('content').innerHTML =
     '<div style="padding:2rem;font-family:sans-serif">' +
@@ -1466,7 +1469,7 @@ window.onerror = function(msg, src, line) {
     '</div>';
 };
 
-// â”€â”€ Helpers â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Helpers ──────────────────────────────────────────────────────────
 var _codes = {};
 var currentLessonId = '';
 
@@ -1595,7 +1598,7 @@ function toggleBookmark(lesId,modId){
   else{bookmarks.push({lesId:lesId,modId:modId});toast('🔖 Lesson bookmarked! +5 XP');awardXP(5);}
   localStorage.setItem('cc-bookmarks',JSON.stringify(bookmarks));
   var btn=document.getElementById('bmBtn');
-  if(btn){var bm=bookmarks.some(function(b){return b.lesId===lesId;});btn.classList.toggle('bookmarked',bm);btn.innerHTML=bm?'🔖':'🏟';}
+  if(btn){var bm=bookmarks.some(function(b){return b.lesId===lesId;});btn.classList.toggle('bookmarked',bm);btn.innerHTML=bm?'★':'☆';}
   checkBadges();
 }
 function showBookmarks(){
@@ -1778,7 +1781,7 @@ function tbl(headers, rows) {
   return html + '</tbody></table>';
 }
 
-// â”€â”€ Progress â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Progress ──────────────────────────────────────────────────────────
 var progress = JSON.parse(localStorage.getItem('cc-prog') || '{}');
 var milestones = JSON.parse(localStorage.getItem('cc-ms') || '{}');
 
@@ -1813,20 +1816,20 @@ function updateProgressUI() {
   });
 }
 
-// â”€â”€ Toast â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Toast ─────────────────────────────────────────────────────────────
 function toast(msg) {
   var tc = document.getElementById('tc');
   var t = document.createElement('div');
-  t.className = 'toast'; t.textContent = '&#9989; ' + msg; t.innerHTML = '&#9989; ' + msg;
+  t.className = 'toast'; t.textContent = '✅ ' + msg;
   tc.appendChild(t);
   setTimeout(function(){ t.style.opacity='0'; t.style.transition='opacity .3s'; setTimeout(function(){ t.remove(); },300); }, 2200);
 }
 
-// â”€â”€ Modals â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Modals ─────────────────────────────────────────────────────────────
 function openModal(id){ document.getElementById(id).classList.add('open'); }
 function closeModal(id){ document.getElementById(id).classList.remove('open'); }
 
-// â”€â”€ Theme â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Theme ─────────────────────────────────────────────────────────────
 function toggleTheme() {
   var d = document.documentElement;
   var dark = d.dataset.theme === 'dark';
@@ -1840,7 +1843,7 @@ function toggleTheme() {
   if (t) { document.documentElement.dataset.theme = t; if (t==='dark') document.getElementById('thBtn').innerHTML='&#9728;&#65039;'; }
 })();
 
-// â”€â”€ Sidebar â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Sidebar ───────────────────────────────────────────────────────────
 function buildSidebar() {
   var sb = document.getElementById('sidebar');
   var html = '';
@@ -1871,7 +1874,7 @@ function togMod(btn) {
   btn.nextElementSibling.classList.toggle('open');
 }
 
-// â”€â”€ Navigation â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Navigation ────────────────────────────────────────────────────────
 function navTo(modId, lesId) {
   var mod = MODULES.find(function(m){ return m.id===modId; });
   var les = mod && mod.lessons.find(function(l){ return l.id===lesId; });
@@ -1914,14 +1917,14 @@ function renderLesson(mod, les) {
   var isDone = !!progress[les.id];
   var isBm = bookmarks.some(function(b){ return b.lesId===les.id; });
   var html =
-    '<div class="l-crumb"><span>' + mod.icon + ' ' + mod.title + '</span><span style="color:var(--bd)"> â€º </span><span>' + les.title + '</span></div>' +
+    '<div class="l-crumb"><span>' + mod.icon + ' ' + mod.title + '</span><span style="color:var(--bd)"> › </span><span>' + les.title + '</span></div>' +
     '<h1 class="l-title">' + les.title + '</h1>' +
     '<div class="l-goal">&#127919; <div><strong>Goal:</strong> ' + les.goal + '</div></div>' +
     '<div class="rtime">&#128337; ' + rt + ' &nbsp;&#9679;&nbsp; Press 1&ndash;4 to answer quizzes</div>' +
     contentHtml +
     notesHtml +
     '<div class="cmp-sec"><span class="cst">' + (isDone ? '&#9989; You completed this lesson!' : 'Mark this lesson as complete when you are done.') + '</span>' +
-    '<button id="bmBtn" class="bm-btn' + (isBm?' bookmarked':'') + '" onclick="toggleBookmark(\'' + les.id + '\',\'' + mod.id + '\')" title="Bookmark">' + (isBm?'&#128278;':'&#127991;') + '</button>' +
+    '<button id="bmBtn" class="bm-btn' + (isBm?' bookmarked':'') + '" onclick="toggleBookmark(\'' + les.id + '\',\'' + mod.id + '\')" title="Bookmark">' + (isBm?'★':'☆') + '</button>' +
     '<button class="btn ' + (isDone?'btn-s':'btn-ok') + '" onclick="markDone(\'' + les.id + '\')">' + (isDone?'Completed &#10003;':'Mark Complete') + '</button></div>' +
     '<div class="l-nav">' +
     (prev ? '<button class="btn btn-s" onclick="navTo(\'' + prevMod.id + '\',\'' + prev.id + '\')">&#8592; ' + prev.title + '</button>' : '<div></div>') +
@@ -1932,7 +1935,7 @@ function renderLesson(mod, les) {
   restoreQuizState(les.id);
 }
 
-// â”€â”€ Search â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Search ─────────────────────────────────────────────────────────────
 function doSearch(q) {
   var box = document.getElementById('srchRes');
   if (!q.trim()) { box.classList.remove('open'); return; }
@@ -1956,7 +1959,7 @@ function doSearch(q) {
   box.classList.add('open');
 }
 
-// â”€â”€ Welcome â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Welcome ────────────────────────────────────────────────────────────
 function showWelcome() {
   fadeNav(function(){
     document.querySelectorAll('.sb-l-btn').forEach(function(b){ b.classList.remove('active'); });
@@ -1979,12 +1982,12 @@ function showWelcome() {
   });
 }
 
-// â”€â”€ Mobile menu â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Mobile menu ───────────────────────────────────────────────────────
 document.getElementById('menuBtn').onclick = function() {
   document.getElementById('sidebar').classList.toggle('open');
 };
 
-// â”€â”€ Milestone toggle â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Milestone toggle ───────────────────────────────────────────────────
 function togMS(id) {
   milestones[id] = !milestones[id]; saveMilestones();
   var item = document.getElementById('ms-'+id);
@@ -1994,18 +1997,18 @@ function togMS(id) {
   }
 }
 
-// â”€â”€ Troubleshooting accordion â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Troubleshooting accordion ──────────────────────────────────────────
 function togTS(btn) {
   btn.nextElementSibling.classList.toggle('open');
 }
 
-// â”€â”€ Read time â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Read time ─────────────────────────────────────────────────────────
 function readTime(html) {
   var words = html.replace(/<[^>]+>/g, ' ').trim().split(/\s+/).length;
   return '~' + Math.max(1, Math.round(words / 200)) + ' min read';
 }
 
-// â”€â”€ Lesson notes â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Lesson notes ──────────────────────────────────────────────────────
 var _nsTimer;
 function saveNote(lid, val) {
   clearTimeout(_nsTimer);
@@ -2016,7 +2019,7 @@ function saveNote(lid, val) {
   }, 600);
 }
 
-// â”€â”€ Quiz persistence â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Quiz persistence ──────────────────────────────────────────────────
 function restoreQuizState(lesId) {
   var qs = JSON.parse(localStorage.getItem('cc-quiz') || '{}');
   var state = qs[lesId];
@@ -2037,7 +2040,7 @@ function restoreQuizState(lesId) {
   });
 }
 
-// â”€â”€ Reset progress â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Reset progress ────────────────────────────────────────────────────
 function resetProgress() {
   if (!confirm('Reset all progress? This clears completed lessons and quiz answers. This cannot be undone.')) return;
   progress = {}; milestones = {};
@@ -2048,7 +2051,7 @@ function resetProgress() {
   toast('Progress has been reset.');
 }
 
-// â”€â”€ Scroll: progress bar + back-to-top â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Scroll: progress bar + back-to-top ────────────────────────────────
 window.addEventListener('scroll', function() {
   var scrollable = document.documentElement.scrollHeight - window.innerHeight;
   var pct = scrollable > 0 ? (window.scrollY / scrollable * 100) : 0;
@@ -2058,7 +2061,7 @@ window.addEventListener('scroll', function() {
   if (btt) btt.classList.toggle('show', window.scrollY > 300);
 });
 
-// â”€â”€ Keyboard shortcuts: 1-4 for quiz options â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Keyboard shortcuts: 1-4 for quiz options ─────────────────────────
 document.addEventListener('keydown', function(e) {
   if (['INPUT','TEXTAREA','SELECT'].indexOf(e.target.tagName) >= 0) return;
   var n = parseInt(e.key);
@@ -2072,10 +2075,10 @@ document.addEventListener('keydown', function(e) {
 });
 
 // ═══════════════════════════════════════════════════════════════════
-// MODULES â€” each lesson.content is a lazy function called on render
+// MODULES — each lesson.content is a lazy function called on render
 // ═══════════════════════════════════════════════════════════════════
 
-// â”€â”€ Build Modals â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Build Modals ──────────────────────────────────────────────────────
 (function() {
   var gc = document.getElementById('glosContent');
   if (gc) {
@@ -2102,7 +2105,7 @@ document.addEventListener('keydown', function(e) {
   }
 })();
 
-// â”€â”€ Init â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// ── Init ──────────────────────────────────────────────────────────────
 buildSidebar();
 updateProgressUI();
 initStreak();
