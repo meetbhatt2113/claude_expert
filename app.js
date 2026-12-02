@@ -1534,6 +1534,7 @@ function buildSidebar() {
   html += '<button class="sb-mod-btn" onclick="openModal(\'glosModal\')">&#128214; Glossary</button>';
   html += '<button class="sb-mod-btn" onclick="openModal(\'csModal\')">&#9000; Cheat Sheet</button>';
   html += '<button class="sb-mod-btn" onclick="openModal(\'tsModal\')">&#128295; Troubleshooting</button>';
+  html += '<button class="sb-mod-btn" onclick="showBlog()">&#128240; New in AI</button>';
   sb.innerHTML = html;
   var first = sb.querySelector('.sb-lessons');
   if (first) first.classList.add('open');
@@ -1630,6 +1631,32 @@ function doSearch(q) {
 }
 
 // ── Welcome ────────────────────────────────────────────────────────────
+// ── Blog (auto-fetched AI news) ────────────────────────────
+function escHtml(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
+function blogSafeUrl(u){ u=String(u||''); return /^https?:\/\//i.test(u) ? u : '#'; }
+function blogTimeAgo(iso){ var d=new Date(iso), s=(Date.now()-d.getTime())/1000; if(isNaN(s)) return ''; if(s<3600) return Math.max(1,Math.round(s/60))+'m ago'; if(s<86400) return Math.round(s/3600)+'h ago'; if(s<604800) return Math.round(s/86400)+'d ago'; return d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}); }
+function showBlog(){
+  if(window.Home3D){ window.Home3D.hide(); }
+  fadeNav(function(){
+    document.querySelectorAll('.sb-l-btn').forEach(function(b){ b.classList.remove('active'); });
+    document.getElementById('content').innerHTML = '<div class="blog"><div class="blog-hd"><h1>&#128240; New in AI</h1><p class="blog-sub">Fresh AI headlines, updated automatically from news feeds.</p></div><div id="blogList" class="blog-list"><p class="blog-empty">Loading latest posts…</p></div></div>';
+    fetch('posts.json', { cache: 'no-cache' }).then(function(r){ return r.ok ? r.json() : []; }).then(function(posts){ renderBlogList(Array.isArray(posts)?posts:[]); }).catch(function(){ renderBlogList(null); });
+    window.scrollTo(0,0);
+  });
+}
+function renderBlogList(posts){
+  var box=document.getElementById('blogList'); if(!box) return;
+  if(posts===null){ box.innerHTML='<p class="blog-empty">Could not load posts right now. Please try again later.</p>'; return; }
+  if(!posts.length){ box.innerHTML='<p class="blog-empty">No posts yet — the daily updater will fill this in soon.</p>'; return; }
+  box.innerHTML = posts.map(function(p){
+    var src = p.source ? ('<span class="bp-src">'+escHtml(p.source)+'</span>') : '';
+    var sum = p.summary ? ('<p class="bp-sum">'+escHtml(p.summary)+'</p>') : '';
+    return '<a class="blog-card" href="'+escHtml(blogSafeUrl(p.link))+'" target="_blank" rel="noopener noreferrer">'+
+      '<div class="bp-meta">'+src+'<span class="bp-date">'+escHtml(blogTimeAgo(p.date))+'</span></div>'+
+      '<h3 class="bp-title">'+escHtml(p.title)+'</h3>'+sum+
+      '<span class="bp-read">Read article &#8599;</span></a>';
+  }).join('');
+}
 function showWelcome() {
   fadeNav(function(){
     document.querySelectorAll('.sb-l-btn').forEach(function(b){ b.classList.remove('active'); });

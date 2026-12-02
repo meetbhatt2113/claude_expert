@@ -1,5 +1,5 @@
 /* Claude Code Expert — service worker (offline cache) */
-var CACHE = 'cce-v2';
+var CACHE = 'cce-v4';
 var ASSETS = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.json', 'icon.svg', 'og-image.png'];
 
 self.addEventListener('install', function (e) {
@@ -24,6 +24,14 @@ self.addEventListener('activate', function (e) {
 
 self.addEventListener('fetch', function (e) {
   if (e.request.method !== 'GET') { return; }
+  // posts.json is dynamic: network-first so blog updates are not served stale
+  if (e.request.url.indexOf('posts.json') !== -1) {
+    e.respondWith(fetch(e.request).then(function (resp) {
+      var cp = resp.clone(); caches.open(CACHE).then(function (c) { c.put(e.request, cp); });
+      return resp;
+    }).catch(function () { return caches.match(e.request); }));
+    return;
+  }
   e.respondWith(
     caches.match(e.request).then(function (r) {
       return r || fetch(e.request).then(function (resp) {
