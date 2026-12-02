@@ -252,3 +252,19 @@ html{scroll-behavior:smooth}
 /* Page fade transition */
 #content{transition:opacity .18s ease}
 #content.fading{opacity:0}
+
+/* ── Blog (New in AI) ───────────────────────────── */
+.blog{max-width:820px;margin:0 auto}
+.blog-hd{margin-bottom:1.25rem}
+.blog-hd h1{font-size:1.9rem;font-weight:800;letter-spacing:-.022em}
+.blog-sub{color:var(--txm);font-size:.9rem;margin-top:.25rem}
+.blog-list{display:flex;flex-direction:column;gap:.7rem}
+.blog-empty{color:var(--txm);text-align:center;padding:2rem}
+.blog-card{display:block;text-decoration:none;color:inherit;background:var(--sur);border:1px solid var(--bd);border-radius:var(--r);padding:1rem 1.15rem;transition:.18s all}
+.blog-card:hover{border-color:var(--p);box-shadow:var(--shl);transform:translateY(-2px)}
+.bp-meta{display:flex;align-items:center;gap:.5rem;font-size:.72rem;color:var(--txm);margin-bottom:.35rem}
+.bp-src{font-weight:700;color:var(--p);text-transform:uppercase;letter-spacing:.04em}
+.bp-date{margin-left:auto}
+.bp-title{font-size:1.02rem;font-weight:700;line-height:1.35;margin:0}
+.bp-sum{font-size:.86rem;color:var(--txm);margin:.4rem 0 0}
+.bp-read{display:inline-block;margin-top:.55rem;font-size:.78rem;font-weight:600;color:var(--p)}

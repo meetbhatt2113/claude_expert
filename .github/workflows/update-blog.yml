@@ -1,0 +1,43 @@
+name: Update AI blog
+
+# Fetches fresh AI headlines into posts.json once a day (and on demand),
+# then commits the change so GitHub Pages redeploys with new posts.
+on:
+  schedule:
+    - cron: '0 6 * * *'   # every day at 06:00 UTC
+  workflow_dispatch: {}    # allow manual "Run workflow" from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-blog
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch AI news into posts.json
+        run: node .github/scripts/update-blog.mjs
+
+      - name: Commit if posts changed
+        run: |
+          if [ -n "$(git status --porcelain posts.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add posts.json
+            git commit -m "chore: update AI blog posts [skip ci]"
+            git push
+            echo "Pushed updated posts.json"
+          else
+            echo "No changes to posts.json"
+          fi
