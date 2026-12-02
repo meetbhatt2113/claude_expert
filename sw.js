@@ -1,6 +1,6 @@
 /* Claude Code Expert — service worker (offline cache) */
-var CACHE = 'cce-v3';
-var ASSETS = ['./', 'index.html', 'styles.css', 'app.js', 'scene3d.js', 'vendor/three.min.js', 'manifest.json', 'icon.svg', 'og-image.png'];
+var CACHE = 'cce-v2';
+var ASSETS = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.json', 'icon.svg', 'og-image.png'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(
