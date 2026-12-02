@@ -268,3 +268,6 @@ html{scroll-behavior:smooth}
 .bp-title{font-size:1.02rem;font-weight:700;line-height:1.35;margin:0}
 .bp-sum{font-size:.86rem;color:var(--txm);margin:.4rem 0 0}
 .bp-read{display:inline-block;margin-top:.55rem;font-size:.78rem;font-weight:600;color:var(--p)}
+
+.blog-updated{display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.02em;color:var(--ok);background:#ecfdf5;border:1px solid #a7f3d0;border-radius:20px;padding:.12rem .55rem;margin-left:.5rem;vertical-align:middle}
+[data-theme=dark] .blog-updated{background:#064e3b2e;border-color:#065f4655;color:#6ee7b7}
