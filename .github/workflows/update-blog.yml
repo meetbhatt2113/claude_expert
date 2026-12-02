@@ -1,10 +1,10 @@
 name: Update AI blog
 
-# Fetches fresh AI headlines into posts.json once a day (and on demand),
+# Fetches fresh AI headlines into posts.json every 6 hours (and on demand),
 # then commits the change so GitHub Pages redeploys with new posts.
 on:
   schedule:
-    - cron: '0 6 * * *'   # every day at 06:00 UTC
+    - cron: '0 */6 * * *'   # every 6 hours (00:00, 06:00, 12:00, 18:00 UTC)
   workflow_dispatch: {}    # allow manual "Run workflow" from the Actions tab
 
 permissions:

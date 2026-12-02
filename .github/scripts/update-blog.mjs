@@ -52,10 +52,13 @@ async function fetchFeed(url) {
 }
 
 async function main() {
-  let existing = [];
+  let existingPosts = [];
   if (existsSync(OUT)) {
-    try { existing = JSON.parse(readFileSync(OUT, 'utf8')); } catch { existing = []; }
-    if (!Array.isArray(existing)) existing = [];
+    try {
+      const raw = JSON.parse(readFileSync(OUT, 'utf8'));
+      if (Array.isArray(raw)) existingPosts = raw;
+      else if (raw && Array.isArray(raw.posts)) existingPosts = raw.posts;
+    } catch { existingPosts = []; }
   }
 
   const incoming = [];
@@ -65,7 +68,7 @@ async function main() {
   }
 
   const byLink = new Map();
-  for (const p of existing) if (p && p.link) byLink.set(p.link, p);
+  for (const p of existingPosts) if (p && p.link) byLink.set(p.link, p);
   let added = 0;
   for (const p of incoming) {
     if (!byLink.has(p.link)) { byLink.set(p.link, p); added++; }
@@ -75,13 +78,14 @@ async function main() {
     .sort((a, b) => new Date(b.date) - new Date(a.date))
     .slice(0, MAX_POSTS);
 
-  const before = JSON.stringify(existing);
-  const after = JSON.stringify(merged, null, 2);
-  if (before === JSON.stringify(merged)) {
-    console.log('No changes. (' + merged.length + ' posts, ' + added + ' new)');
+  // only rewrite when the post set actually changed (keeps updatedAt meaningful,
+  // avoids a noisy commit on every scheduled run)
+  if (JSON.stringify(merged) === JSON.stringify(existingPosts)) {
+    console.log('No content changes. (' + merged.length + ' posts)');
     return;
   }
-  writeFileSync(OUT, after + '\n');
+  const out = { updatedAt: new Date().toISOString(), posts: merged };
+  writeFileSync(OUT, JSON.stringify(out, null, 2) + '\n');
   console.log('Wrote ' + merged.length + ' posts (' + added + ' new).');
 }
 

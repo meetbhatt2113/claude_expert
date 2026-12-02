@@ -1639,12 +1639,14 @@ function showBlog(){
   if(window.Home3D){ window.Home3D.hide(); }
   fadeNav(function(){
     document.querySelectorAll('.sb-l-btn').forEach(function(b){ b.classList.remove('active'); });
-    document.getElementById('content').innerHTML = '<div class="blog"><div class="blog-hd"><h1>&#128240; New in AI</h1><p class="blog-sub">Fresh AI headlines, updated automatically from news feeds.</p></div><div id="blogList" class="blog-list"><p class="blog-empty">Loading latest posts…</p></div></div>';
-    fetch('posts.json', { cache: 'no-cache' }).then(function(r){ return r.ok ? r.json() : []; }).then(function(posts){ renderBlogList(Array.isArray(posts)?posts:[]); }).catch(function(){ renderBlogList(null); });
+    document.getElementById('content').innerHTML = '<div class="blog"><div class="blog-hd"><h1>&#128240; New in AI <span class="blog-updated" id="blogUpdated"></span></h1><p class="blog-sub">Fresh AI headlines, updated automatically from news feeds.</p></div><div id="blogList" class="blog-list"><p class="blog-empty">Loading latest posts…</p></div></div>';
+    fetch('posts.json', { cache: 'no-cache' }).then(function(r){ return r.ok ? r.json() : null; }).then(function(data){ if(data===null){ renderBlogList(null); return; } var posts = Array.isArray(data) ? data : ((data && data.posts) || []); var updated = Array.isArray(data) ? (posts[0] && posts[0].date) : (data && data.updatedAt); renderBlogList(posts, updated); }).catch(function(){ renderBlogList(null); });
     window.scrollTo(0,0);
   });
 }
-function renderBlogList(posts){
+function renderBlogList(posts, updated){
+  var badge=document.getElementById('blogUpdated');
+  if(badge){ badge.textContent = (posts && posts.length && updated) ? ('Updated ' + blogTimeAgo(updated)) : ''; }
   var box=document.getElementById('blogList'); if(!box) return;
   if(posts===null){ box.innerHTML='<p class="blog-empty">Could not load posts right now. Please try again later.</p>'; return; }
   if(!posts.length){ box.innerHTML='<p class="blog-empty">No posts yet — the daily updater will fill this in soon.</p>'; return; }
