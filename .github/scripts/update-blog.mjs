@@ -4,8 +4,10 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const FEEDS = [
-  'https://news.google.com/rss/search?q=artificial%20intelligence%20when%3A7d&hl=en-US&gl=US&ceid=US:en',
-  'https://news.google.com/rss/search?q=(large%20language%20model%20OR%20generative%20AI%20OR%20Claude%20AI)%20when%3A7d&hl=en-US&gl=US&ceid=US:en'
+  // Claude / Anthropic (wider window — this topic is less frequent)
+  'https://news.google.com/rss/search?q=(%22Claude%20AI%22%20OR%20Anthropic%20OR%20%22Claude%20Opus%22%20OR%20%22Claude%20Code%22%20OR%20%22Claude%20Sonnet%22)%20when%3A14d&hl=en-US&gl=US&ceid=US:en',
+  // LLM ecosystem
+  'https://news.google.com/rss/search?q=(%22large%20language%20model%22%20OR%20LLM%20OR%20%22generative%20AI%22%20OR%20ChatGPT%20OR%20%22GPT-5%22%20OR%20Gemini%20OR%20Llama%20OR%20Mistral%20OR%20%22AI%20model%22)%20when%3A7d&hl=en-US&gl=US&ceid=US:en'
 ];
 const MAX_POSTS = 40;
 const OUT = 'posts.json';
