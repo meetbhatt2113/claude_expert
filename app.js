@@ -1639,14 +1639,69 @@ function showBlog(){
   if(window.Home3D){ window.Home3D.hide(); }
   fadeNav(function(){
     document.querySelectorAll('.sb-l-btn').forEach(function(b){ b.classList.remove('active'); });
-    document.getElementById('content').innerHTML = '<div class="blog"><div class="blog-hd"><h1>&#128240; New in AI <span class="blog-updated" id="blogUpdated"></span></h1><p class="blog-sub">Fresh AI headlines, updated automatically from news feeds.</p></div><div id="blogList" class="blog-list"><p class="blog-empty">Loading latest posts…</p></div></div>';
-    fetch('posts.json', { cache: 'no-cache' }).then(function(r){ return r.ok ? r.json() : null; }).then(function(data){ if(data===null){ renderBlogList(null); return; } var posts = Array.isArray(data) ? data : ((data && data.posts) || []); var updated = Array.isArray(data) ? (posts[0] && posts[0].date) : (data && data.updatedAt); renderBlogList(posts, updated); }).catch(function(){ renderBlogList(null); });
+    document.getElementById('content').innerHTML = '<div class="blog"><div class="blog-hd"><h1>&#128240; New in AI <span class="blog-updated" id="blogUpdated"></span></h1><p class="blog-sub">Fresh AI headlines, pulled live from news feeds every time you open this page.</p></div><div id="blogList" class="blog-list"><p class="blog-empty">Loading latest posts…</p></div></div>';
+    var base = null;
+    fetch('posts.json', { cache: 'no-cache' }).then(function(r){ return r.ok ? r.json() : null; }).then(function(data){
+      if(data===null) return;
+      var posts = Array.isArray(data) ? data : ((data && data.posts) || []);
+      var updated = Array.isArray(data) ? (posts[0] && posts[0].date) : (data && data.updatedAt);
+      base = posts;
+      if(!document.getElementById('blogList').dataset.live) renderBlogList(posts, updated);
+    }).catch(function(){}).then(function(){
+      // Then pull live headlines straight from news feeds, so new stories show on every visit
+      return fetchLiveNews().then(function(live){
+        var merged = mergeBlogPosts(live, base || []);
+        var list = document.getElementById('blogList'); if(list) list.dataset.live = '1';
+        renderBlogList(merged, new Date().toISOString(), true);
+      });
+    }).catch(function(){ if(base===null) renderBlogList(null); });
     window.scrollTo(0,0);
   });
 }
-function renderBlogList(posts, updated){
+// Live news: Bing News RSS via rss2json (CORS-enabled). Cached 10 min per browser session.
+var LIVE_FEEDS = [
+  'https://www.bing.com/news/search?q=Anthropic+Claude&format=rss',
+  'https://www.bing.com/news/search?q=ChatGPT+OpenAI+Gemini+LLM&format=rss',
+  'https://www.bing.com/news/search?q=generative+AI+model&format=rss'
+];
+function fetchLiveNews(){
+  try { var c = JSON.parse(sessionStorage.getItem('cc-live-news')||'null'); if(c && Date.now()-c.t < 600000 && c.posts.length) return Promise.resolve(c.posts); } catch(e){}
+  var reqs = LIVE_FEEDS.map(function(f){
+    var ctl = window.AbortController ? new AbortController() : null;
+    var timer = ctl ? setTimeout(function(){ ctl.abort(); }, 8000) : 0;
+    return fetch('https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(f), ctl ? { signal: ctl.signal } : {})
+      .then(function(r){ clearTimeout(timer); return r.ok ? r.json() : null; })
+      .then(function(d){ return (d && d.status==='ok' && d.items) ? d.items.map(liveItemToPost).filter(Boolean) : []; })
+      .catch(function(){ return []; });
+  });
+  return Promise.all(reqs).then(function(lists){
+    var posts = [].concat.apply([], lists);
+    if(!posts.length) throw new Error('no live news');
+    try { sessionStorage.setItem('cc-live-news', JSON.stringify({ t: Date.now(), posts: posts })); } catch(e){}
+    return posts;
+  });
+}
+function liveItemToPost(it){
+  var link = String(it.link||''), m = link.match(/[?&]url=([^&]+)/);
+  if(m){ try { link = decodeURIComponent(m[1]); } catch(e){} }
+  if(!/^https?:\/\//i.test(link)) return null;
+  var host = ''; try { host = new URL(link).hostname.replace(/^www\./,''); } catch(e){}
+  var d = new Date(String(it.pubDate||'').replace(' ','T') + 'Z');
+  var tmp = document.createElement('div'); tmp.innerHTML = it.description || '';
+  return { title: String(it.title||'').trim(), link: link, source: host, summary: (tmp.textContent||'').trim().slice(0,220), date: isNaN(d) ? new Date().toISOString() : d.toISOString() };
+}
+function mergeBlogPosts(a, b){
+  var seen = {}, out = [];
+  a.concat(b).forEach(function(p){
+    if(!p || !p.title) return;
+    var k = p.title.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().slice(0,60);
+    if(seen[k] || seen[p.link]) return; seen[k] = seen[p.link] = 1; out.push(p);
+  });
+  return out.sort(function(x,y){ return new Date(y.date) - new Date(x.date); }).slice(0, 50);
+}
+function renderBlogList(posts, updated, live){
   var badge=document.getElementById('blogUpdated');
-  if(badge){ badge.textContent = (posts && posts.length && updated) ? ('Updated ' + blogTimeAgo(updated)) : ''; }
+  if(badge){ badge.textContent = (posts && posts.length && updated) ? (live ? '● Live' : ('Updated ' + blogTimeAgo(updated))) : ''; }
   var box=document.getElementById('blogList'); if(!box) return;
   if(posts===null){ box.innerHTML='<p class="blog-empty">Could not load posts right now. Please try again later.</p>'; return; }
   if(!posts.length){ box.innerHTML='<p class="blog-empty">No posts yet — the daily updater will fill this in soon.</p>'; return; }

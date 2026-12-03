@@ -1,5 +1,5 @@
 /* Claude Code Expert — service worker (offline cache) */
-var CACHE = 'cce-v4';
+var CACHE = 'cce-v5';
 var ASSETS = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.json', 'icon.svg', 'og-image.png'];
 
 self.addEventListener('install', function (e) {
