@@ -203,6 +203,7 @@ var MODULES = [
       'Ask: <em>&ldquo;Which tools did you use to answer my last question?&rdquo;</em>',
       'Explain the word &ldquo;harness&rdquo; to a friend using the car or horse example'
     ],'Try It: Spot the Words in Action'),
+    tryit('ti-compact','Inside Claude Code: your context window is almost full. Summarize the conversation to free up space.',['/compact',/^\/compact\s.+/],'It is a slash command. The word means &ldquo;make smaller&rdquo;.','Conversation compacted — context freed.'),
     quizBlock([
       {q:'What is the "harness" in Claude Code?',opts:['The AI model itself','The program around the model that runs tools, checks permissions and fires hooks','A type of plugin','A git branch'],ans:1,exp:'The model only thinks and writes text; the harness turns that into real actions on your computer.'},
       {q:'What is a hook?',opts:['A prompt you type','A command that runs automatically when an event happens','A kind of model','A file Claude reads at startup'],ans:1,exp:'Hooks are "when this happens, do that" rules configured in settings.json and run by the harness.'},
@@ -212,31 +213,34 @@ var MODULES = [
     ])
    ].join(''); }
   },
-  {id:'gs-install', title:'Installation Guide', tags:'install npm node setup authentication api key',
-   goal:'Install Claude Code on your computer and authenticate successfully',
+  {id:'gs-install', title:'Installation Guide', tags:'install native installer homebrew winget npm setup authentication login api key',
+   updated:'2026-12-03',
+   goal:'Install Claude Code on your computer and sign in successfully',
    content: function() { return [
     '<h2>What You Need</h2>',
-    '<ul><li><strong>Node.js</strong> version 18 or higher</li><li><strong>npm</strong> (comes with Node.js)</li><li>An <strong>Anthropic account</strong> (free tier works)</li><li>A <strong>terminal</strong></li></ul>',
-    cal('warn','Windows Users','On Windows, use <strong>PowerShell</strong> or <strong>Command Prompt</strong>. Some commands differ slightly.'),
-    '<h2>Step 1 &mdash; Install Node.js</h2>',
-    '<p>Go to <strong>nodejs.org</strong>, download the LTS version, and run the installer.</p>',
-    cb('bash','node --version\nnpm --version','Terminal &mdash; verify Node.js'),
-    '<h2>Step 2 &mdash; Install Claude Code</h2>',
-    cb('bash','npm install -g @anthropic-ai/claude-code','Terminal'),
-    '<p>The <code>-g</code> flag installs it <strong>globally</strong> so you can use <code>claude</code> from any folder.</p>',
-    '<h2>Step 3 &mdash; Verify</h2>',
+    '<ul><li>A computer running <strong>macOS</strong>, <strong>Linux</strong>, <strong>Windows</strong> or WSL</li><li>A <strong>Claude account on a paid plan</strong> (Pro, Max, Team or Enterprise) <em>or</em> an <strong>Anthropic Console</strong> account with API credits</li><li>A <strong>terminal</strong> (see the next lesson if you have never used one)</li></ul>',
+    cal('info','No Node.js needed any more','Older guides tell you to install Node.js and run <code>npm install -g @anthropic-ai/claude-code</code>. That still works but is <strong>deprecated</strong>. The native installer below is simpler and keeps Claude Code updated automatically.'),
+    '<h2>Step 1 &mdash; Install Claude Code</h2>',
+    '<p>Pick the line for your system and paste it into your terminal:</p>',
+    cb('bash','# macOS, Linux or WSL\ncurl -fsSL https://claude.ai/install.sh | bash\n\n# Windows PowerShell\nirm https://claude.ai/install.ps1 | iex','Terminal &mdash; native installer (recommended)'),
+    expd('Prefer a package manager?', cb('bash','# macOS (Homebrew)\nbrew install --cask claude-code\n\n# Windows (WinGet)\nwinget install Anthropic.ClaudeCode','Package managers') + '<p>Package-manager installs update through that package manager.</p>'),
+    '<h2>Step 2 &mdash; Verify</h2>',
     cb('bash','claude --version','Terminal'),
-    '<h2>Step 4 &mdash; Authenticate</h2>',
-    '<p>Run <code>claude</code> for the first time. It will open a browser to log in with your Anthropic account:</p>',
+    tryit('ti-version','Check that Claude Code is installed by printing its version.',['claude --version','claude -v'],'Run the program name, then the flag that prints the version: <code>--version</code>.','2.1.335 (Claude Code)'),
+    '<h2>Step 3 &mdash; Sign In</h2>',
+    '<p>Run <code>claude</code> for the first time. It opens your browser so you can sign in with your Claude account:</p>',
     cb('bash','claude','Terminal &mdash; first run'),
-    '<p>Or set your API key as an environment variable:</p>',
+    '<p>Using API credits instead of a Claude plan? Set your API key as an environment variable:</p>',
     cb('bash','# macOS / Linux\nexport ANTHROPIC_API_KEY="sk-ant-..."\n\n# Windows PowerShell\n$env:ANTHROPIC_API_KEY="sk-ant-..."','Terminal &mdash; API key'),
     cal('warn','Keep Your Key Secret','Never put your API key in code you will commit to GitHub. Use environment variables.'),
-    exbox(['Open your terminal','Run <code>node --version</code> &mdash; you should see v18+ ','Run <code>npm install -g @anthropic-ai/claude-code</code>','Run <code>claude --version</code> to confirm','Run <code>claude</code> and authenticate'],'Hands-On: Install Claude Code'),
-    expd('npm says permission denied','On macOS/Linux try: <code>sudo npm install -g @anthropic-ai/claude-code</code><br>Or use nvm (Node Version Manager) to install Node without needing sudo.'),
+    cal('ok','Something not working?','Run <code>claude doctor</code> &mdash; it checks your installation and tells you what to fix. The official setup guide is at <a href="https://code.claude.com/docs/en/setup" target="_blank" rel="noopener noreferrer">code.claude.com/docs/en/setup</a>.'),
+    exbox(['Open your terminal','Run the install command for your system','Close and reopen the terminal so the <code>claude</code> command is found','Run <code>claude --version</code> to confirm','Run <code>claude</code> and sign in'],'Hands-On: Install Claude Code'),
+    expd('"claude: command not found" after installing','Close the terminal and open a new one so it picks up the updated PATH. If it still fails, run the installer again and read the last lines it prints: they say where <code>claude</code> was installed.'),
+    expd('Already installed with npm?','Run <code>claude install</code> to switch to the native installer. Then you can remove the old copy with <code>npm uninstall -g @anthropic-ai/claude-code</code>.'),
     quizBlock([
-      {q:'What flag installs Claude Code globally?',opts:['-l local','-g global','-s save','-d dev'],ans:1},
-      {q:'Where should you NOT put your API key?',opts:['In an environment variable','In a .env file','Hardcoded in source code','In a secrets manager'],ans:2}
+      {q:'What is the recommended way to install Claude Code today?',opts:['npm install -g','The native installer script','Download a ZIP from GitHub','Build it from source'],ans:1,exp:'The native installer needs no Node.js and updates itself. npm installs are deprecated.'},
+      {q:'Which command checks your installation for problems?',opts:['claude fix','claude doctor','claude --repair','claude status'],ans:1},
+      {q:'Where should you NOT put your API key?',opts:['In an environment variable','In a .env file that is git-ignored','Hardcoded in source code','In a secrets manager'],ans:2}
     ])
    ].join(''); }
   },
@@ -251,6 +255,8 @@ var MODULES = [
     '<h2>Navigation Example</h2>',
     cb('bash','pwd\n# /Users/yourname\n\nls\n# Desktop  Documents  projects\n\ncd projects\nls\n# calculator  portfolio  todo-app\n\ncd todo-app\npwd\n# /Users/yourname/projects/todo-app','Terminal &mdash; navigating folders'),
     cal('info','Tab Completion','Press <strong>Tab</strong> after typing part of a name and the terminal will complete it. Press <strong>Up arrow</strong> to recall previous commands.'),
+    tryit('ti-pwd','Show which folder you are in right now.',['pwd'],'It stands for <strong>p</strong>rint <strong>w</strong>orking <strong>d</strong>irectory.','/Users/yourname/projects'),
+    tryit('ti-cdup','You are in <code>projects/todo-app</code>. Go back up one folder.',['cd ..','cd ../'],'Use <code>cd</code> with the two-dot shortcut that means &ldquo;the folder above&rdquo;.','(now in /Users/yourname/projects)'),
     exbox(['Open your terminal','Type <code>pwd</code> and press Enter &mdash; see your current location','Type <code>ls</code> (or <code>dir</code>) to see files','Type <code>cd Desktop</code> to go to the Desktop','Type <code>cd ..</code> to go back','Type <code>mkdir claude-practice</code> to create a folder'],'Hands-On: Navigate the Terminal'),
     quizBlock([
       {q:'Which command shows you which folder you are in?',opts:['ls','pwd','cd','mkdir'],ans:1},
@@ -266,7 +272,8 @@ var MODULES = [
     '<p>Navigate to your project folder, then start Claude Code:</p>',
     cb('bash','cd /path/to/your/project\nclaude','Terminal'),
     '<p>You will see a prompt waiting for input:</p>',
-    cb('bash','  Claude Code v1.x.x\n  Working in: /path/to/project\n\n> ','Claude Code is ready'),
+    cb('bash','  Claude Code v2.x\n  Working in: /path/to/project\n\n> ','Claude Code is ready'),
+    tryit('ti-start','You are already inside your project folder. Start Claude Code.',['claude'],'Just type the program name and press Enter.','Claude Code v2.x — Working in: ~/projects/todo-app'),
     '<h2>Your First Prompts</h2>',
     cb('bash','> What files are in this project?\n> Give me an overview of what this project does\n> Find any TODO comments in the code','Inside Claude Code'),
     '<h2>Built-in Slash Commands</h2>',
@@ -476,6 +483,7 @@ var MODULES = [
    goal:'Write an effective CLAUDE.md so Claude understands your project without re-explaining every session',
    content: function() { return [
     '<h2>What is CLAUDE.md?</h2>',
+    tryit('ti-init','Inside Claude Code: have Claude write a starter CLAUDE.md for your project.',['/init'],'It is a 4-letter slash command, short for &ldquo;initialize&rdquo;.','Analyzing your codebase… Created CLAUDE.md'),
     '<p>CLAUDE.md is a file you create in your project root. Every time you start Claude Code in that folder, it reads CLAUDE.md first. This gives Claude context so you do not have to repeat the same explanations session after session.</p>',
     '<h2>What to Include</h2>',
     '<ul><li><strong>Project overview:</strong> What does this project do, in one paragraph</li><li><strong>Tech stack:</strong> Languages, frameworks, database</li><li><strong>File structure:</strong> Where important things live</li><li><strong>How to run and test:</strong> Commands to start, build, and test</li><li><strong>Conventions:</strong> Naming rules, code style</li><li><strong>Do Not:</strong> Things Claude must NOT do</li></ul>',
@@ -649,14 +657,19 @@ var MODULES = [
     ])
    ].join(''); }
   },
-  {id:'adv-mcp', title:'MCP Integrations', tags:'MCP model context protocol server tools integration external github database',
+  {id:'adv-mcp', title:'MCP Integrations', tags:'MCP model context protocol server tools integration external github database mcp.json claude mcp add',
+   updated:'2026-12-03',
    goal:'Understand MCP and how to connect Claude Code to external tools and services',
    content: function() { return [
     '<h2>What is MCP?</h2>',
     '<p><strong>MCP</strong> (Model Context Protocol) is an open standard that lets Claude connect to external tools and data sources. MCP servers are the plugs; Claude Code is the socket. Each plug gives Claude new capabilities.</p>',
-    '<ol><li>An <strong>MCP server</strong> runs on your machine (or remotely)</li><li>Claude Code connects to it via <code>settings.json</code></li><li>The server exposes <strong>tools</strong> that Claude can call</li><li>Claude calls these tools as part of answering your prompts</li></ol>',
-    '<div class="sfile"><div class="sfile-name">&#128196; .claude/settings.json</div>' +
-    cb('json','{\n  "mcpServers": {\n    "github": {\n      "command": "npx",\n      "args": ["-y", "@modelcontextprotocol/server-github"],\n      "env": { "GITHUB_TOKEN": "$GITHUB_TOKEN" }\n    },\n    "filesystem": {\n      "command": "npx",\n      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/your/project"]\n    }\n  }\n}','settings.json with MCP') + '</div>',
+    '<ol><li>An <strong>MCP server</strong> runs on your machine (or remotely)</li><li>You register it with <code>claude mcp add</code> (or in a <code>.mcp.json</code> file)</li><li>The server exposes <strong>tools</strong> that Claude can call</li><li>Claude calls these tools as part of answering your prompts</li></ol>',
+    '<h2>Add a Server from the Terminal</h2>',
+    cb('bash','# A local server (everything after -- is the command that starts it)\nclaude mcp add filesystem -- npx -y @modelcontextprotocol/server-filesystem /your/project\n\n# A remote server over HTTP\nclaude mcp add --transport http my-server https://example.com/mcp\n\n# Share it with your team (writes .mcp.json in the project)\nclaude mcp add --scope project filesystem -- npx -y @modelcontextprotocol/server-filesystem .\n\n# See what is connected\nclaude mcp list','Terminal'),
+    '<p>Inside a session, <code>/mcp</code> shows each server&rsquo;s status and lets you sign in to servers that need it.</p>',
+    '<div class="sfile"><div class="sfile-name">&#128196; .mcp.json (project scope, safe to commit)</div>' +
+    cb('json','{\n  "mcpServers": {\n    "github": {\n      "command": "npx",\n      "args": ["-y", "@modelcontextprotocol/server-github"],\n      "env": { "GITHUB_TOKEN": "${GITHUB_TOKEN}" }\n    }\n  }\n}','.mcp.json') + '</div>',
+    tryit('ti-mcplist','In your terminal, list the MCP servers Claude Code is connected to.',['claude mcp list'],'Start with <code>claude mcp</code>, then the word that means &ldquo;show them all&rdquo;.','filesystem: npx -y @modelcontextprotocol/server-filesystem — ✓ Connected'),
     tbl(['MCP Server','What Claude Can Do'],[
       ['GitHub MCP','Read/create issues, PRs, check CI status'],
       ['Filesystem MCP','Enhanced file access with specific paths'],
@@ -668,13 +681,14 @@ var MODULES = [
     exbox([
       'Think: what external tool would most help Claude work on your project?',
       'Find the MCP server for that tool',
-      'Add it to <code>.claude/settings.json</code> under <code>mcpServers</code>',
+      'Add it with <code>claude mcp add &lt;name&gt; -- &lt;command&gt;</code>',
+      'Run <code>claude mcp list</code> to check it connected',
       'Start Claude Code and ask a question that uses the new server',
       'Example with GitHub: <code>What are the open issues in this repo?</code>'
     ],'Hands-On: Connect an MCP Server'),
     quizBlock([
       {q:'What does MCP stand for?',opts:['Multi-Claude Processing','Model Context Protocol','Machine Connection Plugin','Modular Claude Plugin'],ans:1},
-      {q:'Where do you configure MCP servers?',opts:['CLAUDE.md','package.json','.claude/settings.json','~/.npmrc'],ans:2}
+      {q:'Which file shares project MCP servers with your team?',opts:['CLAUDE.md','package.json','.mcp.json','~/.npmrc'],ans:2,exp:'<code>claude mcp add --scope project</code> writes the server to <code>.mcp.json</code>, which you commit so teammates get it too.'}
     ])
    ].join(''); }
   }
@@ -815,7 +829,7 @@ var MODULES = [
       return '<li class="ms-item' + (done?' done':'') + '" id="ms-' + m.id + '">' +
         '<div class="ms-num">' + (done ? '&#10003;' : m.n) + '</div>' +
         '<div class="ms-body"><h4>' + m.t + '</h4><p>' + m.d + '</p></div>' +
-        '<span class="ms-chk" onclick="togMS(\'' + m.id + '\')" title="Toggle complete">' + (done ? '&#9989;' : '&#11036;') + '</span>' +
+        '<span class="ms-chk" role="button" tabindex="0" aria-label="Toggle milestone complete" onclick="togMS(\'' + m.id + '\')" title="Toggle complete">' + (done ? '&#9989;' : '&#11036;') + '</span>' +
         '</li>';
     }).join('') + '</ul>';
     return [
@@ -959,20 +973,25 @@ var MODULES = [
 ,
 {id:'real-world', icon:'&#127758;', title:'Real World Workflows', desc:'CI/CD, code reviews, refactoring, and team workflows',
  lessons:[
-  {id:'rw-cicd', title:'Claude Code in CI/CD Pipelines', tags:'CI CD pipeline github actions automation test deploy headless',
+  {id:'rw-cicd', title:'Claude Code in CI/CD Pipelines', tags:'CI CD pipeline github actions automation test deploy headless print max-turns',
+   updated:'2026-12-03',
    goal:'Learn how to run Claude Code headlessly inside CI/CD pipelines for automated code review and fixes',
    content: function() { return [
     '<h2>Running Claude Code Non-Interactively</h2>',
     '<p>Claude Code can run in <strong>headless mode</strong> inside automated pipelines &mdash; no terminal, no interaction.</p>',
     cb('bash','# Basic headless usage\nclaude --print "Review this diff for bugs" < diff.txt\n\n# With a specific task\nclaude --print "Fix all TypeScript errors" --allowedTools Edit,Read\n\n# Pipe output to a file\nclaude --print "Generate tests for src/auth.ts" > tests/auth.test.ts','Headless Mode'),
     '<h2>GitHub Actions Example</h2>',
-    cb('yaml','name: AI Code Review\non: [pull_request]\njobs:\n  review:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v3\n      - name: Run Claude Review\n        env:\n          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}\n        run: |\n          claude --print "Review this PR for bugs and style issues" \\\n            --allowedTools Read,Glob','CI/CD Pipeline'),
+    cb('yaml','name: AI Code Review\non: [pull_request]\njobs:\n  review:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - name: Install Claude Code\n        run: |\n          curl -fsSL https://claude.ai/install.sh | bash\n          echo "$HOME/.local/bin" >> "$GITHUB_PATH"\n      - name: Run Claude Review\n        env:\n          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}\n        run: |\n          claude --print "Review this PR for bugs and style issues" \\\n            --allowedTools "Read,Glob,Grep" --max-turns 5','CI/CD Pipeline'),
+    cal('info','There is an official GitHub Action','Anthropic publishes <a href="https://github.com/anthropics/claude-code-action" target="_blank" rel="noopener noreferrer">anthropics/claude-code-action</a>. It installs Claude Code for you, lets people mention <code>@claude</code> in issues and pull requests, and posts the results as comments. Use it instead of the hand-written steps above when you can.'),
+    tryit('ti-print','Ask Claude to summarize README.md in one go, without opening an interactive session.',[/^claude\s+(-p|--print)\s+(".+"|'.+')$/],'Use the flag that prints the answer and exits (<code>-p</code> or <code>--print</code>), then your request in quotes.','README.md describes a todo app with…'),
     '<h2>Key Flags for Automation</h2>',
     tbl(['Flag','Purpose'],
       [['<code>--print</code>','Output response to stdout instead of interactive mode'],
        ['<code>--allowedTools</code>','Whitelist only specific tools for safety'],
-       ['<code>--model</code>','Choose the model (default: claude-sonnet-4-6)'],
-       ['<code>--maxTokens</code>','Limit response size for cost control']]),
+       ['<code>--model</code>','Choose the model: an alias such as <code>sonnet</code> or <code>opus</code>, or a full model ID'],
+       ['<code>--max-turns</code>','Stop after this many agent turns, so a run cannot loop forever'],
+       ['<code>--max-budget-usd</code>','Stop once the run has spent this many dollars'],
+       ['<code>--output-format json</code>','Print machine-readable JSON for the next step of your pipeline']]),
     quizBlock([
       {q:'Which flag makes Claude Code run non-interactively in a pipeline?',opts:['--silent','--print','--batch','--ci'],ans:1,exp:'--print outputs the result to stdout and exits without interactive prompts.'},
       {q:'What environment variable must be set for Claude Code in CI?',opts:['CLAUDE_KEY','API_KEY','ANTHROPIC_API_KEY','CC_TOKEN'],ans:2,exp:'ANTHROPIC_API_KEY is required for Claude Code to authenticate with the Anthropic API.'}
@@ -1251,7 +1270,7 @@ function showBookmarks(){
     var mod=MODULES.find(function(m){return m.id===b.modId;});
     var les=mod&&mod.lessons.find(function(l){return l.id===b.lesId;});
     if(!les)return '';
-    return '<div class="lb-row" style="cursor:pointer" onclick="fadeNav(function(){navTo(\''+b.modId+'\',\''+b.lesId+'\');closeModal(\'bmModal\');})">'+
+    return '<div class="lb-row" role="button" tabindex="0" style="cursor:pointer" onclick="fadeNav(function(){navTo(\''+b.modId+'\',\''+b.lesId+'\');closeModal(\'bmModal\');})">'+
       '<span style="font-size:1.1rem">'+mod.icon+'</span>'+
       '<span style="flex:1"><strong>'+les.title+'</strong><br><span style="font-size:.75rem;color:var(--txm)">'+mod.title+'</span></span>'+
       '<button onclick="event.stopPropagation();toggleBookmark(\''+b.lesId+'\',\''+b.modId+'\')" style="background:none;border:none;cursor:pointer;color:var(--err);font-size:.85rem;padding:.2rem .4rem">×</button></div>';
@@ -1322,13 +1341,14 @@ function addToLeaderboard(){
   leaderboard.sort(function(a,b){return b.xp-a.xp;});
   localStorage.setItem('cc-leaderboard',JSON.stringify(leaderboard));
   renderLeaderboard();
+  toast('Score saved');
 }
 function renderLeaderboard(){
   var el=document.getElementById('lbList');if(!el)return;
-  if(!leaderboard.length){el.innerHTML='<p style="text-align:center;color:var(--txm);padding:1rem">No entries yet. Add yourself!</p>';return;}
+  if(!leaderboard.length){el.innerHTML='<p style="text-align:center;color:var(--txm);padding:1rem">No scores saved yet. Save your first one above.</p>';return;}
   var m=['🥇','🥈','🥉'];
   el.innerHTML=leaderboard.slice(0,10).map(function(e,i){
-    return '<div class="lb-row"><span class="lb-rank">'+(m[i]||(i+1))+'</span><span class="lb-name">'+e.name+'</span><span style="font-size:.75rem;color:var(--txm);margin-right:.5rem">'+e.lessons+' lessons</span><span class="lb-xp">'+e.xp+' XP</span></div>';
+    return '<div class="lb-row"><span class="lb-rank">'+(m[i]||(i+1))+'</span><span class="lb-name">'+escHtml(e.name)+'</span><span style="font-size:.75rem;color:var(--txm);margin-right:.5rem">'+e.lessons+' lessons</span><span class="lb-xp">'+e.xp+' XP</span></div>';
   }).join('');
 }
 
@@ -1393,7 +1413,7 @@ function quizBlock(qs) {
   qs.forEach(function(q, qi) {
     html += '<div class="q-item" data-qi="' + qi + '"><p>' + (qi+1) + '. ' + q.q + '</p><div class="q-opts">';
     q.opts.forEach(function(o, oi) {
-      html += '<div class="q-opt" data-iscorrect="' + (q.ans===oi) + '" onclick="ansQ(this,' + (q.ans===oi) + ')">' + o + '</div>';
+      html += '<div class="q-opt" role="button" tabindex="0" data-iscorrect="' + (q.ans===oi) + '" onclick="ansQ(this,' + (q.ans===oi) + ')">' + o + '</div>';
     });
     var expText = q.exp ? q.exp : ('The correct answer is: <strong>' + q.opts[q.ans] + '</strong>');
     html += '</div><div class="q-exp">&#128161; ' + expText + '</div></div>';
@@ -1439,6 +1459,44 @@ function showCorrectAnswer(text) {
     el.style.opacity = '0'; el.style.transition = 'opacity .4s';
     setTimeout(function(){ el.remove(); }, 400);
   }, 5000);
+}
+
+// "Try it" terminal: learner types a command, gets feedback. Answers live in TRYIT (not in the HTML).
+var TRYIT = {};
+var tryitDone = JSON.parse(localStorage.getItem('cc-tryit') || '{}');
+function tryit(id, task, answers, hint, output) {
+  TRYIT[id] = { answers: answers, hint: hint, output: output || 'Done.', fails: 0 };
+  var done = !!tryitDone[id];
+  return '<div class="tryit' + (done ? ' solved' : '') + '" id="' + id + '">' +
+    '<div class="ti-t">&#9000;&#65039; Try it <span class="ti-badge">' + (done ? '&#10003; solved' : '+10 XP') + '</span></div>' +
+    '<p class="ti-task">' + task + '</p>' +
+    '<div class="ti-term"><span class="ti-ps" aria-hidden="true">$</span>' +
+    '<input class="ti-in" type="text" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Type your command" placeholder="type a command, then press Enter" onkeydown="if(event.key===\'Enter\'){tryCheck(\'' + id + '\')}">' +
+    '<button class="ti-run" onclick="tryCheck(\'' + id + '\')">Run</button></div>' +
+    '<div class="ti-out" aria-live="polite"></div></div>';
+}
+function tryNorm(v) { return String(v || '').replace(/^\s*[$>]\s*/, '').replace(/\s+/g, ' ').trim(); }
+function tryCheck(id) {
+  var t = TRYIT[id], box = document.getElementById(id); if (!t || !box) return;
+  var inp = box.querySelector('.ti-in'), out = box.querySelector('.ti-out');
+  var v = tryNorm(inp.value); if (!v) { inp.focus(); return; }
+  var ok = t.answers.some(function(a){ return (a instanceof RegExp) ? a.test(v) : tryNorm(a).toLowerCase() === v.toLowerCase(); });
+  if (ok) {
+    out.className = 'ti-out ok';
+    out.innerHTML = '<div class="ti-echo">$ ' + escHtml(v) + '</div><div>' + escHtml(t.output) + '</div><div class="ti-msg">&#9989; Correct!</div>';
+    if (!tryitDone[id]) {
+      tryitDone[id] = true; localStorage.setItem('cc-tryit', JSON.stringify(tryitDone));
+      awardXP(10); toast('+10 XP — nice command!');
+    }
+    box.classList.add('solved'); box.querySelector('.ti-badge').innerHTML = '&#10003; solved';
+  } else {
+    t.fails++;
+    out.className = 'ti-out err';
+    var first = (t.answers[0] instanceof RegExp) ? '' : String(t.answers[0]);
+    out.innerHTML = '<div class="ti-echo">$ ' + escHtml(v) + '</div><div class="ti-msg">Not quite. ' +
+      (t.fails >= 1 ? '<strong>Hint:</strong> ' + t.hint : '') + '</div>' +
+      (t.fails >= 2 && first ? '<button class="ti-show" onclick="var i=this.closest(\'.tryit\').querySelector(\'.ti-in\');i.value=' + escHtml(JSON.stringify(first)) + ';i.focus()">Show answer</button>' : '');
+  }
 }
 
 function tbl(headers, rows) {
@@ -1534,7 +1592,9 @@ function buildSidebar() {
   html += '<button class="sb-mod-btn" onclick="openModal(\'glosModal\')">&#128214; Glossary</button>';
   html += '<button class="sb-mod-btn" onclick="openModal(\'csModal\')">&#9000; Cheat Sheet</button>';
   html += '<button class="sb-mod-btn" onclick="openModal(\'tsModal\')">&#128295; Troubleshooting</button>';
+  html += '<button class="sb-mod-btn" onclick="showReleases()">&#127381; What&rsquo;s New in Claude Code</button>';
   html += '<button class="sb-mod-btn" onclick="showBlog()">&#128240; New in AI</button>';
+  html += '<p class="sb-disc">Independent learning resource. Not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic.</p>';
   sb.innerHTML = html;
   var first = sb.querySelector('.sb-lessons');
   if (first) first.classList.add('open');
@@ -1557,7 +1617,35 @@ function navTo(modId, lesId) {
     if (pane) pane.classList.add('open');
   }
   document.getElementById('sidebar').classList.remove('open');
+  setRoute('#/' + modId + '/' + lesId);
   fadeNav(function(){ renderLesson(mod, les); window.scrollTo(0,0); });
+}
+
+// ── Routing: every page has its own link (#/module/lesson, #/news, #/whats-new) ──
+var _routing = false;
+function setRoute(h) {
+  if (_routing) return;
+  if ((location.hash || '') === (h || '')) return;
+  try { history.pushState(null, '', h || (location.pathname + location.search)); } catch (e) { location.hash = h; }
+}
+function route() {
+  _routing = true;
+  try {
+    var parts = (location.hash || '').replace(/^#\/?/, '').split('/');
+    if (parts[0] === 'news') showBlog();
+    else if (parts[0] === 'whats-new') showReleases();
+    else if (parts[0] && parts[1]) {
+      var mod = MODULES.find(function(m){ return m.id === parts[0]; });
+      var les = mod && mod.lessons.find(function(l){ return l.id === parts[1]; });
+      if (les) navTo(mod.id, les.id); else showWelcome();
+    } else showWelcome();
+  } finally { _routing = false; }
+}
+window.addEventListener('popstate', route);
+function copyLink() {
+  var url = location.href;
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function(){ toast('Link copied'); }, function(){ prompt('Copy this link:', url); });
+  else prompt('Copy this link:', url);
 }
 
 function renderLesson(mod, les) {
@@ -1592,9 +1680,11 @@ function renderLesson(mod, les) {
     '<h1 class="l-title">' + les.title + '</h1>' +
     '<div class="l-goal">&#127919; <div><strong>Goal:</strong> ' + les.goal + '</div></div>' +
     '<div class="rtime">&#128337; ' + rt + ' &nbsp;&#9679;&nbsp; Press 1&ndash;4 to answer quizzes</div>' +
+    '<div class="l-fresh">&#128467;&#65039; Last updated <strong>' + fmtDay(les.updated || CONTENT_UPDATED) + '</strong><span id="freshRel"></span></div>' +
     contentHtml +
     notesHtml +
     '<div class="cmp-sec"><span class="cst">' + (isDone ? '&#9989; You completed this lesson!' : 'Mark this lesson as complete when you are done.') + '</span>' +
+    '<button class="bm-btn" onclick="copyLink()" title="Copy a link to this lesson" aria-label="Copy a link to this lesson">&#128279;</button>' +
     '<button id="bmBtn" class="bm-btn' + (isBm?' bookmarked':'') + '" onclick="toggleBookmark(\'' + les.id + '\',\'' + mod.id + '\')" title="Bookmark">' + (isBm?'★':'☆') + '</button>' +
     '<button class="btn ' + (isDone?'btn-s':'btn-ok') + '" onclick="markDone(\'' + les.id + '\')">' + (isDone?'Completed &#10003;':'Mark Complete') + '</button></div>' +
     '<div class="l-nav">' +
@@ -1604,6 +1694,14 @@ function renderLesson(mod, les) {
 
   document.getElementById('content').innerHTML = html;
   restoreQuizState(les.id);
+  // How many Claude Code releases shipped since this lesson was last updated?
+  var since = les.updated || CONTENT_UPDATED;
+  fetchReleases().then(function(rels){
+    var el = document.getElementById('freshRel'); if (!el || currentLessonId !== les.id) return;
+    var cut = new Date(since + 'T23:59:59Z').getTime();
+    var n = rels.filter(function(r){ return r.date && new Date(r.date).getTime() > cut; }).length;
+    if (n) el.innerHTML = ' &middot; <a href="#/whats-new" onclick="showReleases();return false">' + n + ' Claude Code release' + (n === 1 ? '' : 's') + ' since &rarr;</a>';
+  }).catch(function(){});
 }
 
 // ── Search ─────────────────────────────────────────────────────────────
@@ -1622,7 +1720,7 @@ function doSearch(q) {
     box.innerHTML = '<div class="sri"><span class="sri-t">No results found</span></div>';
   } else {
     box.innerHTML = results.slice(0,8).map(function(r) {
-      return '<div class="sri" onclick="navTo(\'' + r.mod.id + '\',\'' + r.les.id + '\')">' +
+      return '<div class="sri" role="button" tabindex="0" onclick="navTo(\'' + r.mod.id + '\',\'' + r.les.id + '\')">' +
         '<div class="sri-t">' + r.les.title + '</div>' +
         '<div class="sri-m">' + r.mod.icon + ' ' + r.mod.title + '</div></div>';
     }).join('');
@@ -1637,6 +1735,8 @@ function blogSafeUrl(u){ u=String(u||''); return /^https?:\/\//i.test(u) ? u : '
 function blogTimeAgo(iso){ var d=new Date(iso), s=(Date.now()-d.getTime())/1000; if(isNaN(s)) return ''; if(s<3600) return Math.max(1,Math.round(s/60))+'m ago'; if(s<86400) return Math.round(s/3600)+'h ago'; if(s<604800) return Math.round(s/86400)+'d ago'; return d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}); }
 function showBlog(){
   if(window.Home3D){ window.Home3D.hide(); }
+  setRoute('#/news'); currentLessonId = '';
+  document.getElementById('sidebar').classList.remove('open');
   fadeNav(function(){
     document.querySelectorAll('.sb-l-btn').forEach(function(b){ b.classList.remove('active'); });
     document.getElementById('content').innerHTML = '<div class="blog"><div class="blog-hd"><h1>&#128240; New in AI <span class="blog-updated" id="blogUpdated"></span></h1><p class="blog-sub">Fresh AI headlines, pulled live from news feeds every time you open this page.</p></div><div id="blogList" class="blog-list"><p class="blog-empty">Loading latest posts…</p></div></div>';
@@ -1699,6 +1799,80 @@ function mergeBlogPosts(a, b){
   });
   return out.sort(function(x,y){ return new Date(y.date) - new Date(x.date); }).slice(0, 50);
 }
+// ── What's new in Claude Code (official release notes from GitHub) ──
+var CONTENT_UPDATED = '2026-12-02';   // date the course content was last updated (lessons can override with `updated`)
+function fmtDay(iso){ var d = new Date(iso + 'T12:00:00Z'); return isNaN(d) ? iso : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }); }
+var _relPromise = null;
+function fetchReleases(){
+  if (_relPromise) return _relPromise;
+  try { var c = JSON.parse(localStorage.getItem('cc-releases') || 'null'); if (c && Date.now() - c.t < 3600000 && c.list.length) return (_relPromise = Promise.resolve(c.list)); } catch(e){}
+  function bullets(md){ return String(md || '').split(/\r?\n/).filter(function(l){ return /^\s*[-*]\s+/.test(l); }).map(function(l){ return l.replace(/^\s*[-*]\s+/, '').trim(); }); }
+  _relPromise = fetch('https://api.github.com/repos/anthropics/claude-code/releases?per_page=30')
+    .then(function(r){ if (!r.ok) throw new Error('api ' + r.status); return r.json(); })
+    .then(function(arr){ return arr.filter(function(r){ return !r.draft; }).map(function(r){ return { v: String(r.tag_name || r.name || '').replace(/^v/, ''), date: r.published_at, url: r.html_url, items: bullets(r.body) }; }); })
+    .catch(function(){
+      // GitHub API rate-limited or down: fall back to the raw changelog (no dates)
+      return fetch('https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md').then(function(r){ if (!r.ok) throw new Error('changelog ' + r.status); return r.text(); })
+        .then(function(md){ return md.split(/^## /m).slice(1, 31).map(function(sec){ var nl = sec.indexOf('\n'); return { v: sec.slice(0, nl).trim(), date: null, url: 'https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md', items: bullets(sec.slice(nl)) }; }); });
+    })
+    .then(function(list){
+      list = list.filter(function(r){ return r.v && r.items.length; });
+      if (!list.length) throw new Error('no releases');
+      try { localStorage.setItem('cc-releases', JSON.stringify({ t: Date.now(), list: list })); } catch(e){}
+      return list;
+    });
+  _relPromise.catch(function(){ _relPromise = null; });
+  return _relPromise;
+}
+function mdInline(t){
+  var h = escHtml(t);
+  h = h.replace(/`([^`]+)`/g, '<code>$1</code>');
+  h = h.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  h = h.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, function(_, txt, url){ return '<a href="' + url + '" target="_blank" rel="noopener noreferrer">' + txt + '</a>'; });
+  return h;
+}
+function relKind(item){ var w = (item.match(/^(?:[A-Za-z]+:\s*)?(\w+)/) || [])[1] || ''; w = w.toLowerCase(); return w === 'added' ? 'add' : w === 'fixed' ? 'fix' : (w === 'changed' || w === 'improved' || w === 'updated') ? 'chg' : (w === 'removed' || w === 'deprecated') ? 'rem' : 'oth'; }
+function showReleases(){
+  if (window.Home3D) { window.Home3D.hide(); }
+  setRoute('#/whats-new'); currentLessonId = '';
+  document.getElementById('sidebar').classList.remove('open');
+  fadeNav(function(){
+    document.querySelectorAll('.sb-l-btn').forEach(function(b){ b.classList.remove('active'); });
+    document.getElementById('content').innerHTML =
+      '<div class="blog rel"><div class="blog-hd"><h1>&#127381; What&rsquo;s new in Claude Code <span class="blog-updated" id="relBadge"></span></h1>' +
+      '<p class="blog-sub">Every Claude Code release, straight from Anthropic&rsquo;s official release notes on <a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener noreferrer">GitHub</a>. New features here often mean a lesson needs a refresh.</p>' +
+      '<div class="rel-tools"><input id="relFilter" type="search" placeholder="Filter changes, e.g. hooks, MCP, Windows&hellip;" aria-label="Filter release notes" oninput="filterReleases(this.value)">' +
+      '<div class="rel-legend"><span class="rk add">Added</span><span class="rk chg">Changed</span><span class="rk fix">Fixed</span></div></div></div>' +
+      '<div id="relList" class="blog-list"><p class="blog-empty">Loading release notes&hellip;</p></div></div>';
+    window.scrollTo(0,0);
+    fetchReleases().then(function(list){
+      var badge = document.getElementById('relBadge'); if (badge) badge.textContent = 'Latest v' + list[0].v;
+      var box = document.getElementById('relList'); if (!box) return;
+      box.innerHTML = list.map(function(r, i){
+        var lis = r.items.map(function(it){ var k = relKind(it); return '<li class="rel-i ' + k + '"><span class="rk ' + k + '" aria-hidden="true"></span><span>' + mdInline(it) + '</span></li>'; });
+        var shown = lis.slice(0, 8).join(''), more = lis.slice(8).join('');
+        return '<section class="blog-card rel-card">' +
+          '<div class="bp-meta"><span class="bp-src">v' + escHtml(r.v) + (i === 0 ? ' &middot; latest' : '') + '</span><span class="bp-date">' + (r.date ? escHtml(blogTimeAgo(r.date)) : '') + '</span></div>' +
+          '<ul class="rel-ul">' + shown + '</ul>' +
+          (more ? '<details class="rel-more"><summary>Show ' + (lis.length - 8) + ' more change' + (lis.length - 8 === 1 ? '' : 's') + '</summary><ul class="rel-ul">' + more + '</ul></details>' : '') +
+          '<a class="bp-read" href="' + escHtml(blogSafeUrl(r.url)) + '" target="_blank" rel="noopener noreferrer">Full notes on GitHub &#8599;</a></section>';
+      }).join('');
+    }).catch(function(){
+      var box = document.getElementById('relList');
+      if (box) box.innerHTML = '<p class="blog-empty">Could not load release notes right now. See them on <a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>';
+    });
+  });
+}
+function filterReleases(q){
+  q = String(q || '').toLowerCase().trim();
+  document.querySelectorAll('#relList .rel-card').forEach(function(card){
+    var any = false;
+    card.querySelectorAll('.rel-i').forEach(function(li){ var hit = !q || li.textContent.toLowerCase().indexOf(q) !== -1; li.style.display = hit ? '' : 'none'; if (hit) any = true; });
+    if (q) card.querySelectorAll('.rel-more').forEach(function(d){ d.open = true; });
+    card.style.display = any ? '' : 'none';
+  });
+}
+
 function renderBlogList(posts, updated, live){
   var badge=document.getElementById('blogUpdated');
   if(badge){ badge.textContent = (posts && posts.length && updated) ? (live ? '● Live' : ('Updated ' + blogTimeAgo(updated))) : ''; }
@@ -1715,15 +1889,17 @@ function renderBlogList(posts, updated, live){
   }).join('');
 }
 function showWelcome() {
+  setRoute('');
+  currentLessonId = '';
   fadeNav(function(){
     document.querySelectorAll('.sb-l-btn').forEach(function(b){ b.classList.remove('active'); });
     var pct = totalLessons() ? Math.round(completedLessons()/totalLessons()*100) : 0;
     var _last=null; try{ _last=JSON.parse(localStorage.getItem('cc-last')||'null'); }catch(e){}
     var _lm=_last&&MODULES.find(function(m){return m.id===_last.modId;});
     var _ll=_lm&&_lm.lessons.find(function(l){return l.id===_last.lesId;});
-    var resumeHtml=_ll?('<div class="resume-card" onclick="navTo(\''+_lm.id+'\',\''+_ll.id+'\')"><div class="resume-ico">'+_lm.icon+'</div><div class="resume-meta"><div class="resume-lbl">Resume where you left off</div><div class="resume-title">'+_ll.title+'</div><div class="resume-mod">'+_lm.title+'</div></div><div class="resume-go">&#8594;</div></div>'):'';
+    var resumeHtml=_ll?('<div class="resume-card" role="button" tabindex="0" onclick="navTo(\''+_lm.id+'\',\''+_ll.id+'\')"><div class="resume-ico">'+_lm.icon+'</div><div class="resume-meta"><div class="resume-lbl">Resume where you left off</div><div class="resume-title">'+_ll.title+'</div><div class="resume-mod">'+_lm.title+'</div></div><div class="resume-go">&#8594;</div></div>'):'';
     var cards = MODULES.map(function(m) {
-      return '<div class="wcard" onclick="navTo(\'' + m.id + '\',\'' + m.lessons[0].id + '\')">' +
+      return '<div class="wcard" role="button" tabindex="0" onclick="navTo(\'' + m.id + '\',\'' + m.lessons[0].id + '\')">' +
         '<div class="wcard-ico">' + m.icon + '</div><h3>' + m.title + '</h3>' +
         '<p>' + m.lessons.length + ' lessons &middot; ' + m.desc + '</p></div>';
     }).join('');
@@ -1737,6 +1913,7 @@ function showWelcome() {
       (pct > 0 ? cal('ok', 'Welcome back! &#127881;', 'You have completed ' + completedLessons() + ' of ' + totalLessons() + ' lessons (' + pct + '%). ' + xpData.total + ' XP &bull; Level ' + xpData.level + '. Keep going!') : '') +
       '<div class="wcards">' + cards + '</div>' +
       '<p style="font-size:.82rem;color:var(--txm)">Progress is saved automatically. Use the sidebar to jump to any lesson.</p>' +
+      '<p class="w-disc">Independent learning resource &mdash; not affiliated with or endorsed by Anthropic.</p>' +
       '</div>';
   });
 }
@@ -1855,10 +2032,16 @@ function moduleMinutes(m){
   var min=Math.max(1,Math.round(words/200)); _modMin[m.id]=min; return min;
 }
 
+// Enter / Space activates custom role="button" elements (quiz options, cards, search results)
+document.addEventListener('keydown', function(e){
+  var t = e.target;
+  if ((e.key === 'Enter' || e.key === ' ') && t && t.getAttribute && t.getAttribute('role') === 'button' && t.tagName !== 'BUTTON') { e.preventDefault(); t.click(); }
+});
+
 // Keyboard navigation (arrows / slash / escape)
 document.addEventListener('keydown',function(e){
   if(e.key==='Escape'){ var mm=document.getElementById('resMenu'); if(mm){ mm.classList.remove('open'); } document.querySelectorAll('.moverlay.open').forEach(function(o){ o.classList.remove('open'); }); return; }
-  var tag=e.target.tagName; if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT'){ return; }
+  var tag=e.target.tagName; if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT'||e.target.isContentEditable){ return; }
   if(e.key==='/'){ e.preventDefault(); var sc=document.getElementById('srchIn'); if(sc){ sc.focus(); } return; }
   if(e.key==='ArrowRight'){ _navAdjacent(1); }
   else if(e.key==='ArrowLeft'){ _navAdjacent(-1); }
@@ -1919,7 +2102,7 @@ document.addEventListener('keydown', function(e) {
   var tc = document.getElementById('tsContent');
   if (tc) {
     tc.innerHTML = TROUBLESHOOTING.map(function(t) {
-      return '<div class="ts-item"><div class="ts-q" onclick="togTS(this)"><span>' + t.q + '</span><span style="font-size:.7rem">&#9660;</span></div><div class="ts-a">' + t.a + '</div></div>';
+      return '<div class="ts-item"><div class="ts-q" role="button" tabindex="0" onclick="togTS(this)"><span>' + t.q + '</span><span style="font-size:.7rem">&#9660;</span></div><div class="ts-a">' + t.a + '</div></div>';
     }).join('');
   }
 })();
@@ -1931,5 +2114,5 @@ initStreak();
 updateXPUI();
 renderBadgesGrid();
 renderLeaderboard();
-showWelcome();
+route();
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}

@@ -26,8 +26,8 @@
 </head>
 <body>
 <header class="hdr">
-  <button class="ibtn mnu" id="menuBtn">&#9776;</button>
-  <div class="hdr-logo" onclick="showWelcome()">&#9889; <span class="logotext">Claude Code Expert</span></div>
+  <button class="ibtn mnu" id="menuBtn" aria-label="Open menu">&#9776;</button>
+  <div class="hdr-logo" role="button" tabindex="0" aria-label="Home" onclick="showWelcome()">&#9889; <span class="logotext">Claude Code Expert</span></div>
   <div class="hdr-search">
     <span class="si">&#128269;</span>
     <input type="text" id="srchIn" placeholder="Search lessons..." autocomplete="off"
@@ -51,7 +51,7 @@
         <button class="dd-item" role="menuitem" onclick="pickRes(function(){openModal('csModal')})"><span class="di">&#9000;</span>Cheat Sheet</button>
         <button class="dd-item" role="menuitem" onclick="pickRes(function(){openModal('tsModal')})"><span class="di">&#128295;</span>Troubleshooting</button>
         <button class="dd-item" role="menuitem" onclick="pickRes(function(){openModal('certModal')})"><span class="di">&#127891;</span>Certificate</button>
-        <button class="dd-item" role="menuitem" onclick="pickRes(function(){openModal('lbModal')})"><span class="di">&#127941;</span>Leaderboard</button>
+        <button class="dd-item" role="menuitem" onclick="pickRes(function(){openModal('lbModal')})"><span class="di">&#127941;</span>Personal Bests</button>
         <button class="dd-item" role="menuitem" onclick="pickRes(showBlog)"><span class="di">&#128240;</span>New in AI</button>
         <div class="dd-sep"></div>
         <button class="dd-item" role="menuitem" onclick="pickRes(exportProgress)"><span class="di">&#128228;</span>Export progress</button>
@@ -115,13 +115,14 @@
     </div>
   </div>
 </div>
-<!-- Leaderboard Modal -->
+<!-- Personal Bests Modal (stored only in this browser) -->
 <div class="moverlay" id="lbModal" onclick="if(event.target===this)closeModal('lbModal')">
   <div class="modal">
-    <div class="m-hdr"><h2 class="m-title">&#127942; Leaderboard</h2><button class="m-cls" onclick="closeModal('lbModal')">&#215;</button></div>
+    <div class="m-hdr"><h2 class="m-title">&#127942; Personal Bests</h2><button class="m-cls" onclick="closeModal('lbModal')">&#215;</button></div>
+    <p style="font-size:.82rem;color:var(--txm);margin:0 0 .75rem">Save a snapshot of your XP and progress to track how far you have come. Scores are kept <strong>only in this browser</strong> &mdash; use a different name per profile or device you learn on.</p>
     <div style="display:flex;gap:.5rem;margin-bottom:1rem">
-      <input type="text" id="lbNameIn" placeholder="Your name" maxlength="30" style="flex:1;padding:.5rem .75rem;border:1px solid var(--bd);border-radius:var(--r);background:var(--sur2);color:var(--tx);font-size:.85rem;outline:none">
-      <button class="btn btn-p" onclick="addToLeaderboard()">Add me</button>
+      <input type="text" id="lbNameIn" aria-label="Snapshot name" placeholder="Name this snapshot (e.g. your name)" maxlength="30" style="flex:1;padding:.5rem .75rem;border:1px solid var(--bd);border-radius:var(--r);background:var(--sur2);color:var(--tx);font-size:.85rem;outline:none">
+      <button class="btn btn-p" onclick="addToLeaderboard()">Save score</button>
     </div>
     <div id="lbList"></div>
   </div>
