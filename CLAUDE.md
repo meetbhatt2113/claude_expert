@@ -53,12 +53,15 @@ var MODULES = [
   { id: 'getting-started', icon: '...', title: '...', desc: '...',
     lessons: [
       { id: 'gs-what', title: '...', tags: '...', goal: '...',
+        updated: '2026-12-03',   // optional: date this lesson was last checked against Claude Code
         content: function() { return '<html string>'; }
       }, ...
     ]
   }, ...
 ]
 ```
+
+Lessons without `updated` show `CONTENT_UPDATED` (in `app.js`) as their "Last updated" date. When you check or rewrite a lesson against the current Claude Code release notes, set its `updated` date. Each lesson page shows how many Claude Code releases shipped since then.
 
 Each `content()` is a **lazy function** called only when the lesson is rendered. It returns a raw HTML string built from helper functions:
 
@@ -68,6 +71,7 @@ Each `content()` is a **lazy function** called only when the lesson is rendered.
 | `cal(type, title, body)` | Callout box — `'info'`, `'warn'`, `'ok'`, `'err'` |
 | `exbox(steps[], title)` | Numbered exercise box |
 | `quizBlock(questions[])` | Quiz with `{q, opts[], ans}` per question |
+| `tryit(id, task, answers[], hint, output)` | Hands-on fake terminal; `answers` are strings or RegExps; awards 10 XP once |
 | `expd(summary, body)` | `<details>` expandable |
 | `tbl(headers[], rows[][])` | Table |
 
@@ -84,12 +88,18 @@ Each `content()` is a **lazy function** called only when the lesson is rendered.
 | `cc-streak` | `{count, last}` — daily streak |
 | `cc-badges` | `{badgeId: true}` — earned badges |
 | `cc-bookmarks` | `[{lesId, modId, title}]` |
-| `cc-lb` | Leaderboard entries |
+| `cc-leaderboard` | Personal bests (local snapshots only, there is no shared leaderboard) |
+| `cc-tryit` | `{tryitId: true}` — solved "Try it" boxes |
+| `cc-releases` | Cached Claude Code release notes `{t, list}` (1 h) |
+| `cc-last` | Last opened lesson, for "Resume" |
 | `cc-fontsize` | Font size delta (integer) |
 
 ### Key functions
 
-- `navTo(modId, lesId)` — navigate to a lesson (also exposed on `window`)
+- `navTo(modId, lesId)` — navigate to a lesson (also exposed on `window`); updates the URL to `#/modId/lesId`
+- `route()` — reads `location.hash` on load and on back/forward: `#/modId/lesId`, `#/news`, `#/whats-new`
+- `showReleases()` — "What's new in Claude Code" page from the GitHub releases API (falls back to raw `CHANGELOG.md`)
+- `showBlog()` — "New in AI" page: `posts.json` plus live Bing News via rss2json
 - `markDone(lesId)` — mark lesson complete, award 50 XP, check badges (also on `window`)
 - `showWelcome()` — render the home screen
 - `renderLesson(mod, les)` — render lesson HTML into `#content`
