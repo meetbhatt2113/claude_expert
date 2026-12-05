@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-04T20:18:04.514Z",
+  "updatedAt": "2026-12-05T05:05:43.640Z",
   "posts": [
+    {
+      "title": "Anthropic cofounder says most of this year's Claude models were trained with a lot less compute",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRTZNRmVoU0ZJWlE3R1NoeXdjUE5EU1J1TTEzRzhVcmpSNDRxSnNYTmNMZm82LWNvU0NvdnpzQW1LLUFERm9iWXBjbXV2TVA5SS1weTJsRks5QTVFNC1Nek5NSGJOQXg3dGFCRlBoZE42bk1rZGQ0dm5oa1NoY1BuV2xIeGFFMXdsaEs5UkdCNlk0NWtIMGZWY2tzVjI?oc=5",
+      "source": "Business Insider",
+      "summary": "",
+      "date": "2026-12-04T21:45:00.000Z"
+    },
+    {
+      "title": "I Tested ChatGPT Dots and Meta Muse, and Here's What They're Bad At",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Td0NxZUN1dDNJUnA1SWR5NDhJalVGQi1jZEpIZFM1dUxLckJmLXRNRDUyZndyeTBReW0yNkZIWmR3aUJBUm8wTTJWUXFSZDVwQkhDVDN5MlZBOG50ZjROVDEzVQ?oc=5",
+      "source": "Lifehacker",
+      "summary": "",
+      "date": "2026-12-04T20:30:00.000Z"
+    },
     {
       "title": "Measuring model capabilities for pacing the frontier",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
@@ -37,11 +51,32 @@
       "date": "2026-12-04T18:45:10.000Z"
     },
     {
+      "title": "Here's What Anthropic Stock Is Really Worth, According to the \"Dean of Valuation\" (Hint: It's Overvalued)",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdElsbm1Ea09PTVBfbjg1cTdXbTEzQW9BU09BWmZkaFljbHpqRVlGbkg1SThkQjRwcnhEYVctMmJtaXBxVUhVX1M2NVhKVFByRko5ME1hcGM0Q21GajRtVC04OExYZWxxZTZ3WU5fM3l0ZW9RSkVoNV9IX0MxdS0zc28xLV9BcHVMQnJ4aHQ0c3l0YW9QSVN4aEVrMWZKUmNIVWswZTVPSjJKbmRDLVZQZnZKb21lV2M?oc=5",
+      "source": "Nasdaq",
+      "summary": "",
+      "date": "2026-12-04T18:20:00.000Z"
+    },
+    {
+      "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVlR2b3I1Uk10VUhZRHJyRTMzRVBOOFRORmxDYzlFaHRBWjVmY0dHMXNOLUYwRm11SDR2WGVvNWFyakViWHhTTV9wSTY1T2ZNTEt4dWZ6UmNnYUs4SWRPOFRZaF8tSTZUejlLVm5Va0dib0RyTlBDNjVpMGZia1hrYmVOZG1GTVZEel9faWt0MHZmdEpFR2xfUHRfTjVfZUJEc0Nmclh3S3l2X3R6andxTlJrYU41dGVNSnJSNEE1c055d2RTT1NjLVJ1RlcyUQ?oc=5",
+      "source": "The Register",
+      "summary": "",
+      "date": "2026-12-04T18:03:45.000Z"
+    },
+    {
       "title": "Combining LLM Agents and Edge AI on Raspberry Pi #piday #raspberrypi",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdlRXZHhtc3Q5UFRLd2F0S2hqQV9ndmtBTWxMbW1MTkJNYzFOc05HazVnZ0FXclpkd2tIdlFCMjNrdGgxZkxiTFQ0ZXU2eUxPUlliQjVTVlhxdEZHcHNDTENFR0hEcUwtR2xNZEJWbFhWb19yNDl6aXdUMzhaMlpUUmRCLVRXY0dSZHhGSmI3ZFdDUnZjNFpJV2wyRnpsXzlhbFF1b20wWQ?oc=5",
       "source": "Adafruit",
       "summary": "",
       "date": "2026-12-04T18:00:36.000Z"
+    },
+    {
+      "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
+      "source": "Bloomberg.com",
+      "summary": "",
+      "date": "2026-12-04T17:58:46.000Z"
     },
     {
       "title": "2027 Emmy Rule Changes: Guest Acting, Generative AI in Doc Submissions",
@@ -65,6 +100,13 @@
       "date": "2026-12-04T17:19:03.000Z"
     },
     {
+      "title": "Where Will Anthropic Stock Be in 5 Years?",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VLVFqRVcwS0g4cFJuNzRMYmZFMFBfT3dRZFBCWnNCYlhYNTgzOUpWU0VYeXRfVVJJOEJXT3ljUEltQ05URDdicUlsZm42eDJULTdhdk03OF9vcUdGRHh5VDFZbDN5T1doMGxMT0VJZzhTVTlRV00tag?oc=5",
+      "source": "Nasdaq",
+      "summary": "",
+      "date": "2026-12-04T17:14:00.000Z"
+    },
+    {
       "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdC1YSVl1SDNBbkgzU2dDbnVMZmxmdmpULW11NF82NmllQkp4RWlRNlBrWTlqV0NiWVM3cXV1T3dpekNHenJQbFItX3RMODhRUGxmTTl3Q2xFYmxUNXYwMFFDY0c2ZUNfQ25WUHdxZ1VYczdNa0xDUm9nMEtnTWxnQ3VtTmsweEwwblY0VEJXSnRmNXlyRVNj0gGXAUFVX3lxTE50LVhJWXVIM0FuSDNTZ0NudUxmbGZ2alQtbXU0XzY2aWVCSnhFaVE2UGtZOWpXQ2JZUzdxdXVPd2l6Q0d6clBsUi1fdEw4OFFQbGZNOXdDbEVibFQ1djAwUUNjRzZlQ19DblZQd3FnVVhzN01rTENSb2cwS2dNbGdDdW1OazB4TDBuVjRUQldKdGY1eXJFU2M?oc=5",
       "source": "MarkTechPost",
@@ -77,6 +119,13 @@
       "source": "ADWEEK",
       "summary": "",
       "date": "2026-12-04T16:33:05.000Z"
+    },
+    {
+      "title": "Anthropic Mints Its Ninth Billionaire As Shares Surge To All-Time High",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWHdQTzNoX2ZuVWtBdDFBQWRzWFpza2hZaW9odDNWdXdDWGhKYlkyc2c5Z0hoY2RXU1pfWktzYy12ZGN2X21Qd2lVMEhIZzdXMS1CTG5XbG40NEN3YmZSZ0hqX0RoUjhDRWwySUhQU1hNa0VIQlVNa00xQzVTcXFaWlVmaUs4RWZ5NDhQZkZ3X09QU2VxZ21VV0J6WS1ULXZGSVg1bHRoc2JDMXBjODZiT2pnVkkxVVBQWW9BTDlyNnlnVFZGWF8zeA?oc=5",
+      "source": "Forbes",
+      "summary": "",
+      "date": "2026-12-04T15:34:39.000Z"
     },
     {
       "title": "Anthropic Is Set to Join the Nasdaq-100. Here's What It Means for the Stock.",
@@ -212,6 +261,13 @@
       "date": "2026-12-04T07:41:35.000Z"
     },
     {
+      "title": "Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUzluLURBUWN5TFRFTGpiWDl5V2xMM1VHTjRRTVFOcTMxRnJfblhyU1Rsc0dfUWdQZERvX1RnWl9wc0hwcC1ETjFsejdkdHVOOFFYM0pJcVpEZlplUGVzbldIZkVhU3VLYUczQzduZDd0WUYyemhtV0ZUcGlBTG51RzgzeXZLaVExTFVaNjRwYnljTmpiNEdFc2YxWkszLTJnX0NvdDhXcUg2SEw0bGQwWktRWE5DUW9lMHQtMk9ILVR5RFRDVDc3LXpMTExvVUNKdElGWU5xbW5FYk95M2RB?oc=5",
+      "source": "Google Workspace Updates",
+      "summary": "",
+      "date": "2026-12-04T06:38:36.000Z"
+    },
+    {
       "title": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmI3T3k2QmFTdU0zRXl0dXRZUjhuYjNPdWRvYUw3RWRZZ2VEbEFsSDJCaDNWODNnYTlMeF9ia1FBdXlxUmd0eUUwS1ZwMFpBdGVpTEVTUXhfZjRvTzNoSGh6X3dzLW9wYnAzNDNyU0I4OWlpQmxVVktHMUJNbld3cS1mWWdGNmNfdkZTc0ZiSzFSbFBQUnJoc2FxMFNKQjhVRVBXNWJFRzNrRWc?oc=5",
       "source": "Reuters",
@@ -224,62 +280,6 @@
       "source": "Forbes",
       "summary": "",
       "date": "2026-12-04T06:15:16.000Z"
-    },
-    {
-      "title": "ChatGPT's AI Agents Are Now Ready to Help Plus Subscribers",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWHpiSTJnNU90eDVvVlJoRTdWR1FnTjFhUlZ1c1h5YmNFazhwcWo4MndfUHRTTWZNc1U4QmZmSHlKeWtVWk5YeGYyWFZ6WXlXQ0J1cUJCWkJnc2s1RGJSVnNHNVZNTUpFUEgtUUw1V3V4TzItbERqaXQtSFE3WUpKRTY4dDBvTl94MjYxaFpleVZETXNK?oc=5",
-      "source": "PCMag Middle East",
-      "summary": "",
-      "date": "2026-12-04T04:05:33.000Z"
-    },
-    {
-      "title": "MiniMax shares soar on debut of AI model built for Huawei, other Chinese chips",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQTY1Ukx1X0FwYm5qT1ZJcm5oUnZYclpJa2MtZFBwMUw1cHZkVjM0aWwwOVV3TG5STzNQdHJOdnFKamVNOVNOTnQzb2liYXZIUlFyTVRrZF96aXhHLXM4eEFnZk9vQ2d1MXZhcVl0UmU4dXZiV0I1QUszTktzNU44c0JNdFlhaU4yOHIxdldyYzJ4NnFERXpIM1lCNGZtZ3QyajJpMUh1TkFSX0N2Wm9KalNRYW83bExodGVGTGRmRloyU0JhNlN3MWRYWXbSAcwBQVVfeXFMTk1EblJNWEJsYnBLbEY4c1UtdElJaHYzdFNkVzhoNW1iMWt5WUtRSFp0VnBlcHlPeXp5T1hYYy16UFZRakRnbGpOcU9GZzlfRmRuN1VTanVNeGwxaVlXdkJRaWd1dzlUZEdqR2tnWWV6ZW1sQTBHbG5WRVdtS09wRW9vV2ptakVwX2xkSk1WUlRCRDNYVkpOM0FxQ2dReXoyQ1lFejFyZ3o4NzgtbVhRSEQzR1JKbDZ0T1l0ZmY1TFl0YVV5VjViNEtxaURF?oc=5",
-      "source": "South China Morning Post",
-      "summary": "",
-      "date": "2026-12-04T04:00:54.000Z"
-    },
-    {
-      "title": "Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture and model conversion technology",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ieDlRcU1jV3J2VnV0clFCNlNkd01ocktMeGFFNG1ZRDh6eHVjT0ZpbWtFS05hbGx3ZTFoTk1uQzlScDNwUmx5Vkp0REkxeTVjUkhhemFheGRkeUxNNlE1WDVndnc?oc=5",
-      "source": "Fujitsu Global",
-      "summary": "",
-      "date": "2026-12-04T02:12:22.000Z"
-    },
-    {
-      "title": "Gemini 4 Neon Now On Google AI Mode For Subscribers",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4V2lta3NDZ0FzMjBkd0FzSEVmSG94dXdQYThfMVoyM0tadjZIZjVUOVJCc1lOTG5LaThGeFBwM2J3RFZkMmpNajhyT2FVN0pKMTNraU1RWWN0Q2NzTFA5STVHQ2ozMVA4elVTcFRaeXk1UlB0UDlZ?oc=5",
-      "source": "Search Engine Roundtable",
-      "summary": "",
-      "date": "2026-12-04T02:02:00.000Z"
-    },
-    {
-      "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlQ3ckhZRndYOGg4bkJQd2hXckpENXNIT3Q3Q2J1VWY5ZHlIU3ZtbDBjZlk1cDdZakJYWWxBTXgwVXY2aXhJS1RzY0ZrVE9KbjdsYUhpYXE0cWFya3BHZjVtZkxQNlIzQ21FbGZBd3NrU2t2Znp4aHZ4Y2NJNmd6Smh2cXJfcXNIRmlTaFV4UnNsN0dXTTVEcTRmSE1qNWE1WU5QNURYUUlRcU9SOVkxczg2WjVQTV9JcDYzMC1LeW0zQ0ZmM1YtVFVXYlBHcHNxci1ld1IzTS1ROTBjMFlJZ0Y4QTE2RWdpdzhJSzJqSkhHRzNBQ3c0MGlkWUlPZkdYeFE2VEg5c0RDYzVOX2c?oc=5",
-      "source": "VentureBeat",
-      "summary": "",
-      "date": "2026-12-04T01:51:48.000Z"
-    },
-    {
-      "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0RKaHM4RlZRRG9tRDZEZDc5RkJGaUNGb0NrVl9BbGxaTVBCRkZuZnU1VWtLVnJGSXBvUHl0VUNLZWJ4MURsZ21HR2RQRnhvOHozRnJLalM4Wk5MWU5kUUEzcUs5SmYwdkNfOXpXOHRXNnlxUzBQR0NhRVZWTXZ5VlVqb2ZvcVNN0gGOAUFVX3lxTE1KWDlYc1RRZmtZUDV1SUxaX1ZEWG9lWnJyX2htVUk4dnJNVDJZbWpNUnd4b0NwWllzS19VVEJpZ19FVFV1M0ZBNXZDRnpyU1BSZFBjeHZ6bGd3TUgyZmZueEVZUnBFNU9Ba2pQS1Y2NWUtRGRVSWVVZ0dKOXNPOG4wYkNGMnpORDFIUGJkNEE?oc=5",
-      "source": "CNBC",
-      "summary": "",
-      "date": "2026-12-04T01:18:00.000Z"
-    },
-    {
-      "title": "What health leaders should know about Gemini for healthcare",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSjhLa3NYcjFiYTBUWk1TeE9UalVKSzlYYVlEVW5VZW5CZ2dIc3FIOE0ybEZ1eWVMaW94VnB2UGxXU1ZIeVlkamgtbmtmYm5IQkI2d1hQTnFWOE5Oc3V6Rkg1WG05N01udndCc3Ayd2xKYVdWVzBISUlqLTREeTh2Qkdn?oc=5",
-      "source": "Healthcare Brew",
-      "summary": "",
-      "date": "2026-12-03T22:58:19.000Z"
-    },
-    {
-      "title": "AI Hub puts ChatGPT, Claude, Gemini, and local models in one free Android app",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rQmc0UGw2NWhpTk9EeU4xV3pZc0VlTERBX2MyX0xLT1RfTnFVZDI1RXNBbzBPZ2k0ZzBjeEt1TmEwS3BITVlBWTNpRnp0MTBSb1R3VTNyOFFtbU5RMmktLXd6ekhXVzRMWS1fX0tDNkt0ZVE2a1h0YXVPWmQ?oc=5",
-      "source": "Android Police",
-      "summary": "",
-      "date": "2026-12-03T22:00:10.000Z"
     }
   ]
 }
