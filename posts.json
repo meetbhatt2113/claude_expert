@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-05T05:05:43.640Z",
+  "updatedAt": "2026-12-05T14:53:06.405Z",
   "posts": [
+    {
+      "title": "Opinion | The Great Anthropic Freakout Fakeout",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3o1X0pRa2VtaDd0UFFpc3djOUxsWVVteElkMGhnNFhaWGVyUWhMSExlYmcwMm5hUXphMzJuRUxYUVdZRkd2U1lLS3J5QmVhY1VpNWRvTWF5cjJKdkxrVmZwRkt3ZE9TbFRmMXFsbXlUYUt1a1J6R0Z5VFRWVURVSw?oc=5",
+      "source": "The New York Times",
+      "summary": "",
+      "date": "2026-12-05T12:00:17.000Z"
+    },
     {
       "title": "Anthropic cofounder says most of this year's Claude models were trained with a lot less compute",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRTZNRmVoU0ZJWlE3R1NoeXdjUE5EU1J1TTEzRzhVcmpSNDRxSnNYTmNMZm82LWNvU0NvdnpzQW1LLUFERm9iWXBjbXV2TVA5SS1weTJsRks5QTVFNC1Nek5NSGJOQXg3dGFCRlBoZE42bk1rZGQ0dm5oa1NoY1BuV2xIeGFFMXdsaEs5UkdCNlk0NWtIMGZWY2tzVjI?oc=5",
@@ -42,6 +49,13 @@
       "source": "Barron's",
       "summary": "",
       "date": "2026-12-04T19:03:00.000Z"
+    },
+    {
+      "title": "I made Gemini 4 Neon the brains behind Claude Code, and the combination is better than either alone",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVV9iREFnWGZlcW9Bb3EyeFVic0dNYjZ1YVN1OEYwSUQ0Q0JKcTdkMzgwcjNiWVdIa2F1TXJva0FxMl9BVHFfVmpOMS12Ni04R01qSDFWVE5EUlJ1RzhlSXl3enlxMFFvMEN3RC1SbDUtUF9MUWtPV3RydS1YdU9iU05BWm1vWVpmSFhKWWF5ejNSbGZfeW9ldUhxZmpicWN3TzkzcHltdVpTZjZnWi1PVnlCUWl4dGFDMzJ4allnRUxrZw?oc=5",
+      "source": "XDA",
+      "summary": "",
+      "date": "2026-12-04T19:00:25.000Z"
     },
     {
       "title": "I ditched Gemini for ChatGPT and Grok for a month; one earned a permanent spot on Android",
@@ -266,20 +280,6 @@
       "source": "Google Workspace Updates",
       "summary": "",
       "date": "2026-12-04T06:38:36.000Z"
-    },
-    {
-      "title": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmI3T3k2QmFTdU0zRXl0dXRZUjhuYjNPdWRvYUw3RWRZZ2VEbEFsSDJCaDNWODNnYTlMeF9ia1FBdXlxUmd0eUUwS1ZwMFpBdGVpTEVTUXhfZjRvTzNoSGh6X3dzLW9wYnAzNDNyU0I4OWlpQmxVVktHMUJNbld3cS1mWWdGNmNfdkZTc0ZiSzFSbFBQUnJoc2FxMFNKQjhVRVBXNWJFRzNrRWc?oc=5",
-      "source": "Reuters",
-      "summary": "",
-      "date": "2026-12-04T06:16:54.000Z"
-    },
-    {
-      "title": "Google Blitzes Ground-Breaking Gemini Models",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNXl3cWgtM09qTGYxS1ljc1NPMXRVNXh0SGpOd2xsNFQwMk52dy1tSFdReWZpM3J1SzFuajhwUkhmQ2tiUEtuNl9kOGx1TEhuazBkbnZNU3ZxOVVDelcwNXRoME5Sdjc4R2RPMU96eE93anlCNHN0NWhFMkNyMFlDbWZqcGRtVjZjc3VpV1M0YmZDaDFoS2pQNm9RdVA?oc=5",
-      "source": "Forbes",
-      "summary": "",
-      "date": "2026-12-04T06:15:16.000Z"
     }
   ]
 }
