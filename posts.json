@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:36:13.180Z",
+  "updatedAt": "2026-12-06T04:45:59.254Z",
   "posts": [
     {
       "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
@@ -7,6 +7,27 @@
       "source": "mistral.ai",
       "summary": "",
       "date": "2026-12-05T21:56:12.000Z"
+    },
+    {
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuSGVaOVdMQ1JabnRLU2xWUmNUWnprb0ZXV1E5XzBsSjktTHgxZ0MxRjhFZEpPUTl3QklUS25rNXhFMXF1MjZLNldUMTF0cXpzRGtKMjNRTlhWVlE?oc=5",
+      "source": "BBC",
+      "summary": "",
+      "date": "2026-12-05T20:56:26.000Z"
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUW01N1BubkNRRHBqMVBmX001a0FmU1B1dFpFRVF1dHY2SHk5WkxMRjVTSkpTRDZLd1dUb2Q5WHg1cldtZk1BRHlESjdGMmxMeElmSkJIdE1mNXNvUTdHZ3R4ekJ3U0VUeFVWQWcySXhNY01CNnp6endfeWMyRVBsOTZxUWhPTUdCd3M1dGhKb0p6TnlVNUVSUk9lbllJN3g1WUMzQ0ZiMkdqTU4xNV83MHQxUlRERTBUeFZJMkl1RVk?oc=5",
+      "source": "TechCrunch",
+      "summary": "",
+      "date": "2026-12-05T20:22:40.000Z"
+    },
+    {
+      "title": "Anthropic and OpenAI Just Revealed What Spooked the NSA",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa0lyNXB3N0VyU3luSWRrOVludjZyLTRVc2JxQkNUY3BsLUNMaGY4Uy1tbEhvMXVqa3pKaWdHRmZaUURxNmo1TGNRM1NqaDlVTXlialhKT2oyZWxCOVNpT3Y4WTJYTk5ScUNLN080VnpuWmNpa05MZUtORkxmbE1BckdjYTVDSzMxckRQQXpMREE1WTJuUVlNMlRSRQ?oc=5",
+      "source": "Inc.com",
+      "summary": "",
+      "date": "2026-12-05T19:53:16.000Z"
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -37,11 +58,25 @@
       "date": "2026-12-05T12:00:17.000Z"
     },
     {
+      "title": "Epic Games CEO Tim Sweeney Calls Google’s Gemini Neon “Wildly Intelligent” After Using It On Advanced Mathematics, Admitting That It Outpaced His Own Ability To Keep Up",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaU1ENWcxb1lxWjd4TV9kaXVmU01wNWFBdzJpTU1wSkRzcE9GQUNHTkNFUnE1dUg0YktlM0NiUEdSanhaZG92MlJJR0l1anhzZ3MtVFFwb1pvVmVQenVRTF9ESkpqWTc1TGF4dnpORzhhRXFFNkttanR2Y0VRSVc1SktrdC1rRERKNmt6X9IBkgFBVV95cUxPY2NmMkQ4ZzZtb21CUG9SZzFuejlMMndaS0RtSERjSW1EZ1Y3SjVFWUZlWm8tUmdQWTc2a3JzNUZnOXQtWTloVDJDdkVJOXpCenlqTjNVR0hFbmhJNk9nQmxwTmZCUXNXLTZKNmM4bXBFZTJvVkpZVndHTWh3dkdOaDJ1WHUteUpndG45YThoMHhDUQ?oc=5",
+      "source": "Wccftech",
+      "summary": "",
+      "date": "2026-12-05T11:50:13.000Z"
+    },
+    {
       "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5",
       "source": "BBC",
       "summary": "",
       "date": "2026-12-05T10:59:40.000Z"
+    },
+    {
+      "title": "I asked ChatGPT and Claude to speed up my home Wi-Fi — here's which one actually worked",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVmgyZF9CXzdtTmRHeVNKNUUxdXV2aktPVUZMQzljQmR2WDhLU0M3RDZjQWpPUVYwaWhheUdicGVEdXlxakNoZEFaS3Zia0wtR2tudUpLakVQTXYtdzRsQV9zLTZyVEppekRfa3RkMWk0SFNTOWZqSGhuTE9sU2piY3plYmRlU1hMaVNtRlE4TEhwZ3A0RFBqM3BLY0NuNlE3Z21LX3ZHQy16REVmbGllR2dkRQ?oc=5",
+      "source": "Tom's Guide",
+      "summary": "",
+      "date": "2026-12-05T07:15:00.000Z"
     },
     {
       "title": "Anthropic cofounder says most of this year's Claude models were trained with a lot less compute",
@@ -245,41 +280,6 @@
       "source": "Fortune",
       "summary": "",
       "date": "2026-12-04T12:00:00.000Z"
-    },
-    {
-      "title": "5 clever ways your ChatGPT Dot could save you money while you're not even using ChatGPT — from catching sneaky price increases to getting money back on things you've already bought",
-      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOTjlCR2xyWGFTZ2dBcjNMdjM5VWNBQzM1MDAtaTZWclVYY3NMRmNCQ2xiQk5RRkVpejV6bm9KTE5GSTRqc1V3OGx0Y0hVOWtBS2lfd2ZrOVdfbHUwY0NSbFhhNnBpa19Cc2NMQkFsdzdaUlNEc0dwMDVGRFROYUJEQjBfSWozNzQtTU1XblFoSFUwSDJFNEZIY1lmbHozYzJJdENrUmtwWXo0TEpGMlRBRkxmdkFnZlp2MXBPM2pFc3J1Qmp5cHhPVEtPbVpJSzFLT1VXazJLWWstOVdtcFVkSUctUWg5ZGNnVS1yNmJTajBJampFUzd5MmdqTWVlR05yNGV4NkVUX0FKaDdtWW5NaEc1bWJQMGlRZlZudzQzdmVxcmZfOUpmMUVqYkl5em5iT2lsRnk4a3ZEbm9fNC1WMFF0cVpjT0VZcGxPVlJ4ZTZycEdG?oc=5",
-      "source": "TechRadar",
-      "summary": "",
-      "date": "2026-12-04T11:50:55.000Z"
-    },
-    {
-      "title": "Gemini 4 Neon now available for AI Mode in Google Search",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX08wV3pacm9CS2JiSkpObzY1NGFkRTFMVUU4SE9DMmROa09GNVA4TDlrRHJNcFVCRUhlUTNxYk9QaTZOT3RhZHRSa05oUUEwZGFLOEkyRGY1SGFLM214X2Z3RnA1OWs0NlhWM1hLY1FIVklZVWYzZ3pOaDc3SVpQaXp3MnVmeXhRcVJqQnlZVllQMm5oX1E?oc=5",
-      "source": "9to5Google",
-      "summary": "",
-      "date": "2026-12-04T11:00:00.000Z"
-    },
-    {
-      "title": "Gemini API adjusts agent rules without breaking the cache",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUDNsOHlsNVhDR2JmdkxRQm1HcEhXN0U1SV9JUEVaaEttMk5xb0hHdVZuN0RlLTdVOHJlbDVvRDVBWlc2ZGdGQWFBSTF0c193aS0wcmtWUjNvSFUtNVQyOFNudHdvQlRHZXNnaEZPUThBRmhXOFQtdjJ1bWM1SDgxRTNHVzFxTm92N2NoVks3MEFhMkFGOW9jdEVzem4zaDZOYnc0?oc=5",
-      "source": "Techzine Global",
-      "summary": "",
-      "date": "2026-12-04T10:08:03.000Z"
-    },
-    {
-      "title": "AI Model Predicts Pulmonary Fibrosis Severity",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcVROc2xrV3NjM0xqcWdMVzM0M21QdEZNQmNUYUs1cFZ3ZFZSX19pQUxOOXU2Vno3VTU3cXBIOFN6OG85RW1DNVY2VC1jbmJLclB5UlJTMXhDZEprLVNUWW0ydm5OZThoaFFGeUtYNnVhd3JVSWU0WXpENDJNVVRhZl93eW11dFg2NXJRRkY4M2dhQ01I?oc=5",
-      "source": "EMJ",
-      "summary": "",
-      "date": "2026-12-04T10:02:45.000Z"
-    },
-    {
-      "title": "Thomson 1.1 LLM, Simpson Does AI, Netdocuments +",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQk9lNWNHaDZGVEZWZmpOMG1MZnRoaGpIMjAtN2lUdFNFM01FVUYtWTJqTmY1SzNQV2lDaUYwR0NLVEFvempJTDhMbDYySi1pMmFhVEJTX2wtVVpHMFVjbGdSaElsMS1ydTF6NWREQ0xUR2JiNUlVcTRLZDFmbEVlejBsMVJ6VldLRGFQdEp6V2JYTTg?oc=5",
-      "source": "Artificial Lawyer",
-      "summary": "",
-      "date": "2026-12-04T08:53:59.000Z"
     }
   ]
 }
