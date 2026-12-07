@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:44:11.396Z",
+  "updatedAt": "2026-12-07T05:04:17.782Z",
   "posts": [
     {
       "title": "OpenAI Can No Longer Keep a School Shooter’s ChatGPT Logs Secret, Judge Rules",
@@ -7,6 +7,13 @@
       "source": "Mother Jones",
       "summary": "",
       "date": "2026-12-06T20:05:54.000Z"
+    },
+    {
+      "title": "City Manager Prompts ChatGPT \"Reword This Without Sound[ing] Like We Broke the Law\" While Doing the Funniest Possible Thing",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa3JoSnpjeXZNd1lITWtqTHBnOUNHd2NnUjlKd05QX1V1Ni0xV3NVWldWOWdYeUVsbkJmTktmRFUwQXNBODg4R2xTXzBDUWZHYjV4Y3Q0R1E0NllDdEtHLVZ6M09pVllWN1B4Zi1oMG91dmJmVlZLd0pycC1iaW1DMk1Da09uRWV0SXdpb2JMYmIyQ05tMUtv?oc=5",
+      "source": "Futurism",
+      "summary": "",
+      "date": "2026-12-06T18:49:00.000Z"
     },
     {
       "title": "I asked ChatGPT, Gemini, and Perplexity for tech gifts under $20. Which AI found the best deals?",
@@ -56,6 +63,13 @@
       "source": "Yahoo Finance",
       "summary": "",
       "date": "2026-12-05T21:30:02.000Z"
+    },
+    {
+      "title": "Anthropic and OpenAI Tighten Access to Research After Encryption Threat",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMzF1OVRsZG9WV1ZZdkpJWVdyWkJ6UUtCeTRLZHdBR0ZtUnJLaTJvUE9XZURLdmxPTkxZcnBJeHNCeUZ5WTdEby1NV0FDT2cyR0NKbTl4RnVFSmpQenJEaElXVE5wVC1MYWp0UjNuQTNJNWQzNHhGSUh3OUVoR2xXcHdrZm9VOFJtbU1zaUIzd1JOZmdTY0R6ZEJvNE5jSTRIVEZqcElkbkFubVZzU1lHUA?oc=5",
+      "source": "WSJ",
+      "summary": "",
+      "date": "2026-12-05T21:28:00.000Z"
     },
     {
       "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
@@ -254,32 +268,18 @@
       "date": "2026-12-04T17:14:00.000Z"
     },
     {
+      "title": "My self-hosted 35B model just replaced everything I needed ChatGPT for, and it runs on my 8GB laptop GPU",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTFJ1S0RPYVVHMWFNT0UtRTRSSExsTUxCdmM3TnhMY3JoSjdpS3paaENFSWFyUHI3d1R4YTJTVjlOSlJ5QVhPTDM0TDEtdEdUWDByb3hZc3JrWXNNdnI0NjdoZUdTOUozMjJNV1hjd3pDc08yZEVWNlc2RXJLMDZvWU5YX1NkR0s5NXFlSnAwU2RfX2ZHMEZoM3gzUEhJT3NuNTY0ZkRON3ZmbWI5eFlVVHhUQ0VmV3Ftd3JoeVN4NGhwaHJfTk9N?oc=5",
+      "source": "XDA",
+      "summary": "",
+      "date": "2026-12-04T17:01:23.000Z"
+    },
+    {
       "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdC1YSVl1SDNBbkgzU2dDbnVMZmxmdmpULW11NF82NmllQkp4RWlRNlBrWTlqV0NiWVM3cXV1T3dpekNHenJQbFItX3RMODhRUGxmTTl3Q2xFYmxUNXYwMFFDY0c2ZUNfQ25WUHdxZ1VYczdNa0xDUm9nMEtnTWxnQ3VtTmsweEwwblY0VEJXSnRmNXlyRVNj0gGXAUFVX3lxTE50LVhJWXVIM0FuSDNTZ0NudUxmbGZ2alQtbXU0XzY2aWVCSnhFaVE2UGtZOWpXQ2JZUzdxdXVPd2l6Q0d6clBsUi1fdEw4OFFQbGZNOXdDbEVibFQ1djAwUUNjRzZlQ19DblZQd3FnVVhzN01rTENSb2cwS2dNbGdDdW1OazB4TDBuVjRUQldKdGY1eXJFU2M?oc=5",
       "source": "MarkTechPost",
       "summary": "",
       "date": "2026-12-04T16:37:31.000Z"
-    },
-    {
-      "title": "ChatGPT Ads Hit a $3B Run Rate as OpenAI's Growth Stalls",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPak1XdHFkenZWZ2RTRTJSd2Y1bGFkYmhWbzhCN2xaYlA2SEdMQlRLUk9yNEdEampBWnFwcFJWRDhHdXZRZUs5eW8tTzRBUllyWldvM1dWTmJ5dVNvWWQ0QWZqck13MEpNSHl1bW0ySEhGQl9RRjZjWkNaQXFjU2lkaHl4UUF0TWFfRFpvMA?oc=5",
-      "source": "ADWEEK",
-      "summary": "",
-      "date": "2026-12-04T16:33:05.000Z"
-    },
-    {
-      "title": "Anthropic Mints Its Ninth Billionaire As Shares Surge To All-Time High",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWHdQTzNoX2ZuVWtBdDFBQWRzWFpza2hZaW9odDNWdXdDWGhKYlkyc2c5Z0hoY2RXU1pfWktzYy12ZGN2X21Qd2lVMEhIZzdXMS1CTG5XbG40NEN3YmZSZ0hqX0RoUjhDRWwySUhQU1hNa0VIQlVNa00xQzVTcXFaWlVmaUs4RWZ5NDhQZkZ3X09QU2VxZ21VV0J6WS1ULXZGSVg1bHRoc2JDMXBjODZiT2pnVkkxVVBQWW9BTDlyNnlnVFZGWF8zeA?oc=5",
-      "source": "Forbes",
-      "summary": "",
-      "date": "2026-12-04T15:34:39.000Z"
-    },
-    {
-      "title": "Anthropic Is Set to Join the Nasdaq-100. Here's What It Means for the Stock.",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaFh1XzY2aWM5Uk5ESzZTX1k5ekxnMUF0dXhqVUpiazh3M2FKb0ZIbEtZT3lMT0RBcVZ3TC1rdi1CVnNKWk1sTnJGOGJudDFxQ21IdEFMSE5JTUV4VkZMQUF0ZFo5OWIzTjRyaDFmeEJtbmdhSHFKcUFpSE02bnZvRktsTzNRckQ0WjJCM194WTk?oc=5",
-      "source": "Nasdaq",
-      "summary": "",
-      "date": "2026-12-04T15:09:00.000Z"
     }
   ]
 }
