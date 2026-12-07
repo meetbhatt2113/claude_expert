@@ -32,8 +32,8 @@ jobs:
       - name: Commit if posts changed
         run: |
           if [ -n "$(git status --porcelain posts.json)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git config user.name "meetbhatt2113"
+            git config user.email "87071166+meetbhatt2113@users.noreply.github.com"
             git add posts.json
             git commit -m "chore: update AI blog posts [skip ci]"
             git push
