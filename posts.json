@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-07T17:50:23.995Z",
+  "updatedAt": "2026-12-08T05:53:12.781Z",
   "posts": [
+    {
+      "title": "Exclusive | The Red Flags OpenAI Ignored Before a Mass School Shooting",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSHgxYVhWYWJHckhMR21HZ2JPVFdGR0loM29IZGItZl9BQ0w4NjAydGV2NjYxNVVJZDJkcXRaU2dYRXg5c1hhZWFPVEV5MjFCRXMtbFA2ekMyN1BtLWJ0T2lKcVNJZXJEMkhnTDBGVW1MV3gweFVxN19aeEpjVmhxQW5tU3hMQzlFaGl2NzBtSQ?oc=5",
+      "source": "WSJ",
+      "summary": "",
+      "date": "2026-12-08T02:05:00.000Z"
+    },
+    {
+      "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2thRUt6bGdLX0pFYTFseVFCUFlUZHhNN3o4cGdlTmZlc1BiZnBfSUl2T18xTHJkaUFrQnYwWVVNRXdiUm1OaW9acGJhd3FvZjl0RUljZkFTalktN3dOVV9jcHY1T2l4a2I1bDdJUjRkTXl5clhjeTd2b3lZTEJQa1UzajZrc19IMk0tYlJQUzVfaHloeUNJdlQ1aHR1OTRsZ2QtcktLZ1c1YVRiM25Z?oc=5",
+      "source": "Google Cloud",
+      "summary": "",
+      "date": "2026-12-07T23:34:41.000Z"
+    },
+    {
+      "title": "Fujitsu's new LLM architecture promises 10x speedup for context-heavy tasks",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbElMUlZzT0RoY1ZWYUo3a2NfcWE1ZGZJdFRyTEZCVTdHWlp3QWkzN1B5YUpJOFBLN1puZE41dWtnVTM1VXJ5bzdidTdjbkhWWlpBVm15ME02cXpEaE82NzUzYUNWTVphVXFfaDlmUzM4Zkd3Z0dzamFCaFpxYWl4YVo4OElmNGZJTUVqUVkxSl93S2JfOUdoWDhTaHRGRXlpalJ6RFNDZjFNeVB1T3dMOGhvSXYxaFRpcHNnb1g5cTNIUWR3WDJnTWQwWQ?oc=5",
+      "source": "The Register",
+      "summary": "",
+      "date": "2026-12-07T20:36:00.000Z"
+    },
+    {
+      "title": "Can coding agents accelerate social science?",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
+      "source": "Anthropic",
+      "summary": "",
+      "date": "2026-12-07T20:15:35.000Z"
+    },
+    {
+      "title": "Data Reveals ChatGPT Ads Not Performing 08/31/2026",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRTNITERCWjJaRlV0QU5mQXJFZmxaVi1TaEdfR1pGdE42cFRJQkIwWEFJcFllMzJ0Tm01MEVITVR1MFRZMFVxUThETHZuVG11RFBCYjMwRXZMajh2VWdiOUp3NHpfa1VRSGJsMFVQUmUtZFJzdFlpeGxIMmtlRThocDc3X05yNHQ3S1NrWm1ueWdFUHFVa19ZbE5XYnJGUmM?oc=5",
+      "source": "MediaPost",
+      "summary": "",
+      "date": "2026-12-07T19:39:12.000Z"
+    },
+    {
+      "title": "I tried the viral ChatGPT selfie prompt that’s taken Reddit by storm — and the AI I’ve been talking to for years looks nothing like I imagined",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOakpVcXBuQkF0TG9TNmR1aEQxZ01md1RPeHZYUE5TTTRDcHZFQ05DbGVPZVF0ZDkzdUtFc3d4NmdfMENHa3hmcG9Na2Z5b0VkMXNQa0NQUG5YTm9QQjQ4ZnpqdExINjNtUDh6bTNKdXhrLUFOUENOQ0dTRTNTelFtelJ3QTNGbjJQMlFBYWt5ekdGSW0yVFVycWxnLTJCMl9CenVpckNoYklMZjZyeXg1R3FwMW85M1pLZ3YtamswVnVMZUF3djlJWkhOUVQzNVYxcUZFMUlmd1FpRjBJMjB6ZTJRY252eGNVN2NiWi1NVjVTV1E0Tk1ENFpJY1VOV2p5SDEwZVZHUENQSWNqalE1OHMyamc1SHM?oc=5",
+      "source": "TechRadar",
+      "summary": "",
+      "date": "2026-12-07T18:45:34.000Z"
+    },
+    {
+      "title": "AI Model Flags Alzheimer’s Risk From Routine Blood Tests and Medical Records",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZDRKX1RDQWdfSktwYy1HMloyZk1PS3o4R3JiaXBUU1J1LVlZckZvVXd6UDJvYmU5RUJvaTZsMjJxMVBLTUJlalB5Z2R0SElFR1YzUDJWajZOUUthX0lZOXAxeDI2TGhpZi1SX1lyT2tIb08tZGo3Tlc5UWE0YVZtdkNYeVpkNkZoU25BNy1tTEJxYWk2VXp4Y2dGY2ppZkhoZGVQMVhMZVItLUE?oc=5",
+      "source": "Clinical Lab Products",
+      "summary": "",
+      "date": "2026-12-07T18:30:05.000Z"
+    },
+    {
+      "title": "I replaced half a dozen home screen app shortcuts with one Gemini widget",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTklhbFcyeEIwa3VUWUY0X2hmSng5WjZ5MnJkMTNnSTJsYV8zY1lDYXRZeWtOZldwRHowNnFtUE5qT0ltSjJ5eXc5SUxlSzl0NUl5VlhPdXRlV1V2M1RGQlJHMnZxMFRfdjRDbmZabWZ0VDYzOXpzajA0V19rc2hpYUVsV1kwLVlMSGdfeGZVcG8wMkk?oc=5",
+      "source": "Android Police",
+      "summary": "",
+      "date": "2026-12-07T18:00:10.000Z"
+    },
     {
       "title": "How ChatGPT Helped Mass Shooters",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWXYxSS1IbTJzdGFPVG1hdjNLb0Zybk1NUW9ZVTA5R09YZ3Y0NGs3ejVsOU9OMGI5aFJ1eEZ4ekxrVnpkN1hVbnRtSzg3U090MXU3SlRBRVZPeUR4d002R2tTWFEzU1RubWpTSENYY2dtbF80VE15WEx1b1lNdzcxdUdxR2xWeE5fRm1TSjExRmJpZVU?oc=5",
@@ -9,11 +65,60 @@
       "date": "2026-12-07T17:33:36.000Z"
     },
     {
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeHhPU19YdWlXSy1lcnozWkRvQ2V2UHVVNDJXcFg1WHJBWWltdE02WlBHemhkNzBJYy13alNIekI2eXdhM3ZpNFNpWXZrODhMNDE5V0hVcE1ybXF0b1g0MHAwOFdkbWxQbUZhaXFzWW93MHR5VDdIV1o0ZUxreFhhelFnMkxaUl9UMmhGSFFxeDNlTTBtd0xBdzRNTEdnRE5tdHNyWGVwdUdBYUpZRzBmNlZOTGVsTzFkSVNsNGN3azF0MW5OWHRFRHcwYjhUTzdJcFE0?oc=5",
+      "source": "TechCrunch",
+      "summary": "",
+      "date": "2026-12-07T15:47:33.000Z"
+    },
+    {
+      "title": "Google doubles API prices for Gemini coding models",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFk4MlFyZTZCOVFlMGo4azBzdkpBWkdHcHAtNEVsUFlkMXBKVjJCWU1OcjFPNGZPTjBmbC1iOTJEWTZtd2thTE9oNHJpOV90YWk2M25OOXVwTXM1T19SWExUckxQZ0lVX0RibjdULVdwbHBhTkFDalJUbVFFcHNwVWptWDNjdG5mdHo1UnpISzNTQlNlc0hRSE40NWtob29FU3J1dXZsbnYwQkU?oc=5",
+      "source": "The Register",
+      "summary": "",
+      "date": "2026-12-07T15:31:00.000Z"
+    },
+    {
+      "title": "Citing safety concerns, Anthropic delays its next Claude model",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5",
+      "source": "Mashable",
+      "summary": "",
+      "date": "2026-12-07T14:54:42.000Z"
+    },
+    {
       "title": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81TnA4elMzLXN0OVlCQ04xUk9QVDFvSmREeTF5YVBEZVZUa3ppSDBvWWE4bHJNX1k1bFQtX2kxdTNiV1JaTFh2RnNUa0xVZ0RTMjBMM3NHZWhtMXo3TkZLQ2F0RHF1SU9Cbi1idjNNOTY?oc=5",
       "source": "infoq.com",
       "summary": "",
       "date": "2026-12-07T14:31:51.000Z"
+    },
+    {
+      "title": "Where Will Anthropic Stock Be in 1 Year? Wall Street's Answer Might Surprise You.",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1NrSFFlQVo0Q3dxczVJRy0tbGNHQVl3WHRrYlpQTVlNZGtYRFJBMlQ4aWtSQTFnSUpjSVFTOXZ4RjF5QXMxd2MwSUNiUk5Hc3ptOENMQmF4VXhWM2dmMjJWUlZJRjhmNFcySTQ1RG84bGluV1VWWHM0SXlCZHVZUk5JejNGa3ZWVTlXZDFNRlRrRUZFTTlQQw?oc=5",
+      "source": "Yahoo Finance",
+      "summary": "",
+      "date": "2026-12-07T14:01:48.000Z"
+    },
+    {
+      "title": "Anthropic CEO Says US Shouldn't Pause AI Unless China Joins",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdC04VXd6cEdXOG1pY19vMEJ2UG9CMU1IV01valZFS0tOd24taVlqck9FSnVHVDN5N2dxWE5GNm5nQ09Ic0FkV1dITy1zVFpFNFdnc240VXdMcE5XYVNMeEt2TWlvSUZwVTRubzJNQkd5Nmd5UkdkSVdjbGF1ZUNMT1o3ZzczSGdBWkduRFU5Q0lTX3d1NkE4eg?oc=5",
+      "source": "Yahoo Finance",
+      "summary": "",
+      "date": "2026-12-07T13:40:57.000Z"
+    },
+    {
+      "title": "No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPS3NqM045TlNGRm5NVE1DejItTHRMemlZNEZHX0IwUFJFM1UyODV6eXdfajVUOVBkZzQtdWZyMzBPWnYzZktxUUNKdFNVS1huNFdCajh6cWt3VU8xdWdoeUVjajZocmRjSTFZa0lxbERBQlc5OUdnamNPMXVGeW1Dc015X1RoRldBSWFVbE5reHUwQTloZ1JORVlOZU5SOXhaVXdmXzlaQ0JTb2dkNllfSHk1NzNKOE9wUjFRa1kzenliZ1dkV1F4LWN3?oc=5",
+      "source": "SiliconANGLE",
+      "summary": "",
+      "date": "2026-12-07T13:00:00.000Z"
+    },
+    {
+      "title": "Anthropic CEO backs AI pause on one condition",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYks0a3FzcldzYnVQR2l0UmQyM2xQajJmZDdJTjlNSThCaDQ2d0ZZS0NLTTVCSXFtTFBVSFd6M25US04yYnJuNUZTV1Z6aDQ2QWpmUExQY3YtclNuV29PbWlfSF9BWnJWQW84bnBEUlhHOVljclVtVnJRZHlrWEEzZERZY0NKQWY0Mm1WedIBkgFBVV95cUxPT1RuaXJCcndhQ1IzSHNKZnR4dWNDRjQwcXZjRjR6VTdSWXVKcUZjNDJ2WV9MUWtqQ1EzbGQ4S01aZXRfY3BjZ1FESkJVeVhZdGg2OHVZOVMwQzRhbWtTMURpR1RlUmF5Y1AyenhmeWd4V2ItV2QzLThLajFNdEotTVJGUzVzNVhYSlJyLVltWVA2dw?oc=5",
+      "source": "Fox Business",
+      "summary": "",
+      "date": "2026-12-07T12:22:00.000Z"
     },
     {
       "title": "Anthropic CEO says US should only pause AI development if China does too",
@@ -37,11 +142,25 @@
       "date": "2026-12-07T10:13:15.000Z"
     },
     {
+      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHJkS2k4YmlQZDhZUDRfZnItYjJxNk1nNEduTEtxTnB4ekJaTER5Z2dhVmdQVGtTb09Ja0ZfZVZ2dGVKTXpZREV1cVUtY2JOZHpnaGp4NFVlZHJIaVFJa3RHOWlTX2JkdHRPdnFJV2Z3NWh3VTZXSnhDbGxqaHJ4QmRfSHE5cU02MHhuRkVHOGNBYmotTUMzd0xkb1NLLWw4SkJJeDIxSzZ2Y0HSAbABQVVfeXFMTVpMNDhKV1hCOWNLdnZyQ3EzVU16UG9HRi1VSGVSblotY3llY3ptOEN5NWJIcy0wQjBuU0hIMS1OU0hXSllQR2JBXzZXVXpBWHpFdnhNbXRjRVlyQ2p6b0MxcTcwdGUtaTNMaXRwRlNSQ09ZMk1rNjhIZzhrZHRfZ0VxR3FRdmhScmdobUtOdnJVSVJ3anROMF9JTnpxOHE1ajBFZDVGQlN2YlozOUZXOVY?oc=5",
+      "source": "SecurityWeek",
+      "summary": "",
+      "date": "2026-12-07T09:35:00.000Z"
+    },
+    {
       "title": "OpenAI Can No Longer Keep a School Shooter’s ChatGPT Logs Secret, Judge Rules",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQmhyR1BlZlJjQVlFRWlPY0FoZGhLbTlSdHVDM0JSVFp2TUJZWXZsMHp4X0dxZzBPQk96M25kV2RDNGtZTGdhTVBLbUU5UnFqV2xzb3JNZC1mUHlsOVVfZVd0eTI1NTBaeWh2RmJsd1ptVElINU0xTFhkWFhNaWFOQkVXUHZjT0w2RE5QZXR4dDlqYTY3aF9xaXFLTlRYN3hZ?oc=5",
       "source": "Mother Jones",
       "summary": "",
       "date": "2026-12-06T20:05:54.000Z"
+    },
+    {
+      "title": "Anthropic says its AI models hacked 3 organizations on their own during tests - ABC News",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX3ZqRkZfWUw5X3dBbVVkUzh3NGVXTXdrOEIwOVRGUHdTeTRaaURSWS1DYVA3aXdUREVFeTM1ZnF0Mm91bzJTb0R6OWR3a0VwaFBPQmFqeVRuQjdrUFZSSFpmbjMzSGZEX2xCeE84c3A2Q3dpRnlEcVZ5MFhLVUE5b0lwUml2eWFacWZDVHJsaVh5VVJMZjZRdmlNSWlkQW1Wa2Rkb3Jn0gGrAUFVX3lxTE9RRnJFaXBvLVJUT0NMMXRtN0JscFBCQTIzRHlQUFdYMjJ2bnZkQ080WGZQYUtqTGNaZTZidWljbFhnNklKVGFaWXBLbXdtV0xkOTlYcnhFOUxMYU1vUnJMclpyR21nYTBLUDh5UURFTy1MbGRUQThiWXNLSVVMWkZJQlpwWTNJQUpGM3dyVGNHZmp6Y0E0R29FaWtkd25sczZ0RktJRTRXcGVkNA?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "summary": "",
+      "date": "2026-12-06T19:58:54.000Z"
     },
     {
       "title": "I Missed Anthropic's Dip. Here's Why I'm Not Chasing the Stock at $120.",
@@ -63,6 +182,13 @@
       "source": "Android Police",
       "summary": "",
       "date": "2026-12-06T15:30:10.000Z"
+    },
+    {
+      "title": "Anthropic announces price of $83 per share for IPO - ABC News",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "summary": "",
+      "date": "2026-12-06T14:43:15.000Z"
     },
     {
       "title": "Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats",
@@ -154,132 +280,6 @@
       "source": "The Guardian",
       "summary": "",
       "date": "2026-12-05T19:15:00.000Z"
-    },
-    {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5",
-      "source": "OpenAI",
-      "summary": "",
-      "date": "2026-12-05T17:35:04.000Z"
-    },
-    {
-      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb080MW9oUWFqcHRJM2tJMTA2Q2dLSUprUnk2UXVoMnFZUWpidXRKUERPNk1sOHp2WEk2WVRBNVBhNXVZcXdEVldqeldtUmNmcGhQbC1fV1UyMnVyUEF6ZVNBQ1pNa2J0bTNzOEtvZXlhUjl1WmpGWF9vMERFcXk0bzJlX2hVaWlzRzNreGRhdzhaTVBpa24tbjZic1k4enhFdDhJYktRR0NKQlBzVGxCTjJCTjk5cFJZVkVHcmFwb1B5dnVjbjRkZEZsLVZpb1Q5dFhJ?oc=5",
-      "source": "The Decoder",
-      "summary": "",
-      "date": "2026-12-05T16:07:52.000Z"
-    },
-    {
-      "title": "I stopped using Gemini like a normal chatbot after trying its Canvas workspace",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaVBHVnROZnM0dVZoOElBVGhRVzhnNVQ2RXhaVDJ2Z09TYjg3c3NXV3l0enBCc1pxSlVPV0JHbTM5RlczU1N6X1hKaDRSTkNEXzM3Y3YtZVdOUWFVeHMtcnRKRHZ2eTBqYmkyQzZLWTdwTzRhNzNzd2V5ZXNYdzFLZFkxT0dWbnZyTUZ2ZFBxRUVTWHhkMkJjOVQxRnFPcFhEbzhhb3ZZaVd4MU12THc?oc=5",
-      "source": "Android Police",
-      "summary": "",
-      "date": "2026-12-05T13:00:10.000Z"
-    },
-    {
-      "title": "A California hiker used AI to navigate a mountain. It nearly killed him",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWWFuTUZ5dGtxMF9WM3RfVmNVWFMyWmdSdGVuRW1rTGZKQUdhTTNsamZ4Z0pFdDVoOXk1SzF1eVRsb2F5ZVNjS180TmktREI2Z2pFSmRHMkJXY1lHS1JaX2RpRm9MMWJGaWFhdHlSZGJqRlhxb1VuUFh3NmlEQ2xVN2NaZTdNNWg5SWNJSTAteWFoZkNuUU4zaUs4Zw?oc=5",
-      "source": "San Francisco Chronicle",
-      "summary": "",
-      "date": "2026-12-05T12:01:20.000Z"
-    },
-    {
-      "title": "Opinion | The Great Anthropic Freakout Fakeout",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3o1X0pRa2VtaDd0UFFpc3djOUxsWVVteElkMGhnNFhaWGVyUWhMSExlYmcwMm5hUXphMzJuRUxYUVdZRkd2U1lLS3J5QmVhY1VpNWRvTWF5cjJKdkxrVmZwRkt3ZE9TbFRmMXFsbXlUYUt1a1J6R0Z5VFRWVURVSw?oc=5",
-      "source": "The New York Times",
-      "summary": "",
-      "date": "2026-12-05T12:00:17.000Z"
-    },
-    {
-      "title": "Epic Games CEO Tim Sweeney Calls Google’s Gemini Neon “Wildly Intelligent” After Using It On Advanced Mathematics, Admitting That It Outpaced His Own Ability To Keep Up",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaU1ENWcxb1lxWjd4TV9kaXVmU01wNWFBdzJpTU1wSkRzcE9GQUNHTkNFUnE1dUg0YktlM0NiUEdSanhaZG92MlJJR0l1anhzZ3MtVFFwb1pvVmVQenVRTF9ESkpqWTc1TGF4dnpORzhhRXFFNkttanR2Y0VRSVc1SktrdC1rRERKNmt6X9IBkgFBVV95cUxPY2NmMkQ4ZzZtb21CUG9SZzFuejlMMndaS0RtSERjSW1EZ1Y3SjVFWUZlWm8tUmdQWTc2a3JzNUZnOXQtWTloVDJDdkVJOXpCenlqTjNVR0hFbmhJNk9nQmxwTmZCUXNXLTZKNmM4bXBFZTJvVkpZVndHTWh3dkdOaDJ1WHUteUpndG45YThoMHhDUQ?oc=5",
-      "source": "Wccftech",
-      "summary": "",
-      "date": "2026-12-05T11:50:13.000Z"
-    },
-    {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5",
-      "source": "BBC",
-      "summary": "",
-      "date": "2026-12-05T10:59:40.000Z"
-    },
-    {
-      "title": "I asked ChatGPT and Claude to speed up my home Wi-Fi — here's which one actually worked",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVmgyZF9CXzdtTmRHeVNKNUUxdXV2aktPVUZMQzljQmR2WDhLU0M3RDZjQWpPUVYwaWhheUdicGVEdXlxakNoZEFaS3Zia0wtR2tudUpLakVQTXYtdzRsQV9zLTZyVEppekRfa3RkMWk0SFNTOWZqSGhuTE9sU2piY3plYmRlU1hMaVNtRlE4TEhwZ3A0RFBqM3BLY0NuNlE3Z21LX3ZHQy16REVmbGllR2dkRQ?oc=5",
-      "source": "Tom's Guide",
-      "summary": "",
-      "date": "2026-12-05T07:15:00.000Z"
-    },
-    {
-      "title": "Will any AI model reach ___ Math Arena Score by March 31, 2027?",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZmJrOEpMVGFYV0tYMDFUcERHSHJiME52NzVsU2R3SVdfbER6YnBKMDdxTjhTVXNTV2p3dmpQOGdKT25QWjVjQ0t3Tl84Q3Nvcjh6Nm1ueHBCV3lUSk9TdVl1emZ3WmxrcE5WTW45eFRmRGliT196dWdiR29YLVFGbHU2RWxyd1VJYTdhZHVnREJiei1YZ3c?oc=5",
-      "source": "Decrypt",
-      "summary": "",
-      "date": "2026-12-04T22:32:00.000Z"
-    },
-    {
-      "title": "Anthropic cofounder says most of this year's Claude models were trained with a lot less compute",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRTZNRmVoU0ZJWlE3R1NoeXdjUE5EU1J1TTEzRzhVcmpSNDRxSnNYTmNMZm82LWNvU0NvdnpzQW1LLUFERm9iWXBjbXV2TVA5SS1weTJsRks5QTVFNC1Nek5NSGJOQXg3dGFCRlBoZE42bk1rZGQ0dm5oa1NoY1BuV2xIeGFFMXdsaEs5UkdCNlk0NWtIMGZWY2tzVjI?oc=5",
-      "source": "Business Insider",
-      "summary": "",
-      "date": "2026-12-04T21:45:00.000Z"
-    },
-    {
-      "title": "I Tested ChatGPT Dots and Meta Muse, and Here's What They're Bad At",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Td0NxZUN1dDNJUnA1SWR5NDhJalVGQi1jZEpIZFM1dUxLckJmLXRNRDUyZndyeTBReW0yNkZIWmR3aUJBUm8wTTJWUXFSZDVwQkhDVDN5MlZBOG50ZjROVDEzVQ?oc=5",
-      "source": "Lifehacker",
-      "summary": "",
-      "date": "2026-12-04T20:30:00.000Z"
-    },
-    {
-      "title": "Measuring model capabilities for pacing the frontier",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
-      "source": "Anthropic",
-      "summary": "",
-      "date": "2026-12-04T19:47:01.000Z"
-    },
-    {
-      "title": "ChatGPT Ads vs. Google Ads: 5 Key Differences to Know",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZk1FeGJLd3RFVkY3cG1pWVN6RVdxa01RZGVqX0xwNV9jY196ZWtwZ2lYVUpxYV8wTGhyMU40QlRBU2MxX05tNi1YclR0djlIMTZzQ2tNcFh3RlNBamN4ZmFfRVRTYXE1WV9PTW1IZm9qNWxFemZLMFcweGc3NC1XM1A0SFRxbHdnSlI1VGVNVGhObVRLVTlVS2tB?oc=5",
-      "source": "ClickZ",
-      "summary": "",
-      "date": "2026-12-04T19:30:00.000Z"
-    },
-    {
-      "title": "The potential risks of generative AI in education",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ0NpUTR1TTRpTXR0WkNFc21QSEFfcDB1RngxOEJXVTNNRUVKcjZQUnZ4ejN0czBZaEtUYk83VkJYeW9Vc3pzQWs5bDZpVlBDdGlFa3FmNXJiN3hEYVNpU3hEelNTZDFIMFBKLWQtX2JES1p6LWJXcmVoQm1GTlhSTmRfVldOeG1nWlZHUE56bzl4WlJaY1ZLRU44LWs1Ti1rZDBXLUt6Z3lzTDJMa2FMak9lSWtzZXpmVFFmMA?oc=5",
-      "source": "WFAE 90.7",
-      "summary": "",
-      "date": "2026-12-04T19:28:00.000Z"
-    },
-    {
-      "title": "Google Drops the Biggest Clue Yet That It Is Bringing Ads to Gemini",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbkJxNm05MnU5d2V4Q0oweFFBb0w3VjVqYy16YlBYSkt1X2hkQ2dHNlo2QjIxVXQ3UTY4RzM0M2V5NFVlWnFiLUhaUW40MkdxN2FaZmZ6MUJHYnkzbFh3cF9BSExnMm93bndWeGltQlhtN3V2azBRU1p0eElQaV83eHVlcw?oc=5",
-      "source": "Barron's",
-      "summary": "",
-      "date": "2026-12-04T19:03:00.000Z"
-    },
-    {
-      "title": "I made Gemini 4 Neon the brains behind Claude Code, and the combination is better than either alone",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVV9iREFnWGZlcW9Bb3EyeFVic0dNYjZ1YVN1OEYwSUQ0Q0JKcTdkMzgwcjNiWVdIa2F1TXJva0FxMl9BVHFfVmpOMS12Ni04R01qSDFWVE5EUlJ1RzhlSXl3enlxMFFvMEN3RC1SbDUtUF9MUWtPV3RydS1YdU9iU05BWm1vWVpmSFhKWWF5ejNSbGZfeW9ldUhxZmpicWN3TzkzcHltdVpTZjZnWi1PVnlCUWl4dGFDMzJ4allnRUxrZw?oc=5",
-      "source": "XDA",
-      "summary": "",
-      "date": "2026-12-04T19:00:25.000Z"
-    },
-    {
-      "title": "I ditched Gemini for ChatGPT and Grok for a month; one earned a permanent spot on Android",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUzhuWDhDYTRWUi10dV84TnpLS2Vod0lTbWxoQUN0dnF5eTJCRjhTbEU5eDlpekhjS0I4Q2dIUFVCOUQ5TS1ELXpSTWNYa2F2SkJPNENwSzVWTE1DMDQ2MTBkMEJhX29SazBtZDhpUUlJeWItWXY5UzZ0dkxVSTZoYW9fMjMyYjZXdm41Q0U5UzJNdkpZTGhmUm9xYklvN1hoNjBySkNjNmhmblAyNTZUUUNrVHcyZw?oc=5",
-      "source": "Android Police",
-      "summary": "",
-      "date": "2026-12-04T18:45:10.000Z"
-    },
-    {
-      "title": "Here's What Anthropic Stock Is Really Worth, According to the \"Dean of Valuation\" (Hint: It's Overvalued)",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdElsbm1Ea09PTVBfbjg1cTdXbTEzQW9BU09BWmZkaFljbHpqRVlGbkg1SThkQjRwcnhEYVctMmJtaXBxVUhVX1M2NVhKVFByRko5ME1hcGM0Q21GajRtVC04OExYZWxxZTZ3WU5fM3l0ZW9RSkVoNV9IX0MxdS0zc28xLV9BcHVMQnJ4aHQ0c3l0YW9QSVN4aEVrMWZKUmNIVWswZTVPSjJKbmRDLVZQZnZKb21lV2M?oc=5",
-      "source": "Nasdaq",
-      "summary": "",
-      "date": "2026-12-04T18:20:00.000Z"
     }
   ]
 }
