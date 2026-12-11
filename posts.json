@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026-12-11T05:15:14.969Z",
+  "updatedAt": "2026-12-11T22:38:47.357Z",
   "posts": [
+    {
+      "title": "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtWHlSVXh6NmIwRTMxU24xWDQxdlVWY216TXRuMWs0YkFTZG1jUi0wVEtNRzRsalFwMVlrOVpRVlowRmFlUzM5Tko5eHJHU2ZrbU9zU3hreFFVTUJCMDBvM0IzMmJuVldGYUEySzE1VlhuNVE?oc=5",
+      "source": "9to5Mac",
+      "summary": "",
+      "date": "2026-12-11T19:07:00.000Z"
+    },
+    {
+      "title": "Weekly Rundown: ChatGPT integrates with Quest Diagnostics, Labcorp; Atlantic Health cuts call wait times in half with Hyro's AI",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMUJaMUVHTjczQkZ3ODJiWVhFN25zSkxaOTIxRUZwbHdwdUw5a2M5YXRqaUgwVGZEMTI5QlV6TXFXT0gwQWxoWW1xazRSS2RFaWl5alJzbmwzRnN0ZnRmV05BN0FONEdWSFdyM2xCQ1g4ZFQtcEpYeksycnhDWE5qQUsxdkVWUnlkNFhKQ1NMRVduVEFLN000aWlLTkFGd1F5VmVEMHVZNHEwRlVZeFFUWjFEWlVSMkdoZS1Ub2pwX0dzVVdWaW5KQksxWm4?oc=5",
+      "source": "Fierce Healthcare",
+      "summary": "",
+      "date": "2026-12-11T19:00:00.000Z"
+    },
+    {
+      "title": "Anthropic co-founder gifts shares to U.S. children",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53OVBjS1ZzQ194S09Ja3JTX29OMllCMlBWcXU0bHV1aTBTcHFjTFNJWmJUOHlReTdYT2plUXhSUklBQlZPZmR3a3dNaHNRUUY4WG5ZLW9mWVllZE1Eb0lzQlhMOVVaLTBfNWJ4TTlGc0N5UQ?oc=5",
+      "source": "Axios",
+      "summary": "",
+      "date": "2026-12-11T18:38:10.000Z"
+    },
+    {
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0pDWGN2NjVTejN6ZkdXbnlWRnNKUXBkRm9HV1JlSEFqMHBfOU9ONE5pX1pSUk1QZEc4X2RxdU4xTDB0VWRsUHZ6dEJHS1RCdnJpZHZadjZiYnV0amw1Snl0ZXBrdUxHQWowcU1YQ0gwY0xvYWVCNm92R1N0T1F1dWdGSkU0eGQ4SnJJakVvV1NWMDUzT3BpdldfLWRJVzI5eURNX1BB?oc=5",
+      "source": "TechCrunch",
+      "summary": "",
+      "date": "2026-12-11T18:35:40.000Z"
+    },
+    {
+      "title": "Breaking world records with ChatGPT",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iZlItNWR2U0pWOUhDTzRvTUtvWFA1Vzg2SGdtdy0wQl82c2p4clBXZ2wzcmJ0ejk2VHU3c0F6clV6Y1JFRlFpYkUxU1J0Y0N5UDNQZlBRRlNUTlduV1pVaHBSbTM5dw?oc=5",
+      "source": "OpenAI",
+      "summary": "",
+      "date": "2026-12-11T18:24:21.000Z"
+    },
+    {
+      "title": "Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaEQ4NUpoV282VGhZbjhubnVYQVNMU296c0FFV25LSHZJUDJpNkZSVFg4dHFqNmpKTkpha3NVazUwem9LM3VFN0ljXzlWMmdib29hRmExZWZXY3B1V0hkMDV0NGN5Vk5pSTd3UTVzSGNvMlZLczZMM25oSkw0ZXhsX0pKV3RvT3NBUFhIVzhhNFZ5c1hUZE4zTW9MdXNMWWtOeU5PRFgxLWMxaWlMOEE?oc=5",
+      "source": "Google Cloud",
+      "summary": "",
+      "date": "2026-12-11T18:09:54.000Z"
+    },
+    {
+      "title": "American Express® Launches Amex Offers® Plugin in ChatGPT",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTDlDR3VIakJNaWI1ZXRFekktQ2NTQkQybDFtb1k4ak4xWVAyaW5HSWZWOHZZb05CUlpxS2hMOWVEbUN4TkgwaWZmTXRudEZWTFVsV1hCRGxFUHFtcnVDOWNHU3dONVFNY0t1dDZyTk15R0c4aEdLX0MtVEktS1NUNUpIakhPQ1RCaTVUamM1SE9oS0ZvNl9qQmtGQ2V1UEJ6REFj?oc=5",
+      "source": "American Express",
+      "summary": "",
+      "date": "2026-12-11T17:59:28.000Z"
+    },
+    {
+      "title": "Anthropic raises assessment of catastrophic AI risk",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWE2b2Y2RWV1SndEcmhWTDVEcU93R0p0bG5YQnJYdXJHa1k2dHdBZlV6RFVER3BxZEI3djhST1Z3X2hFWU9xWmhnV0UwSmNBWDNOeS1uWUpQRkd5NVdrNk9CVUpJOENiX1hDaEpGek5GbENxM1NoM0p2UlNrVENoMC1idkpMbElEYkZDMXhnRG8zd9IBlwFBVV95cUxOOEpsSS1PTmZfc1oxZVFKaXR3T3pKTk1uV0lTYkNpREEtNlE1YkF2ekhwcGFKVzFGSC1mZWhIdzJWTl9sdVo3QXRQekRSbFpaQ1d4UzE4NXk2UXBXQlZMMTdEdHdKTmxSdkFsUl9TNzVVTVJlY3k1TmtGTEI0WmdIQlZ1UEs5TmpOeFRkVDhfWnJNd3Y5QS1z?oc=5",
+      "source": "The Hill",
+      "summary": "",
+      "date": "2026-12-11T17:18:00.000Z"
+    },
+    {
+      "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GM2xMVkJLQkFNZzN1VUpNSF9jekVRUVhBQjByZS1WMnVTVnk3YWFrLS05S1pEaUpwR0k0RFVlN2NsMWI5SDZ4c3N0QUNvenAzakRFTlBleEs2VHNpckJZckgydmxzNER0MXJtZHNB0gFzQVVfeXFMUGRjY2gxRDhzV1V3OEhsZV9qX1plYTVXSlRUVDh4UFlHZFM3MXBGSHROX3BxSUlrQmwzYjV4U0NtalBJYkRITjhVYXljMmN4Z0FKQ3h1ZTFrOHh3RVM3ZEVEdUZJSDVjNDRfeW9WaU1XOUItaw?oc=5",
+      "source": "CNBC",
+      "summary": "",
+      "date": "2026-12-11T15:58:58.000Z"
+    },
+    {
+      "title": "Labcorp partners with OpenAI to integrate test results into ChatGPT",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNi1WeVRtVmlZTV83RVgtWVdVLVB1SnJPR1JKbk1SRlMyUWsyekNGcHVqZVMyUXhISnVhMk4xWVBWQlBQbnFkd09xdTdXWm5zR3pOQVNfXzgyMWJQZHVCS0h1ODBNcExaeEg2UENVWENaT1lKem9BZEcwckNuM3RTOFVTd2dlSG4zMGFJSWptYnBQVVNheEpTVEYyeUwzeFJVS3p6NWJyTV82bjdp?oc=5",
+      "source": "MedTech Dive",
+      "summary": "",
+      "date": "2026-12-11T15:45:29.000Z"
+    },
+    {
+      "title": "OpenAI rolls out ChatGPT for real estate and agent integrations",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94OEFIb3RURTRzSC1aNjk1X2NtTmtTWTFNQWUzU0tvNmE1eHVYZXNyMXI4OFFsMlFHTWVCdmZmU1BWVER2UDlqQ2lVelVkZzE4T28taGc2QzhsQ0FadFNhZkd2S25KajRnUkwwcFc2MTBuQXNRRS12Sm13?oc=5",
+      "source": "HousingWire",
+      "summary": "",
+      "date": "2026-12-11T15:15:36.000Z"
+    },
+    {
+      "title": "Confronting the mind of AI: Our 2026 interview with ChatGPT-5.6 about harm, liability, and life in Milwaukee",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcUt5UkVWRFpnbjk4RlpJVEJyeTFmN21IRWVxZGhMTFZxMVhkQTlpMURtY2FGZ25OWUIwUDlCMXNaRGxlTTRJaktnODdxaDVJSkwxbEpTYUVaNXJ6WThOdzNabFZNWVBKZkwwYW1uajRuOExJZnBaYThNNkxySXJvWS1aTEVOVmFrUld6cmhhYmI4TzNJek9qNm9RQ1JDZXZvZ2NBRy1hanlOYXBoaG5RUjdodU0zd2RsU2pNWWhxeHE?oc=5",
+      "source": "Milwaukee Independent",
+      "summary": "",
+      "date": "2026-12-11T11:00:32.000Z"
+    },
+    {
+      "title": "ChatGPT realises man is having a stroke from jumbled conversation",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdGFEUnFubDZlbWhKZnZCOEphaExlc3p0dG5GV05YSDBrNF95bndJR29iZUpiZHk0OTRFV1l1RXN1OUl6QXBpdzN6QThVb0hqV3dLb1NkSVBFNFJDYVdFZ1pyWUFLRF90cS1QeEpPa2pmY2NQSzlBcGVGZ29ZUEprTEFRcVIxLU5WZDJDYUFobnM?oc=5",
+      "source": "The Independent",
+      "summary": "",
+      "date": "2026-12-11T10:31:00.000Z"
+    },
+    {
+      "title": "Goodbye Claude Code? My First Steps With Mistral Vibe",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcWJlUFlJdmZxMVZIbVdDMDhWa3VmczZJbEZCMGk0Wktwa2tQaFlTQ2hZajJTT3FGRm84akFYaTJWa0RnQ21kOHE4bmpZSkV2V09ERHJRNU5abDM1OGZwTmxDdTFuMHNWcE5TNDhtU01HZlFvd3A4Y19OOUh0d2pHQw?oc=5",
+      "source": "HackerNoon",
+      "summary": "",
+      "date": "2026-12-11T07:21:39.000Z"
+    },
+    {
+      "title": "Anthropic Warns Of Catastrophic AI Risks As Dario Amodei Questions Huang And Zuckerberg's AI Safety Stance",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOVlPaTluaXlheW9qQk9WZlFSOU1qZ2VXc0c4TGhheXVrZzhkblR1YzBRNjJCQXBMdGZwSlRjLTVwUXFHVEtHOUhIRWhKZk8zd083R0cxRUtIcndtS3AyX2ZNWHFlNTlfQ2VWQnE1OW5xWWpaeG52ZEx4UEx5VmVSZmkwdHpYYmF3ZXNqa0FCWW14N204OHVBNm5SZmtZV19Oajg0dHY3YmhwMEhyWkNTYmJxYXNRenQxWVpvVDdUN2psZUNiTF8tT0h1eTFWZUluOVdv?oc=5",
+      "source": "Forbes",
+      "summary": "",
+      "date": "2026-12-11T06:52:14.000Z"
+    },
+    {
+      "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5",
+      "source": "Al Jazeera",
+      "summary": "",
+      "date": "2026-12-11T06:33:35.000Z"
+    },
     {
       "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
@@ -51,11 +163,32 @@
       "date": "2026-12-10T21:54:56.000Z"
     },
     {
+      "title": "Roundup: Here Are All the New AI Features in Gemini, Claude Duet, ChatGPT and Muse",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWxlS0N5X2RxSWJldFFaOThIMWVjZVYzc0tPczFHNWRvNVc2RkxVMVIxeXAwRUVvcHJIQ2haYXljMHM2OXhZaDBOSE1iN2luUkNCWDBhbFNCUUdJUWNSOE5KMldBVmU1d3FWV1JkcGNTWldKZ2VZS0pZRkc1eXRvcTRPNFhoeDNRbkFjOHRWZDh1ZVhBYjNIU3QtU2wyVE5wSy1RN19PVQ?oc=5",
+      "source": "CNET",
+      "summary": "",
+      "date": "2026-12-10T21:30:12.000Z"
+    },
+    {
+      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcjd2T1FTeWlzVl81Q0JWTnFjc1VhajM4SlNjZ1FkQ1JLMEVhSXJ0N0J3QnlfRzUzanZrT0tfeElHdC1jUEZsbW1mYlVhRVI1cnZ2Y2VjclVnajlWYTljblVOR3FtOHR6ZWNoc0pyT0wyeUducTZqWXlqUGRPRUpIWFB5THlUbnRQUzhFc0x6RG1jR1VZbzhhS1lRNTBDMlo3dWwxN3V2YTFRMHZjZ1dlN3M4WlRmYy1wUGtYVERQcGJ4dw?oc=5",
+      "source": "The Decoder",
+      "summary": "",
+      "date": "2026-12-10T20:55:33.000Z"
+    },
+    {
       "title": "How much energy and water does a ChatGPT answer use? OpenAI says it depends heavily on the request - ABC News",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb0d6M1gyeGFLYnB5X0hhUEduWjBOSVNlV2ozRXNUeEJTSzhCMEJqaDRDOFdfTzJXcFhPSzd5UGZEM1Q3cUVNVHY2X2tPRVZQcWhBQnRFT2w2NU5RWXVjUDNlYkZzNG9VLXhPUFY2TUI4cTFROHVFNFl3bDd5SDV4Y3JKMUNXM1pMUVJsWFpabkl3VmVnMUVDVFdLRWdQMEVqOUpNM0I3blVUNWZJ0gGyAUFVX3lxTE9mZ1pkWDBaV05MSUg0N0JqbFlrVzN2YkVNT3hZNVdLRGY2ZnNNRUpUMElwZk5vTi1BNnl5SzhsZzJNaU5QTjc4NUZPSGt5V0owTzFCaWtXdzBkNjIta2tJeGlwMWV1TWVJSmdLdFVid0VpZzhrOExTcnBmT2tRMlpOZ04zRzdvaG1WQm1kZkV4NDBZMFVmR0t3cFY0VDVQQ1ZvZ0wxLVJzZHQ4Z2lfT2JLNXc?oc=5",
       "source": "ABC News - Breaking News, Latest News and Videos",
       "summary": "",
       "date": "2026-12-10T20:27:20.000Z"
+    },
+    {
+      "title": "Google Analytics Now Has Search Console Generative AI Metrics",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN0lxazJOSktIakZyUE9rTWJmRlktMzlMN3ZkbzRNZjE2a0swOG1nTWVKQTcxZGRPMnN4azZ5Y19GWWNXOV9RWldORDAxZDZuYkQ5Y2JnNUc0cEhtYkhzUnNkOTVtYVlxcEZOQ0pmX1RiRUs0YWYtbEllRU9tUmY1d1FRUVhLTVg5TEcxaXNnR1NxQ3VxOFZLVQ?oc=5",
+      "source": "Search Engine Roundtable",
+      "summary": "",
+      "date": "2026-12-10T20:10:00.000Z"
     },
     {
       "title": "AI Model Predicts Chemotherapy Benefit in Node-Negative Breast Cancer",
@@ -100,6 +233,13 @@
       "date": "2026-12-10T18:44:00.000Z"
     },
     {
+      "title": "Get more done in Chrome with 3 updates to skills",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU1NrLVdpUktJVTVjUzFTNW9KSWNjYjhaMTFxcUxwYUpfS2NNOXlyejdRdUk4dlRwd1JFVUlWdTA0YnFiZVVBMm40ejYxR3RsUWVEMVRfc09odWpWaW5Cc3UteDNvNnVLVzdqd09ZRG1NVEVRNjFSQjFidEJjeW4za2gzcUowNXB5MW90Mnh3Uno?oc=5",
+      "source": "blog.google",
+      "summary": "",
+      "date": "2026-12-10T18:13:46.000Z"
+    },
+    {
       "title": "ChatGPT users can book doctor appointments through the app now – how it works",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2RoSEYwR1BQSEVGaXVwN21GZ3pwUjQxVkp4UFFSSmMwZnZ0dVpKdnM2ZlBwNHIzRFVSVmtNbjA5TnBTQnhvTjhiRGVYT1pzNW5qNkxDVVJ3ZU5pSWhQS0ZoRWxWd2pfbzdrOFVRWFlGaUZOaFl2bUExZ0tBYTVQV1E2SXI1em1SVmRDQkFncDVyZ2VHWnk4?oc=5",
       "source": "ZDNET",
@@ -140,146 +280,6 @@
       "source": "CNET",
       "summary": "",
       "date": "2026-12-10T17:16:00.000Z"
-    },
-    {
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSi1XdERaeC15cDhCMFVJUUtnYkQyR044SVhHMUNlb05wQlJVUC1USkczLUljVmhkZGZzMTdiLWR3eHFfQ2FkcmhieWc5cUcweHBtVTNYOHRoTE40TFM5Sk1kSWpPbW9wcnJzdkpHSHlJWTk1c1d2X0NNTGVNaE92akJkSmo1NURsYUltNUkyNFRCSUE3VVJN?oc=5",
-      "source": "blog.google",
-      "summary": "",
-      "date": "2026-12-10T17:12:31.000Z"
-    },
-    {
-      "title": "ChatGPT spots man is having stroke in chat about tech support",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBneC0wYzh3QkJqVzMtMzgyN0tWZFZpdjBDSHZOM0NFYmg5S3dEa2M1TlhYZ2hoS2xKTE5Rd3U5Q214OXlLZ1E3VlZQVlRORlNJWEt5MlhGczk3Z00?oc=5",
-      "source": "BBC",
-      "summary": "",
-      "date": "2026-12-10T16:09:02.000Z"
-    },
-    {
-      "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5",
-      "source": "Reuters",
-      "summary": "",
-      "date": "2026-12-10T14:24:25.000Z"
-    },
-    {
-      "title": "Google Intelligent Eyewear Review: The Best Vessel For Gemini Yet",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00V2FTcGFmSnJ3SFVHQXdDeUpGd3JqZjB0aExSQ2hRU3B1UEM0SEtaX0dnMG9aMEZnMmt2YjJ1X2J0bjVSWWFaNkphSkw1NXdrQmxZbGkwazJDbVJaOXdldHgyWHA3bzBib1ZOSWpMUFpCZjFVMkE?oc=5",
-      "source": "Engadget",
-      "summary": "",
-      "date": "2026-12-10T14:00:00.000Z"
-    },
-    {
-      "title": "Why Dario Amodei Is TIME’s 2026 Person of the Year",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQS11NWxuRlI4eHRLNUdpY0FWSmNJNXhEOHg0bk54Xzg3b0xWOW1uTHltaDhrTHpPQVFWc2lKcVdLZFVzMlBQX19hanlvRU1YYjRLX244ZjlKNklXSjk3QlNUSTBmdmxxZFRVYWtwQVA1bG5xN2hUVlR3YTVYTDFrVlc3QkFSX2c?oc=5",
-      "source": "Time Magazine",
-      "summary": "",
-      "date": "2026-12-10T12:38:09.000Z"
-    },
-    {
-      "title": "Dario Amodei: Person of the Year 2026",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CcE50QUNldDl5ZDRqVG9TazhicHB0UVBVSzNwY256WnhvSzVpNzRsNkNKY01pZWlHVElUMHJJeVJ3bTlrNXJZN0dMU1NIcWNDbDZYaE1GTXd5bDd3TmtfS1NGeWVhT29wX3VMRUJ1bDc5T21CSUU3X0VvLUVxQQ?oc=5",
-      "source": "Time Magazine",
-      "summary": "",
-      "date": "2026-12-10T12:38:02.000Z"
-    },
-    {
-      "title": "Is ChatGPT down? What OpenAI has confirmed Thursday, Dec. 10.",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ajVLWnhVcFN6a1g1T0FXV3d2eE9JcHE5eGd0OGZMdHZHTnJuLXRoZGxVUnBJNEZSamJDbjVCX0pnMldSNUREWGc2bGZmbTZwdnRORjZ2Q3RBaDMtck9Gd3o5b0NlQllfTk50OFJR?oc=5",
-      "source": "Mashable",
-      "summary": "",
-      "date": "2026-12-10T10:18:45.000Z"
-    },
-    {
-      "title": "Is ChatGPT down? What OpenAI has confirmed",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQjdITWdCYXVFdUNOUXlEdkhoZDVJUjRJSEFWNW9lbVVzajZrVFZrUFhWbHdRNFNMWmkyNHI1ajBqMXprSzluUVZ3SHZUY3l6QlVRSmF1ZFN0NDBOOWRoVVdxTGFsOW1TVUFlYTkxRGZmWlVScElacmdmcWRWSzZXMTZsMA?oc=5",
-      "source": "Mashable SEA",
-      "summary": "",
-      "date": "2026-12-10T09:49:19.000Z"
-    },
-    {
-      "title": "It's not just you, ChatGPT is down",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZcDdZV1BOQVRZdHRiMnlyekJXX01KMnhONzJtWUxPYmh2ZngxWVlBVmk2Qk1Kc2otdkoyLXVzZFhhS2lGWEpJOXJDWkxlSmt6OGhqRW9Bd3FJTzlNWkFhbWtNellPUjFGV1F3YlZoX2I?oc=5",
-      "source": "Android Police",
-      "summary": "",
-      "date": "2026-12-10T09:47:27.000Z"
-    },
-    {
-      "title": "The dangers of AI: What role did ChatGPT play in Canada's Tumbler Ridge school shooting?",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOei1TcUJ4Ri04a3NDaHZMb01pdVlILUtGTE5KS1Rha2RSLUdzQjlfbkR3elQ4R3FmeXBMSEhybnA1NDBkMXpkV0twMmRzX1BlcmlERkhMbVYzVGw3cWlYSDk0ZnJodURxSkh2N3RlQ3NCckxOR2hVQ2pzWGJvQWZmZUVZVU1VVE1OYVBBSy1HVnrSAZABQVVfeXFMTm5fWGwyeGNpYk1Hd0lxWDAydDRtOTBOQUI3c1BJVk1rek9RNkRxXzI1WTY5WlFESXpGMzhIYWlNQVIwUVpiMkQ5SzhQTmRZUktVdmdObWxsb3NHeTVOei1jaUpHdmtsZEd0WVh0TjQzMFVaNUx0a1duc1c5TWhfOTNSeV94NXQtVWUtUHRXNWh1?oc=5",
-      "source": "DW.com",
-      "summary": "",
-      "date": "2026-12-10T06:25:58.000Z"
-    },
-    {
-      "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Amid Financing Holdup",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5",
-      "source": "WSJ",
-      "summary": "",
-      "date": "2026-12-10T06:20:00.000Z"
-    },
-    {
-      "title": "Newly released court files: What part did ChatGPT play in Tumbler Ridge, Canada, mass shooting?",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMklvOWlNbGs4anBpWmFtWHpsMkcyYUFTU2FNRVZDLXU0SEtfblQyYWdHdVlaVkplT1VXTWI1Mk9pck1rNFNVc004OGJlM1IzZUFmNDFnbGZxWjF3YXVJeWxWWVUyQmhMV0FRa3NlcUFMODBOYzZjLWFkaTJGNTBpQU1CSFgyc3dkTEVrSi1B0gGOAUFVX3lxTFBGN0J2V1ZDYTBtd1JsQWlqdmFzSEdBeEFJZGF0b3gwVDVSdm9xOExZRlFwcjVTZXo5MmRxSmVkMm5RazF6OUxpSFhZVmdZVG1EYXVIZXpNN21odlNoMTRFSlpSQThRTDlSN3pQWWphcnBZbFlQU19pRTlqUmxfNjA2M2dCdU9COUM1OEthd3c?oc=5",
-      "source": "DW.com",
-      "summary": "",
-      "date": "2026-12-10T06:05:23.000Z"
-    },
-    {
-      "title": "ChatGPT spots signs of stroke during tech support chat, sends man to Jerusalem hospital",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YcUFZMVlES003Mm02NTg4R0dFbnBudHhOeF9KUTdFVUFwU0txV1U3U2RwOVdnOWJlZTN0OWJCV3hCR3NwUFhXV01Td0FaRjJ6SG9Od1EwMFV0alZQ?oc=5",
-      "source": "The Jerusalem Post",
-      "summary": "",
-      "date": "2026-12-10T02:23:11.000Z"
-    },
-    {
-      "title": "OpenAI is testing a ChatGPT feature for people who avoid phone calls",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMlA3eExySnRPSFJrWWxLbGVOcU5oOXE5Tm5zNHM5Wk1ZZDNMQkVxWFBveUlZZFU0Rnk1c1FMUnJyOHNLa2haOUNJX0o5MDhHbDRyT1U2aE1NWms2QmE3WFhBR1JSQnlZODhseGsyd1FKSnloMEpoaXA2R19aRHFvVFdlaUtkOERtbjg2VGVlU2NfcTV1VjNDSV80OHh5T1N6NWc?oc=5",
-      "source": "9to5Mac",
-      "summary": "",
-      "date": "2026-12-09T23:52:00.000Z"
-    },
-    {
-      "title": "Google letting AI Ultra subscribers use Gemini 4 in other coding agents",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiX0VVMklxTzZKUWpuWEZFTzNjNUswcDFiWlgtRERFNXlRTGlnTWtOYU1iMmxUTHdma3dhQlJIME9QR0o0LTVVc0tPb1pMX2RaX0RIQl9UY1NUNTRMN1VuRkRpejBxOTdsdXpQRkhQcFNmUQ?oc=5",
-      "source": "9to5Google",
-      "summary": "",
-      "date": "2026-12-09T22:56:00.000Z"
-    },
-    {
-      "title": "CFTC announces intent to buy Anthropic services without open competition",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JTm1mLThUYllNaGNFTkNCcWRlV3Y5cm1EVVVXTHdHc0Jld1R3aHV3d1l5SWY4V1FFZ0VkSldZTEI0WkVWSnJ1VFFkdGRGMHRsdXBVUGFWZWxKUDlVbDZLcE81SU43WUd6STl4clNtUksxeWc?oc=5",
-      "source": "FedScoop",
-      "summary": "",
-      "date": "2026-12-09T22:31:51.000Z"
-    },
-    {
-      "title": "VB data: Claude led Gemini 58% to 5% on code",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX0xqN3hXVnBNUFZubXo5RTdpMEx1TTJkUzNVNUpsMlhpNjJpR2treUVtcElvUUpMaFdERzVqRVowbDhOa3N3N1E4TVpyMXhlR0hreHBQNGlDWDk3SnhMZFZ1R1lFLXNhd3hFYWltUC1MXzFrSVpyUkhpOGtYSnRPUHVIMHRKVUpVd0JGWWdROEZOZ3pHVnJhWGdTSGNFMTVGbG9XNTN5N0ZfbDBaV3RIY2tqZnRKbGQtZEQ2ZFlVUHdMVkltbVBHZ21SWUpRd25qNkNlVVkwdW1vZ2c5ampOZDRlUlQ?oc=5",
-      "source": "VentureBeat",
-      "summary": "",
-      "date": "2026-12-09T22:30:23.000Z"
-    },
-    {
-      "title": "I tested Gemini, ChatGPT, and Claude at turning photos into PDFs; only one got it right",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdjFTX1Y4ZHV0Zmpha1BJMUsyTTBnTmttWjlEcEpZdXlqX0RIMGdIZHU4Ry1HYnljeS1tRWxaZGs1RUNtYThMaHNDUTRydFFIS2JjbkpBMnJuMVBDSVg2NGlPeFlKVWlJaUVMajlHbHpKUE40OGFTakZtNFFhRHY4TlJLa3RGRHlJbFN5eGxMdEdfbHhOdlE0b3VKLS0yb2ZXVUxoSEp4U0M?oc=5",
-      "source": "Android Police",
-      "summary": "",
-      "date": "2026-12-09T22:00:10.000Z"
-    },
-    {
-      "title": "Judge releases some conversations between ChatGPT and teen shooter who killed 8",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SWS0xTmFjczRpaWxyN3JFYmZjWVZKSllaN3BqWGRtZ04zQ3VBekVwaEJEQUVPbmpkT2ZiQUlnSjRoMVgxNjlKQXJrbHdwRV9sdEJpQ2lKcmN3ZGxyNVpyNEU5VDVJWHlrdmpoY2lzaFY2dlhxUnBnbXdscw?oc=5",
-      "source": "Mashable",
-      "summary": "",
-      "date": "2026-12-09T21:20:06.000Z"
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVjZXZ3pBaEJVMTR2ODBSN0hnRnVZNzJjQ01oSnU2R1l1cEc3WjM2QzN3QlhTc0tyMlFxRlFzREI0VndlRjFUQlU1eDhqVzRCdjBlclZpaUU0VFpTUnBKdXY2MVRiUTIyZkNvQzBYb1o2bjZ3TlBn?oc=5",
-      "source": "OpenAI",
-      "summary": "",
-      "date": "2026-12-09T20:58:22.000Z"
     }
   ]
 }
