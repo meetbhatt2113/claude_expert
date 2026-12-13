@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-12T12:54:11.633Z",
+  "updatedAt": "2026-12-13T07:11:44.663Z",
   "posts": [
+    {
+      "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5",
+      "source": "Scientific American",
+      "summary": "",
+      "date": "2026-12-13T00:20:00.000Z"
+    },
+    {
+      "title": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5",
+      "source": "Reuters",
+      "summary": "",
+      "date": "2026-12-12T04:04:24.000Z"
+    },
     {
       "title": "OpenAI says news publishers’ math doesn’t add up in ChatGPT copyright fight",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSWVTc0xPekR0ZExPN0tYS3RpUFg2WExqVTFQNTRQS29Nc1JNOG16dWdsNjlOSF9zdVlDcW4tdUZVVkMyTW5HVy1qc05iQVpoSUctWXhsUHpZYXBhWDdnZEkxZ0xfR0xPeXNQdk9odEJlOHd4TEZ6dGVoZHhMNTZRdU50QUE0QjlVZGpPbTFDaERpOWp1NjNpLUlmeTJMZw?oc=5",
@@ -266,20 +280,6 @@
       "source": "Nieman Journalism Lab",
       "summary": "",
       "date": "2026-12-10T19:43:50.000Z"
-    },
-    {
-      "title": "Build generative AI apps with guardrails users can trust",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV0JHRHRHWEhvX2N5OGtKN1E4Y01NMzJIWmJOMk5mWmxCelZRMDVoZlZFMlFPR1RHdWNLZzBPTFY5N0g3T1JXRFlLa0w2ZmNBR3o1aU5idDh5d0F2UmZVSEF0SERhVm9jcVhaVE5DbzJCUXgzdTVkcDJEUDFCNnltS0VSbkprN053c19tRm0zVFNKTGZFNThxcXFIcHloRll2clctMjN3?oc=5",
-      "source": "InfoWorld",
-      "summary": "",
-      "date": "2026-12-10T19:43:35.000Z"
-    },
-    {
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM0JQS1BnN0lrTkpzMFpSUjY0ZmlhdnR6MFUtTjlJZG5GaVJZQW9Cekt1RGhrSHdyUXN4NXlEVmQzaG0wU2tyZTdiMG45VFdVZ2t3QnE0OFU1Q0lVS0ttWlRkM01kQWJpUktfWUdlZ3NjRXJFX3I4Wi1oSmhObkF2VHNxQUZMTlBKdE1GbUIyaTd2ZU41czg4RUhxVQ?oc=5",
-      "source": "TechCrunch",
-      "summary": "",
-      "date": "2026-12-10T18:49:39.000Z"
     }
   ]
 }
