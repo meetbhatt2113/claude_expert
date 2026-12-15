@@ -1,12 +1,152 @@
 {
-  "updatedAt": "2026-12-14T23:51:18.234Z",
+  "updatedAt": "2026-12-15T17:32:04.640Z",
   "posts": [
+    {
+      "title": "Breaking world records with ChatGPT",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iZlItNWR2U0pWOUhDTzRvTUtvWFA1Vzg2SGdtdy0wQl82c2p4clBXZ2wzcmJ0ejk2VHU3c0F6clV6Y1JFRlFpYkUxU1J0Y0N5UDNQZlBRRlNUTlduV1pVaHBSbTM5dw?oc=5",
+      "source": "OpenAI",
+      "summary": "",
+      "date": "2026-12-15T15:15:32.000Z"
+    },
+    {
+      "title": "Why It’s a Big Day for Anthropic Stock—and the AI Trade",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzc0lJWGgzWnRhaDRsWS1ncGVyNHd2el9Ickp0Y2hodzRWRm1uVXIwM2k2N05DSTV6R0dIU00wR2pvYlFYZWRlaDk4dF9NYzNQZ2lEb2xHU1R4bDJ5UDNUVWZfaVRQTWpJV2p3TkhBZDZ0Q2Z1?oc=5",
+      "source": "Barron's",
+      "summary": "",
+      "date": "2026-12-15T14:49:00.000Z"
+    },
+    {
+      "title": "Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5",
+      "source": "Axios",
+      "summary": "",
+      "date": "2026-12-15T14:30:39.000Z"
+    },
+    {
+      "title": "ChatGPT conversations about violence subject to new rules",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvUmQ0WnRXSmtpdmlpVnhNT3FKejZvRlBkUEo4WW5GdE5Lem5leFhUbG5xUC0yaDlPa3I2RUsteEZobmpObmdQcDVtX3lYQldUTHJjVU5HSXVjd09CT2xxUTBOZUh6c0JBX2dOVEpsVGR1b1lYRkE?oc=5",
+      "source": "Mashable",
+      "summary": "",
+      "date": "2026-12-15T13:06:47.000Z"
+    },
+    {
+      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOempUNWtCQW10SFJaNFVqU0RNSElKOXB6NnhIdk5zWTBId2ZPbWxDOFR0RHZiXzZBbmR6T1NQQU4zS0t0UHlPbUpXR0gzWHJzYkJLQTd5cVhhRllYMGpVSWUyR2R1WkMwTllrcGx1R3h1Z2w4dlM2M21jVEpfT1JMNndNUm9XZm9ZeGx0S2NnTdIBlAFBVV95cUxPa19JZDFOOVZPN0EzWEZuSG1hMzMxTXdwMGRRdGhtTlBZODZMUzl3QTluLXFQMHFPMUUxbnB6UVJvb1dBeEJHeEdDM25nTU4yVVgwaFFyRlZ5Zkc2QlV3QUc2WnBYTHhtMVo5WkRWV0hfN3lfbndwTzM3Z0dUUW5XOWlEWERVTnYxSUJXZXpOcXlMT2pw?oc=5",
+      "source": "CNBC",
+      "summary": "",
+      "date": "2026-12-15T11:00:01.000Z"
+    },
+    {
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DM0ExcUZfSzJpZDAycTgxeTdZeWViMzNjNF93MkhQTFhQQVNpSVNqS1Q0a3hETTBaR2UxcU5nbzdDcWhiejZmWDNfeEt2N0xxanFhZVRyckxPX0NsTDVxT2dfS204ZHBGa0haQWg1ZHViRGVEa19SLW5R?oc=5",
+      "source": "Anthropic",
+      "summary": "",
+      "date": "2026-12-15T10:12:09.000Z"
+    },
+    {
+      "title": "Anthropic Economic Index data release: December 2026",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYllzc2w2OThLM1pJSl9HMGpTZUVkZ0lpYTI4V1VIZUFSQWRiOHRoN0V5QUdsWWpSSzNkemRySGhsSnFaSUwxQmVNNzdCV1BrcU9Xcy1scmtkSHZ4ZDFVdmltTlBDcGxzbTVycnYwZHNFbllyMUFCazVnN3gyR3ZtMktR?oc=5",
+      "source": "Anthropic",
+      "summary": "",
+      "date": "2026-12-15T10:12:09.000Z"
+    },
+    {
+      "title": "Evidence from scaling agents at Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5",
+      "source": "Anthropic",
+      "summary": "",
+      "date": "2026-12-15T07:59:43.000Z"
+    },
+    {
+      "title": "Anthropic signs 15-year lease for another Australian data centre in $1.9 billion deal",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdldvVlo0WDlINFNmZWc1bzhXSmlNUndCNW9DNFEwTC1mU2phd2wtMkR4cE9Ba2JRYUZZWE43UmdCMGRDSGw0dmx1TEJCY1pfaUNrTThjVGpydDBHVGplemtqSmVITXNLTm0yMnp2anM3SVp5U19YTzBKdmpQa2tSc0R0TEtzWFNRa25fTFJnOFZkaXdabGpXQ2Y1ODRNa2VnMlJIWm85aXlBaFgtb2hiejgxNmpQSFdpQm9UUXE1YUp3Y21BRTBnRkF0NDk1UQ?oc=5",
+      "source": "Reuters",
+      "summary": "",
+      "date": "2026-12-15T06:16:17.000Z"
+    },
+    {
+      "title": "ChatGPT: Will you be my friend?",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTFBNQklwUHJ6MldvTmdSRXM5M2wwaFpGUkI4a2JOUWs5X0pOU0NJNlJTVkNfQ0w2cldLQVNxdm5TUk5LVmNFZWN2aDl5U0xXV2NsUmJia3cyMXZqV3g4ZXlVbm9vZ2lLZ2l1WlFKcEg3ZVhyeS1PRFJuNHN5VzFzTEdzT3ZIc2pM?oc=5",
+      "source": "The Oak Leaf",
+      "summary": "",
+      "date": "2026-12-15T05:15:58.000Z"
+    },
+    {
+      "title": "OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XNnlFY0tkTWs0OC14LUJwcDU1YTNnUnEwZ0wxcnlicGhrd0xMRWdUVFpGSzZGRUV6NXh5Ry0xVXJwc3Y1czJGQ3doT0pGQmRZalJhRkV5bHFNWEhJbHZBbmM4OEVXTEJPUVZ6b3Y0Z0YyaGd5cGoyS0p3WE1weGc?oc=5",
+      "source": "MacRumors",
+      "summary": "",
+      "date": "2026-12-15T00:29:00.000Z"
+    },
+    {
+      "title": "Judge releases some conversations between ChatGPT and teen shooter who killed 8",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SWS0xTmFjczRpaWxyN3JFYmZjWVZKSllaN3BqWGRtZ04zQ3VBekVwaEJEQUVPbmpkT2ZiQUlnSjRoMVgxNjlKQXJrbHdwRV9sdEJpQ2lKcmN3ZGxyNVpyNEU5VDVJWHlrdmpoY2lzaFY2dlhxUnBnbXdscw?oc=5",
+      "source": "Mashable",
+      "summary": "",
+      "date": "2026-12-15T00:20:53.000Z"
+    },
+    {
+      "title": "Google releases new Gemini agent, major Gemini Live upgrade",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeVVwcUhMUWQ5djlnMmdRQURBN0ZxMm9tRjU1dEZndTJOTEV1c21jdWxJOW45U0tqdXBlQlVBSk8tM0RLMVNrblkwMUtsUE9qM1Z2TjBVWXFpaS1Nc190S0F5d0ZhWUVoSFdGOTFWZXB3Y2FqLXoxWTVEenV2RmpwcEE5SHJzV1IyVUZwTWFFb2ZaOXhWR0N6bmk1SQ?oc=5",
+      "source": "SiliconANGLE",
+      "summary": "",
+      "date": "2026-12-14T23:43:00.000Z"
+    },
     {
       "title": "OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcnRWMS16am5iRjdUdHd2NVhJNDBDLVRhcHVrdUNvWHZ6eTBsdWxka3ViYVc5YUhVSXpMXzZnc3lJdl94dTNYUEtYUXlrc21HTHZPNjBvWXoyODhzMF81RHdTU3lDSHZwS0hNeFJEOTAyaWMxOEk5c2M3bl9oNjBWVGNXdm5yMFhRS1pPYTlOb2pTcUQ3TUdLVlJrN3FPVnF4MXlqOThFSUNqdW52MlZiZERB?oc=5",
       "source": "SiliconANGLE",
       "summary": "",
       "date": "2026-12-14T22:27:00.000Z"
+    },
+    {
+      "title": "OpenAI’s Skydive AI model can see your screen, listen to your commands, and operate desktop software in real time",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14WGdrZmlzdFVsQVAzMXZldGwyek1QekJGMmRzYTFFaklzTGg1RmpOWFdmRFdWSnZKSTFoUlduQWx4OW9FbE4tWTgzcFJjM2lSU1MwOXNRT1huemdhU2hJOXcxc2Ztcm9VRFg2YVh4SmJnOWJxQnVZ?oc=5",
+      "source": "Fast Company",
+      "summary": "",
+      "date": "2026-12-14T21:36:38.000Z"
+    },
+    {
+      "title": "OpenAI launches Skydive, a much faster way for ChatGPT to use your Mac",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYmdtRW1PSkZWNHJGT1lpVzd6QzNhTDZfS1RtSGxIQmhpU0lGeTlhbUdmYmxmd3pEMHhhX0lndU1CaHRMakVpcjNLbWdSbFVESjNLZ3pjc0hLaWlMaHB4cGNXcUdOaFltZVNsZnVMdnh1WUtQWHZWSHBXVExBLUVMOA?oc=5",
+      "source": "Mashable",
+      "summary": "",
+      "date": "2026-12-14T21:02:50.000Z"
+    },
+    {
+      "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTkxRZ1FZTG9EWUplbldnX3RPTm9Wd3IyaExpUDBYUHBBeERIWE04YTBrTUNDX3Q5X0w4Rm1rdlBJc3UyNW1hRVAxVEJraW8wQzBNWjJtbmZ2NnMyRmpuNGR0MDlSRTRaODlpT2V5ejZfU2VJc251Rjg2cW1UUWNvaUVxb01yR0E?oc=5",
+      "source": "Decrypt",
+      "summary": "",
+      "date": "2026-12-14T20:36:02.000Z"
+    },
+    {
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUVzMW93NWZzWG15SF9LN1lBeWxFRnh6cENZYmdZb3hvaDFVUTl6WEN1NTBhbU1WYVFrNGx2cWVzSDEtVGZqWVZxY1Vzd2VMLXB1ZU5odDU0SndUZHhTeXFSSnFJR0JjSVJVVzYwcVFoOWJZRXhzZXRJWTkyWEYxN2FjR2JwWDZOblYtNDVEOG9aMHR4WjZnOXdxNGU?oc=5",
+      "source": "The Decoder",
+      "summary": "",
+      "date": "2026-12-14T20:08:32.000Z"
+    },
+    {
+      "title": "OpenAI’s New ChatGPT Feature Lets You Run Your Computer With Just Your Voice. Here’s How It Works",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVWVoa0d2OThiS1lEX0FfbUJlOG5KR0g5RHVINUdtQy1XUVQ4NFA1SUY2WFpHUlMyUlJkTHA0b3FVd2RjaVlfNWY4cDZoTnJsc2ZnWW5vdnFGQjZVc2p0ekRDMDgyQ05FZ2NhT0s3NmxwbS1OQVFLTGNyT2xtR0N0VWRMUlMxZGJibHY5cE5xdnhfUQ?oc=5",
+      "source": "Inc.com",
+      "summary": "",
+      "date": "2026-12-14T20:00:52.000Z"
+    },
+    {
+      "title": "Anthropic Offers Rare Interest-Cost Subsidy for Data Center Debt",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdy1IV2dDcHpHNG11YWp0NHBPSG5OMDVEaFZhWm1fcFo0Y3JJQzZBLWJjMnozTFRGOTVuN3l5VHR2X1R1R2dNSExaeEFZS0U1Rk5oS25UQVY4MDc5bFRHSU5uaHoyWk5VVDA3Mm1KT1pxSGdKcEhhNjZnZFlHM3d2ME5FaWhZZFFXa2ZkdWE5QTEyWERQcE05YTVma2pzZEJCbUVzbFpxNW9sMXRISDlBbmwzb2k?oc=5",
+      "source": "Bloomberg.com",
+      "summary": "",
+      "date": "2026-12-14T19:34:29.000Z"
+    },
+    {
+      "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa3JNTHVSNm5RVmIzVDBKeTZXZWV6cThOX2hpRFFuT2M3LUZvWlZhRThWZW9Xd29Pd05RWmhOb0NmQlRlWnRwVWxOR3lFUHE5cEN3UXRWWVpWYi11THkwbGVTaGFpaVJSdGhoSm5zVk9pYjgzSnN4N3d0OTFVZEgxVDRPbHhqSUVQTmZaWk96dkNpTmNQV0tVTUxVNExvX0VXWjlGd3dwYndkOE0?oc=5",
+      "source": "9to5Mac",
+      "summary": "",
+      "date": "2026-12-14T19:33:00.000Z"
     },
     {
       "title": "Anthropic’s game-changing math results verified by independent mathematician",
@@ -30,6 +170,20 @@
       "date": "2026-12-14T19:00:00.000Z"
     },
     {
+      "title": "ChatGPT Can Now Use Your Computer While You Tell It What To Do",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRVdNV3RlZW10V0xtN3BJZ3JldU1FekMtYjBNUWE0cjVqNWVnQUJVbUdCVl9lQlBOVXlNd01LbEFndTc3dkgxRW0yemNSaHVfSU5jM1pvUmx4ZHBNcU05Qko4RHdvekpybWlZQnJPcGJ3ODR2NlRzUWxNbDF4UHRzUzU3cHMxNEpfUkF1akZacjFiWlZ6UGdlTk5uRnQ?oc=5",
+      "source": "Engadget",
+      "summary": "",
+      "date": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "title": "Why Anthropic Stock Is Up Again",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMUhYakdJeXVTbGtxVEdfT0NuX3dndFltODBkbjBPNkhXb1RKVHpILWdwWDJBbWtzYlNSb1pBby0tOG16cmEteHJZek5mTDdKcEJuYko3WjBfN2lScVVWdUpJdkpUelZBa3BBQUlnZWV4RFcyWTZkeVlMampCU0kwVjBtbW1HcmVaeVI2X0JENk9vMTBn?oc=5",
+      "source": "Yahoo Finance",
+      "summary": "",
+      "date": "2026-12-14T18:53:02.000Z"
+    },
+    {
       "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWTR1aFc1VlVKenh0Mmo4Z0doNTZ1b3kwRzhjZGw0MEh0Z05RUWFPbC1sYnh0bDNJc3lmSjExc2l2dExkWE1xdERUcWlLVEJodXFBUUwtQXRKVG1FbmlXc2VqNEMzR0s5S1VaaWNzOFdvN05VTS16cXVhcVZVdTNCRktPMFRfYVdOS1o1ZkNPZndGRXo0OGtoeFBsWG1KZGlSX1c3cjYwOA?oc=5",
       "source": "The Decoder",
@@ -42,6 +196,13 @@
       "source": "Barron's",
       "summary": "",
       "date": "2026-12-14T18:48:00.000Z"
+    },
+    {
+      "title": "Google gives Gemini an agent makeover",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWxtZmpCSVFZc1lEZ0FrQzluNDFxeDdTSWM0NF9pN1BHRG1XYjFNeFNUWFJhb0xIcTk1akRtN1l4Z0s2MXU4Zk10bzJEQ3QtZUpFenBZT01xRHRKcmJPVGNya1VXLVV1dkVBbFUwa0hPZFdfeGRPWURmTmFfSkIzRUdiUUJmemdnSmZTeFJvMWJTbi13WEJkYnhkODhfUQ?oc=5",
+      "source": "Yahoo Finance",
+      "summary": "",
+      "date": "2026-12-14T18:31:06.000Z"
     },
     {
       "title": "Google launches Gemini AI assistant to handle emails and errands",
@@ -119,167 +280,6 @@
       "source": "TechCrunch",
       "summary": "",
       "date": "2026-12-14T17:00:00.000Z"
-    },
-    {
-      "title": "Google's new Gemini AI agent is betting on a killer advantage over Meta's Muse",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcklwR1FlNXdybE9WSkRueUJ2ckdhMnlpV0dsY0dJQ2VOajl3RGUyVTdOWV8xdFJNR0NXZlBQMUJQQmMwTVhfOEZEakxibmZ1cXZvVDA4cmhLQnFnT2tQaW5GRHRpeDE0cEVhQ1BaVHFNZDVsbi1Sd3lqT3V0VzVxZUNlNjhhRUh2dm5OeU5meVdvZw?oc=5",
-      "source": "Business Insider",
-      "summary": "",
-      "date": "2026-12-14T17:00:00.000Z"
-    },
-    {
-      "title": "Gemini AI is getting a Muse-like agentic makeover",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13aFJBS1Y1amJaZ3NyNHY5ZUtrNWd2WjlPNFJfN0VsaDVQUkJ3T2RxSFBDeFF4VlduZXhQRklkdGg0VnNvZVNPZm1GcFpPRE1ReHF3MjF3d0I1Y3lTcnJoRXlJcjJFdlVxM0JqbQ?oc=5",
-      "source": "The Verge",
-      "summary": "",
-      "date": "2026-12-14T17:00:00.000Z"
-    },
-    {
-      "title": "Google Adds AI Agent to Gemini App",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6TW5ZcXVSM3NYdkM0ZHV1OUtVZ1ZLLUt6YTl0SmZzeEFIMUlGWnZyX255TmNmMVlxakFPaVdDaFEyNnNKU1phNzI5eEFNY1YzNmN4aEphZWFnNmk0ZEdlN2lEV3ZnWjJTS250QlNQc2xiaG9jQXByc3NnTmI?oc=5",
-      "source": "The Information",
-      "summary": "",
-      "date": "2026-12-14T17:00:00.000Z"
-    },
-    {
-      "title": "Google takes on Meta’s Muse with Gemini AI assistant",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQWktcGNzTDFUeHU5ZmtVbUxjLWk5VGFmeUpwVE13Sm5ndC0xUHZWQW8ySVBRdGlLYTc3NnRJUVpHZTQ3VTBWN19kRlRQZWs4akdEUUZOWWNVbTQwekhhVWVDcmk5SEpYMVVvLWI0TFo2QTdUbEYtS1Fnd2RTdmJCNThheU5VdmJubEJsZTBBaU03Tm9zN2hwbWVn?oc=5",
-      "source": "Semafor",
-      "summary": "",
-      "date": "2026-12-14T17:00:00.000Z"
-    },
-    {
-      "title": "Safe Data Types in Generative AI: What You Need to Know",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU0NZRXNNeEJ6M184dGtqemUwVkZmVDF2NllIalUzM0l5VllwT2FyNE1IRVgtQXVxaUhUTnI0V1JkNU9pRVo3LTNVNWxkYVU0Umh6bi11UnNsN3hocTljTDRtSWhMcEx0YkNpMWR0Nks5RDJCNUE3SWZ3ZHJ2bHlWaXVSOEdGbGxWY2c?oc=5",
-      "source": "Fortra",
-      "summary": "",
-      "date": "2026-12-14T16:37:29.000Z"
-    },
-    {
-      "title": "Should You Buy Anthropic Stock Before the Year Ends?",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuTTNsQ1c3bkhnUXh6QlRFaFVaNGJtb0ZDMFp6RWs5WjBsdk83TlFEOTNVU0I3LU9UWXNtbmdTZ0ZBbVU1S1ZlTGp3OUdBSXhtdWlvekwtTGdLa1Z4Q1Z3Tjh1VFZabnJCSG1heTBRc3lDZFBjWTNNaHlPbC0?oc=5",
-      "source": "Nasdaq",
-      "summary": "",
-      "date": "2026-12-14T16:05:00.000Z"
-    },
-    {
-      "title": "Anthropic rises as bullish Wall St calls help offset lockup expiry concerns",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjlVQzZtV19yNURCWkFyU0NNbnBrTWk2UlQyWmkzMmc2a0hzSmhxY05HUVFVMUN5U1RvTzdHc0xfbVZDTnNIRWk4OVFtWUpXMlpxdWlQUkNMVmU4MFdHX1ZsSXFPblloTmlpaW9TMFN1ZzZCMUtfUU9Da3UyWi16RUZCbndDRDR6Vm1nVlBKcHdnWVFRQW9IVjUxbzVZZGxMekVMUFFIZEJiWVdoMUhpdA?oc=5",
-      "source": "Reuters",
-      "summary": "",
-      "date": "2026-12-14T15:21:20.000Z"
-    },
-    {
-      "title": "Anthropic stock rises ahead of lockup release as OpenAI closes the gap",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSkdabHhzdnVnZ2FZa3M2VTV1R2lXX1hRWnQ2MTljMmVBZnF5Z2ZONGI4OThXQ01xOGlxdTlqamxBWU5Ra2hwLXpPY0wzR1dkNHdPZzdFUXF5NDRCRENwbkRvUTlpdmNxaGlKbm5PaVA1WWVLUXlTNTB2T0xNSlJGa0ttVmFIakdMX3QxMUQtZGZaTUdTSVZDZ3JZUEFKY2RJeUhKMno1eU1jWTVLVTg4TGU4SzJQR1RuZnhxY3lBWXRFb1Z1UjBCeUVn?oc=5",
-      "source": "Yahoo Finance",
-      "summary": "",
-      "date": "2026-12-14T15:13:58.000Z"
-    },
-    {
-      "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU0U1S2s1ZFlaNVhzcXYtTU0xNWlybmtFb085Y0Iya0ZoOExDMUhzVEtQTE43Ui1oSElQc18wQWxacW5SOTRFMUpNV1czZ2oxS1dBRWc2TGM3QXBabGl6QlF3d0YwSUg2Uk03Z2VTdm1UYXJ6ck1ubzZvRFd3Y3Z6YmhwNnV5MjFMbHpsUEVvZTJLTHVOTjBESFc2UUVhdWJZV0NXelZuQ0RiUzVtYWRRdFpDaVNQNXdrR3luVmFQMnFLWXlsTHRwdjBlLVBFNG8?oc=5",
-      "source": "Google Cloud",
-      "summary": "",
-      "date": "2026-12-14T14:44:49.000Z"
-    },
-    {
-      "title": "I accidentally turned ChatGPT into my personal operating system",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVpocW1naTVSWDNyTnFueC1VVlNqWUlPcXZsWXJqaTg1SjBtMWlYQlFaLUJTUFZGbHYxdF9qc1JWYURBUXNjUk1BVG1EdEc0bEFRVkM4YmFCYm5TMlFvUEJSR044cE5rd3U4OTlXZ080dURNT0gwTjR0bGlGRkxtOFNOWmozTHAyeU1aSG9YS05vLWJhdkhneXJOd2NQWHZ0ZHFmTW0wQVpzOXhi?oc=5",
-      "source": "PCWorld",
-      "summary": "",
-      "date": "2026-12-14T13:23:59.000Z"
-    },
-    {
-      "title": "Oracle and Anthropic divide the tech trade",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wVnBnamhiTE1TYkVxRF9sZEJoSUFBa3ZoUmdHSjhibGw5UlJ0OVNBU2hoZm9GR3BzWTBWOXpmTm9sVnVGZF93X0FXakYxQUlWT1VIZVUwR0tfb0s1OW9oTzc5SmRLMm5tU2ZLNEsxUWZNaDM1Nkl6MlI3RdIBgAFBVV95cUxQUERXUUdiWkFpZENrUG1STU8yYkcwOU1USGRDcThLd3lpN1RYeTdFWW1iS3Bjbk9BQ2ZUTUx0SkZld0RvdHhUWl80LVZGcmZ3RGROUWVtdHlRR25sQllfMFZhaEpRVUtaY2Z0MlUxT29CTlN3cGM1SFR0andlZ3o0Nw?oc=5",
-      "source": "CNBC",
-      "summary": "",
-      "date": "2026-12-14T11:49:05.000Z"
-    },
-    {
-      "title": "NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkE0MmNlRXZDcVN6X0NUZTJYd2Q5YmsxdXdzbGxmSTJUUzIza0JZa1RGY3dNT0dWbmRxLW5qa0Vtbk1nNkpseFJONll4MlVtZjhrcEV1cGZUalVueWRWNGpINVdZN3JYSDhLVHlqUDFvckwtcG5UTWVkaFQxVlBtZlFR?oc=5",
-      "source": "Axios",
-      "summary": "",
-      "date": "2026-12-14T10:04:34.000Z"
-    },
-    {
-      "title": "Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczA0THNOcmloYXFQRFV2eUUzN1hEOEdNWkZNbG4zWnZuWE5ic0tyYzB5X0E0RTBfY1dWVDFWQTBXaEVGRm9OcGNhQ0pxUFVJekJhNFhBR3pjSXFLRUNMcDVlWGh5QWRkQkFJMnpWMkhDNDlWTUExNEZpVjIyem5YNmQ4TmUyWGZ2ZGpfekk5bmVLNnUxeVQyckEyczVBUThIRWJNN1ducDA0R0lCMUlBQXgxYVFod2VrbDZZNlVvZDlUTUk?oc=5",
-      "source": "Forbes",
-      "summary": "",
-      "date": "2026-12-14T06:47:30.000Z"
-    },
-    {
-      "title": "Anthropic boss says 'we don't know how' AI models work",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqajdDZXVCejVtamQ0QW5hSWg1NUxPclZoSUF2VmRzTTRYU2ttWTRoMDdGTEE5c3FJNzA4OUFjTWVZX1JzZjB2bUZjVTBWaXFCT29TeUVEdk1tVlU?oc=5",
-      "source": "BBC",
-      "summary": "",
-      "date": "2026-12-14T04:45:19.000Z"
-    },
-    {
-      "title": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms get wrong",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQREdHZmROYnVfQ1JQek9HQWJNTS05VUhRSEZUOUNtS05YX3ZIYWQyOVdoNlVMQnpvUm4xVWQ5THdMYkZoc2xNT1dPbktnT1p1d3ZidlNxN2NudnVOWnBvQlpfWTU2dVFxTFZnY3hiVGhoaEdoOGdMb2wzZ1ZHamJrS2NsbUZyS0ZyNDF2bWR4TC1DUzRO?oc=5",
-      "source": "CBS News",
-      "summary": "",
-      "date": "2026-12-14T00:27:16.000Z"
-    },
-    {
-      "title": "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUE9qZ2FNQnllWjBGdkJxbDhwYWdnS1FTeDAzU2dyeXZ3dDdzTHZqcko1aGJsV01BTmJIZW10cmZaWmt0eGVrWFhaWjFPaV9hMGpVdnE0d1FIYjZmMzdpZGdDdmZQYkFCUndFWnluQjJwR0hHZXV3Z2V5WnMtMC12MnFxajg0YVFkeFRMQllpUDlGZ1h4bVoxSmJtd0gzS2c5MXVaNlVVREdIUUE?oc=5",
-      "source": "CBS News",
-      "summary": "",
-      "date": "2026-12-14T00:00:00.000Z"
-    },
-    {
-      "title": "Anthropic CEO Dario Amodei says AI extinction risk is \"much lower\" than 10%",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRjlJRDRUUjJQUUpMX3NKeUJoeEV5bHFDU20zMkZra3JfNS1wb3NYdXE5a0E5V1FFTW9UZDdwdWp3S2FDMnF2cWlIc0NqQm1VTGptS2MzQ2FadGh1VFkxWl85TWwwemRlUmg0dHdOcnNvQng4ek1XMjRDN0Q2Y0RJTE4ycW81bzdsSWhnd0lQcFNlVHF1VnQ1a3h4QkV1SmxmbkNuQkpDalB4R2xUNEN4MEJ5ZVAyMTZ4TUNFVU5R?oc=5",
-      "source": "CBS News",
-      "summary": "",
-      "date": "2026-12-14T00:00:00.000Z"
-    },
-    {
-      "title": "Google doubles Gemini API rates as AI-assisted coding costs surge",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTNsSGV4TFJfQXNWanZ6QThTYlBmOHlwbFRzSmpGYW1mT182WWljekhjRWp1LVp5QV9wZ2pFUXBUMG5ub1NOLWlreDI4YnVXckFVbW1RZDBzdWVPVm5PenYzeGtZZ09sLVdONnVsMHVWckN2U1JPaDN2OVhESUxWNUd2RnE4MVI3VjFybkJOakoxV2lYeVE?oc=5",
-      "source": "Mashable",
-      "summary": "",
-      "date": "2026-12-13T16:43:28.000Z"
-    },
-    {
-      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
-      "source": "CNBC",
-      "summary": "",
-      "date": "2026-12-13T15:46:31.000Z"
-    },
-    {
-      "title": "The AI race's ultimate endgame: One company",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWS1rNmlhbmNxdkJfaU9FR1pxdEh4MGdOWUdlZDFCUUstcXJmVEhoREIzYzI0NHdOS05Jcl9MTkFRbFNxT2VKd2x6VzhuWDM3SzZDdUpaMDZiUy1tNHlEU2RLQnd2YnF5b1BweGdRWFV5UkFDeFQ2Qkt1c0sycFhhVzFEQQ?oc=5",
-      "source": "Axios",
-      "summary": "",
-      "date": "2026-12-13T14:11:55.000Z"
-    },
-    {
-      "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5",
-      "source": "Scientific American",
-      "summary": "",
-      "date": "2026-12-13T00:20:00.000Z"
-    },
-    {
-      "title": "Gemini Live redesign now lets you talk and type in real time",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6eFI2UDZ2Y1RwMWEyVDdLNzBWY0lLbjNMUnJVenJKVWZPanloOThlb0R4N3NXWUVxbGs1OXU0R3QxSS1mS1I0X1c2VnI3U21DRWhhWnRIMUdVOHBWWHpOV3NrOXN2OXhuOXdRNTFWek5VMHc?oc=5",
-      "source": "9to5Google",
-      "summary": "",
-      "date": "2026-12-12T19:14:00.000Z"
-    },
-    {
-      "title": "ChatGPT Plus Vs Pro: What Do You Get With These Pricy Subscription Plans?",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT0hRS0dZUFNxbzNseDJaS2hqdkNaeFd3TV8wUXp1SDF5YUt5QlBCVUx3dTNqOF9EU0t6dXBMSTJVMjAzcmc5Y2Z5dXN1WXp1M3F2cjQ3bHc4Uks2V252T0lUemRmTnJlMm9PdENRREpIc29XNXNmYWJIMHMyUTh2dUhKaFhlY2ZDdGxOWEpXNA?oc=5",
-      "source": "Engadget",
-      "summary": "",
-      "date": "2026-12-12T14:30:00.000Z"
     }
   ]
 }
