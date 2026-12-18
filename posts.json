@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-18T03:06:11.601Z",
+  "updatedAt": "2026-12-18T11:45:06.041Z",
   "posts": [
+    {
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
+      "source": "blog.google",
+      "summary": "",
+      "date": "2026-12-18T11:36:48.000Z"
+    },
+    {
+      "title": "Anthropic offers $100m in grants to test AI-generated biology",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5",
+      "source": "BBC",
+      "summary": "",
+      "date": "2026-12-18T07:06:04.000Z"
+    },
+    {
+      "title": "Suspect Asked ChatGPT for Help Before Rihanna Shooting, Court Records Say",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObGdYZkdKRHR0eERTSmxoSUNDdkYzeUJfTnBVTDZqWHJLdk1ZZS1ldDdfTUw4V2poUTdJblpsYUU3RWNSLVlnQ3A3cUZ4aE9BLU15T0d5X2lndEFNZ1V3MllHWnNaNWJma2wzc2tjVjBvS3dKUlBXX1I2STZCZzZhanJmV1AtdzdJNWRZ?oc=5",
+      "source": "The New York Times",
+      "summary": "",
+      "date": "2026-12-18T04:07:05.000Z"
+    },
+    {
+      "title": "Mistral 5 surprises with Nano, Flash models that outperform its prior flagship — and one runs on a single GPU",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNLVdfSmpJaDBFd0xwV0pNeW9oZjVXeW03TDA3cjRSOUhNUEp1b1padXVZRzZ4SmFmZkFTZjBSQ01vdmlQQmFmVFhPa1g2bkZoOWFpQ1RoWmFZMkd6azZ5TGJPOUhkTXJxdFVBdEJhSUVOT2lpQVVncU82QVdpaVRqcmlCbjNTWkRCNjlhelpiS050SFRYUDdlZ1hlNS1iUllHdXJUOTNOcXFwTktHUjRFT2VwdlZTdUJrZGZjajFDZVhKMmhlbk1XMkhGRXZGME9OUjdXS2J6M3BCM2QtY2pzWGhrSHhDZ21HRlJlTlowT3k2YmQzOXdmbnQ1Z1NWZmc?oc=5",
+      "source": "VentureBeat",
+      "summary": "",
+      "date": "2026-12-18T03:51:06.000Z"
+    },
+    {
+      "title": "Gemini Minis: What Google’s New Workspace Agents Do and How to Get One",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xSUVQN1BoNGRISUMzVXBaS3NlYy1YM3lEQWt3Y3pQU19ZbFk4R2t2NjZLOVVFUXgzQnJFMElFbDN4NnMwcVVDUg?oc=5",
+      "source": "Fello AI",
+      "summary": "",
+      "date": "2026-12-18T02:26:10.000Z"
+    },
     {
       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc1NmS0hseXZ6dEVrUUljWUN6Y3dfWVBKS1BUVDdXTGNUWjRLUUx3bkxaQWpzQzc2cmRfT3JMVVN6emtJeXEweGMwZHB5eXpKVHdDSWlfVGQ1Vk5sMHVuVEVtQ09ZeW4xNjdsMjB4R3lzdnN1S2xMSkQ3NmUwaXZNY2xkdnA1WnI2c2dMblc3eVB4cXlhY2xoTWVVcXd6NWZ1YVIyRWh4SjVQc0pWQzktS0ZuMzYtUU9fS2VBaTdxRi1TTlp6elZmY0YxT2h5Zl9YVzk0RHBVNGJzWjJVa2c?oc=5",
@@ -21,6 +56,27 @@
       "source": "CBS News",
       "summary": "",
       "date": "2026-12-17T22:11:00.000Z"
+    },
+    {
+      "title": "Lawmakers signal aim for greater frontier AI model evaluation funding next year",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWXNCcVJYbFRpR05EYTlxV3ZfVVBKbkNYOXB6RnZaZ29kc0NzVEpqTWhhUU5zSUVoZFNkNTFpUUVmb25RblRDazBRTWdELXhtRHRjZE5rc2hCNTVzMDJMMXM4UjJyNW42aGtqT1I5Z3ViMGJfaUVqWkt0TGp5MTd3UUdLSXVYX2xGSUcwSkZrMDh6YS1qLTF2a1A1enJUYjNHUW1va1BaOVVZQ2ZUSDdLVDhaaEFNeWhNZ3Y4SVIwN0VxcHduX1JNMHpwNTU0bThWN3YybHVB?oc=5",
+      "source": "Nextgov/FCW",
+      "summary": "",
+      "date": "2026-12-17T22:08:00.000Z"
+    },
+    {
+      "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5",
+      "source": "Reuters",
+      "summary": "",
+      "date": "2026-12-17T22:05:56.000Z"
+    },
+    {
+      "title": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxU09MWFNQZXRjY0RxVTFOakZ0N2dRVEJqeWlLNk55VHoyNXRHd1I1OVhIQjYtMWJ4TGtURkFkYXdfUFoyOEdMMzhkZkllZDBqUnNQNnFtZmlpVzNUdjZMSXhOT2gwdFlyaFBXMkJpNXFjNGxDUUE?oc=5",
+      "source": "Barron's",
+      "summary": "",
+      "date": "2026-12-17T21:23:00.000Z"
     },
     {
       "title": "To adapt an AI model to a small device, keep its training notes concise",
@@ -177,6 +233,13 @@
       "date": "2026-12-17T11:30:00.000Z"
     },
     {
+      "title": "If Wall Street Is Right, Anthropic Stock Will Be Worth This Much in 2027",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUWY4ZndXZVoycWZvNEVGNEc2dHplM2pDbU5xbTV6bUgyVmkzcFp3RVhUbjJMa1M2MktvMFhaeTl4VEZuRTJwQ1M5R0pHSGYtSlNDdTFOeWRDWU9feXNhZkxLTm5sSmVibTE2UHFHRVJZYjExNFZCVkVld3dOTGJMSEZ5YWpUYXVOdHlVYW41WlBET2dUS2dZUUoyRlpNTl9KQkE?oc=5",
+      "source": "The Motley Fool",
+      "summary": "",
+      "date": "2026-12-17T10:30:01.000Z"
+    },
+    {
       "title": "Breaking world records with ChatGPT",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iZlItNWR2U0pWOUhDTzRvTUtvWFA1Vzg2SGdtdy0wQl82c2p4clBXZ2wzcmJ0ejk2VHU3c0F6clV6Y1JFRlFpYkUxU1J0Y0N5UDNQZlBRRlNUTlduV1pVaHBSbTM5dw?oc=5",
       "source": "OpenAI",
@@ -217,69 +280,6 @@
       "source": "blog.google",
       "summary": "",
       "date": "2026-12-17T03:46:15.000Z"
-    },
-    {
-      "title": "ChatGPT gets worse after OpenAI reins in usage limits",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNDJzSjBScGtDdFZMTFBRMHJVck9kMVhCYlFyY2Nlc2ZoSWY3aGgwQzV4Vzl3aG1HZWE4bXBFUUs4clJBdmhfYk5MakVOYXhTbWFsRzFRWVY3RW9TSWtDX3BzM0FtbUIyUDFwLWJzSFlCOVB6WTdETEJaUjhyaXp5b2E3Zm1tSXpGS0oxQ2JJRzMzbG9P?oc=5",
-      "source": "TheStreet",
-      "summary": "",
-      "date": "2026-12-17T03:45:00.000Z"
-    },
-    {
-      "title": "Anthropic Also Suspended Work With Mercor After Data Labeler Was Hacked",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4enJjLXRrdHBOZ204dmQ4dFJYLWE0MTFkTUpxN0trdURYSlZVNm5OV29Ed1Fwdm9KME9NTUZaNW50SGpRMXNQM3ZzZ3k5UzZ6QW9kU0UzS2FpcVhYeTd1Z1ZBdjVRbGhleWk4bkJNTDRyUUszZW5lV29B?oc=5",
-      "source": "Forbes",
-      "summary": "",
-      "date": "2026-12-17T02:40:42.000Z"
-    },
-    {
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
-      "source": "BBC",
-      "summary": "",
-      "date": "2026-12-17T01:19:32.000Z"
-    },
-    {
-      "title": "Tired of Generative AI? Adobe Just Added an Off Switch to Photoshop and Lightroom",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSmRGT3ZibGhITnM4MGFsRS02NkNyRFVMV3JRd3p1VVE0eExJSkNLTS01MzJXR3J3MVBKejdKcVVCRzY0QVFqc3l3X3JtV2hMNWJFRHN4QUVXQjBBbGsxeXEzUTd6S2FBTmY4SGh4U180aWdoUE9YazlwTkIyLWhrSzZhSzNsV0w5cGRqcmIzeTA?oc=5",
-      "source": "CNET",
-      "summary": "",
-      "date": "2026-12-17T01:00:37.000Z"
-    },
-    {
-      "title": "OpenAI launches ChatGPT Wallet, claiming it's a safe way to have AI shop for you",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHeTFKZ0NySWhLdXF5bXRNLU5MOHJUUU9WcTVwOGFOc2xNaEstLVp6cy1Ia3BKTzJFczNBY2NOTW56SHJIWXRzY2UxY2NhQmJnQUgtZG5MemVpOG5XcWtUdjhWUzRjbjQ?oc=5",
-      "source": "Mashable",
-      "summary": "",
-      "date": "2026-12-16T23:40:16.000Z"
-    },
-    {
-      "title": "Gemini agent is widely rolling out in 4 countries for free",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FaXJmS2l3TFQxMUt3VlYwcjh2dWFhYUx6eXJrUFIwQ3hZcURMWDNHdzVVZWhJLVNCek1nakxodGFQUzJPOUFGRHdLcDdKeWhnMzd0OW9HdVByMlhxNXM3UGhsUWNrQQ?oc=5",
-      "source": "9to5Google",
-      "summary": "",
-      "date": "2026-12-16T23:23:00.000Z"
-    },
-    {
-      "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
-      "source": "Reuters",
-      "summary": "",
-      "date": "2026-12-16T22:58:44.000Z"
-    },
-    {
-      "title": "OpenAI’s ChatGPT Can Rebuild Shredded Papers, Guess Passwords, Some Users Claim",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTmtyYnIwR3lGOFlqS2RwMTJuNjMxZW14dzlDTW4tcERpem9sQVlsRVg5OUNQamc0bU1YMjZzQnFIYkh0X0FwQUc3aE5vcnJuUDZ3WkhEemtPd1RvQlJRb0F4d0FVbDFQMWhtQk9tUXdRcHFZWjV1T01iOUNvRXd3a0tBZjYxS1F6bm9oU1JBM0NDekRIZlBYWW8zaDlmOVZIbnRsX0l0N19fUQ?oc=5",
-      "source": "Newsweek",
-      "summary": "",
-      "date": "2026-12-16T22:58:00.000Z"
-    },
-    {
-      "title": "Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02ZGlQM0xOMUw2NkM5ZVBUb0UzeXVFZV9BcEp4cGY4RzdyVjNDRXVPM3pQdUp2UnladkZmeDRYZGVsdDF1VG9qekhNaU5xeXVYVkRQSjVZdnhvTjZmWUtYVi1tUzhwZTQ?oc=5",
-      "source": "Mashable",
-      "summary": "",
-      "date": "2026-12-16T22:33:43.000Z"
     }
   ]
 }
