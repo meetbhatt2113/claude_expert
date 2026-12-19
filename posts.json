@@ -1,12 +1,33 @@
 {
-  "updatedAt": "2026-12-19T02:59:51.774Z",
+  "updatedAt": "2026-12-19T11:13:04.495Z",
   "posts": [
+    {
+      "title": "Anthropic expands Claude safeguards on AI research",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+      "source": "Reuters",
+      "summary": "",
+      "date": "2026-12-19T05:19:09.000Z"
+    },
     {
       "title": "Expanding our safeguards on AI research",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
       "source": "Anthropic",
       "summary": "",
       "date": "2026-12-19T01:45:19.000Z"
+    },
+    {
+      "title": "How to enable the Gemini app’s deeper Google Messages integration on Android",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSksyV2NCei1pdlhLRHRnSjVoUHNJLXM2Rm5ha1Q3RzN4eVJ3TVR4Y1FwcmxwaGxBb2dvLTc5ZHhtbGxqcXZZU29sZTc2WVBqemc5X1hmb2wyR09fcnpscTJDT2hJTklESnZFRnVMa2UtbmJyeXpIY2hvOEJKU2ZNaVJFVQ?oc=5",
+      "source": "9to5Google",
+      "summary": "",
+      "date": "2026-12-18T23:41:00.000Z"
+    },
+    {
+      "title": "Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWg5Q0VUVFhzZ2JjVWtSWU5PaUkydzl1LUhTTDRubnpvdDBaTVRSYTRpOVNVQ3Q4Q1dhUkFOckVqUk9lTkg1bFNqcm5lNkhpMUlXd01uMDVYTk9wQTNzWThXcHdJQzRITTZfY0dxZ2ZGcDVzNnFMN3Y2bllnM2NITVItWUI2NGJRN2ZwM3VPYUFiQXp5WEllVzIzNHJ4aldTYlVCejlDQ1U0b3JrNU1vQUdjaWwwM0NUM0Uyc1hB?oc=5",
+      "source": "Nasdaq",
+      "summary": "",
+      "date": "2026-12-18T23:37:00.000Z"
     },
     {
       "title": "Anthropic market cap tops $2 trillion as stock soars to record high",
@@ -226,6 +247,13 @@
       "date": "2026-12-18T13:25:41.000Z"
     },
     {
+      "title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOdmRnRmpjelVaU3RHdks3UTFKZUJMUjFCNG0tVW1WSGNuRDVaZ3FZNDJsakhZa0NWekFCSmsyQ2YyUkZGazhLdGMxSjlBTkp5eHpEek4wMDV5RTN6TDc2anE4WjBqX2M1V0hSUmF5SlBJdkhDNWIteDFGTW9vWWhacm9sOW55YVN6S1RHdklzalFrdUd6V1Nxcmx6Y19pbG10TmVYYVVOb0x6cVpBMzVCZWgxbHhzQTFybkZZbDJJak1TWjY5a1hKdG5vWUZnYzl1d29aSUtNc2lTdzZOSVYxRUxjOW1qWTl5SUhXcVdvalVRbm9iSGRSTWRCdHV1LXZrY2VEY3ZwSV9WZ3V2cDVEX1dORlZEY2JoRnlSMXgzdEM3VVpnaFlsWUhnV2FEZDZicmpSa1ZSb253N0lTY2IzUklWa3AybnFScEdNSw?oc=5",
+      "source": "Tom's Hardware",
+      "summary": "",
+      "date": "2026-12-18T12:10:00.000Z"
+    },
+    {
       "title": "Meet the new Gemini agent, built to stay steps ahead",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
       "source": "blog.google",
@@ -252,34 +280,6 @@
       "source": "Financial Times",
       "summary": "",
       "date": "2026-12-18T05:00:04.000Z"
-    },
-    {
-      "title": "Suspect Asked ChatGPT for Help Before Rihanna Shooting, Court Records Say",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObGdYZkdKRHR0eERTSmxoSUNDdkYzeUJfTnBVTDZqWHJLdk1ZZS1ldDdfTUw4V2poUTdJblpsYUU3RWNSLVlnQ3A3cUZ4aE9BLU15T0d5X2lndEFNZ1V3MllHWnNaNWJma2wzc2tjVjBvS3dKUlBXX1I2STZCZzZhanJmV1AtdzdJNWRZ?oc=5",
-      "source": "The New York Times",
-      "summary": "",
-      "date": "2026-12-18T04:07:05.000Z"
-    },
-    {
-      "title": "Mistral 5 surprises with Nano, Flash models that outperform its prior flagship — and one runs on a single GPU",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNLVdfSmpJaDBFd0xwV0pNeW9oZjVXeW03TDA3cjRSOUhNUEp1b1padXVZRzZ4SmFmZkFTZjBSQ01vdmlQQmFmVFhPa1g2bkZoOWFpQ1RoWmFZMkd6azZ5TGJPOUhkTXJxdFVBdEJhSUVOT2lpQVVncU82QVdpaVRqcmlCbjNTWkRCNjlhelpiS050SFRYUDdlZ1hlNS1iUllHdXJUOTNOcXFwTktHUjRFT2VwdlZTdUJrZGZjajFDZVhKMmhlbk1XMkhGRXZGME9OUjdXS2J6M3BCM2QtY2pzWGhrSHhDZ21HRlJlTlowT3k2YmQzOXdmbnQ1Z1NWZmc?oc=5",
-      "source": "VentureBeat",
-      "summary": "",
-      "date": "2026-12-18T03:51:06.000Z"
-    },
-    {
-      "title": "ChatGPT for Apple Watch lets you call or message your Dot",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44XzFQT2tzVm1nZnI2SjdLbmx1bHNkb0syZEtBS1UtTDF2VEVoRlJWQ1dJOXMyM2RfN1ZoTWdDV2J3TUZIUWRYWFdqa0lRME0yajFWRkNxU0tsZ0pFQXJBQk5pWk94R1BSU2RXN2h4b2pvNGVZSW9ybw?oc=5",
-      "source": "9to5Mac",
-      "summary": "",
-      "date": "2026-12-18T02:58:00.000Z"
-    },
-    {
-      "title": "Gemini Minis: What Google’s New Workspace Agents Do and How to Get One",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xSUVQN1BoNGRISUMzVXBaS3NlYy1YM3lEQWt3Y3pQU19ZbFk4R2t2NjZLOVVFUXgzQnJFMElFbDN4NnMwcVVDUg?oc=5",
-      "source": "Fello AI",
-      "summary": "",
-      "date": "2026-12-18T02:26:10.000Z"
     }
   ]
 }
