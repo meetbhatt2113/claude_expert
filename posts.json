@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-19T11:13:04.495Z",
+  "updatedAt": "2026-12-19T16:14:07.435Z",
   "posts": [
+    {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+      "source": "NPR",
+      "summary": "",
+      "date": "2026-12-19T10:00:00.000Z"
+    },
     {
       "title": "Anthropic expands Claude safeguards on AI research",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
@@ -16,6 +23,13 @@
       "date": "2026-12-19T01:45:19.000Z"
     },
     {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wVGdST2lpeU42OFNNYVVEd1piSDdBclVXTkk2bm1KaE83NlA5LWg2WWE1eWFGN25ZcFpHM3ZxdU1lRlhCT1Z4SW1SaWFTczlRbVpFR2JTZE92SzI5ekc1WjQ4S1EyTkhwczVUTkRLUWdVbE9Zb250amM4ZWdJdw?oc=5",
+      "source": "OpenAI",
+      "summary": "",
+      "date": "2026-12-19T00:17:12.000Z"
+    },
+    {
       "title": "How to enable the Gemini app’s deeper Google Messages integration on Android",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSksyV2NCei1pdlhLRHRnSjVoUHNJLXM2Rm5ha1Q3RzN4eVJ3TVR4Y1FwcmxwaGxBb2dvLTc5ZHhtbGxqcXZZU29sZTc2WVBqemc5X1hmb2wyR09fcnpscTJDT2hJTklESnZFRnVMa2UtbmJyeXpIY2hvOEJKU2ZNaVJFVQ?oc=5",
       "source": "9to5Google",
@@ -28,6 +42,13 @@
       "source": "Nasdaq",
       "summary": "",
       "date": "2026-12-18T23:37:00.000Z"
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmRUVENZQ2RoQjkxTzEyM2JFWHRSbVpDSjB2UUR0S1AwQmFwekFqSi1WemRoblNSbktNaWNyckVST3UxU1BWdWRDR3hNNzZ5UWszSFhvNDA4cVlLYzFEVC03MGpIUFdZTXdLOEZGLTBDa3BaU0NKZm1zUmRhX2JNZUdZSHJycUtHcUhsczk1Tm1UQmRzM2hlZG82YjZTZ2dYRm9TR2ZMVQ?oc=5",
+      "source": "The Verge",
+      "summary": "",
+      "date": "2026-12-18T23:04:08.000Z"
     },
     {
       "title": "Anthropic market cap tops $2 trillion as stock soars to record high",
@@ -177,6 +198,13 @@
       "date": "2026-12-18T16:08:32.000Z"
     },
     {
+      "title": "Anthropic Stock: How It Kickstarted Another AI Rally as Sandisk and Marvell Rise",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYmpLNkxkdFFncjRJYzJPN0tQSkRHQ0dMRU9FU3c2Vk1QbUgwalpSbnlrTTRVRHhuM2hLRDFVVzdtS0o1S3NRaVVsVHFBeUU1RWp1bkFmUEhpanpRbmY2dDZ0TzBLRF93d0ZxekRUcFNVOUFCVUx4MEJwZXQyY0I0a3Z6c21XQno5SHc?oc=5",
+      "source": "Barron's",
+      "summary": "",
+      "date": "2026-12-18T16:07:05.000Z"
+    },
+    {
       "title": "Google launches Gemini Helium AI model that can cut coding costs",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5",
       "source": "CNBC",
@@ -252,34 +280,6 @@
       "source": "Tom's Hardware",
       "summary": "",
       "date": "2026-12-18T12:10:00.000Z"
-    },
-    {
-      "title": "Meet the new Gemini agent, built to stay steps ahead",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-      "source": "blog.google",
-      "summary": "",
-      "date": "2026-12-18T11:36:48.000Z"
-    },
-    {
-      "title": "ChatGPT On The Apple Watch Gives You Access To OpenAI's Dots Personal Agents",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcE1GUFpfcDdGcnFaeldQZWNmU0dUNXlHWkIxaWN0RkVnV2N6NFZTTWI1c2xwbF9DX0VGaHVDN0pJblJSOEticE9IajhKZmsyNTN2TkY5aGNocE9fLVFhVkJpVF9NSExDMkQ1ekxzdXFVWkFLcWNZUTNmazFkeHI5Tnl2Q251RGgt?oc=5",
-      "source": "Engadget",
-      "summary": "",
-      "date": "2026-12-18T09:02:13.000Z"
-    },
-    {
-      "title": "Anthropic offers $100m in grants to test AI-generated biology",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5",
-      "source": "BBC",
-      "summary": "",
-      "date": "2026-12-18T07:06:04.000Z"
-    },
-    {
-      "title": "Anthropic debates whether AI chatbot might deserve rights",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLWlHanY2NElKbU1RaVdkVW12OXFubGxiYmdHQlBaNE1uN1FKUnFidmhsekdXbjZ0aC1ubmJBd3B2RTZ0QUZ0N2UtYzRUWGxDdk1BWmJ2bWpQTVJHbi1HMjR6M3diX3dLNnV2b20tREh3cElzdzJ2dHJoMjlKaUI2UHVuYUQ?oc=5",
-      "source": "Financial Times",
-      "summary": "",
-      "date": "2026-12-18T05:00:04.000Z"
     }
   ]
 }
