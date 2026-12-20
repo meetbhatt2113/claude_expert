@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:41:24.973Z",
+  "updatedAt": "2026-12-20T11:21:39.721Z",
   "posts": [
     {
       "title": "Meet the new Gemini agent, built to stay steps ahead",
@@ -7,6 +7,20 @@
       "source": "blog.google",
       "summary": "",
       "date": "2026-12-19T19:41:27.000Z"
+    },
+    {
+      "title": "Anthropic just turned up the volume on its OpenAI rivalry",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa3BCOWRpbno3ckdKcTdVQTZtWTlLYU5SQnpDRHE5T0x0aW9rQkVNUU9OMTNENEVWc3M1Q1NYZEgyWWwtRFRwcTVtX29tajdqOENmQ1htR0kzYjdpa2RZU3pOeE9hUlpCRTdTT1Y5Q0xUTHpBVzFnYUU0NTVRSE9LOHlOOUxKQk5Dd1VBeTZuSy1vYkJaMEl2cjdKNGpNTFUz?oc=5",
+      "source": "Yahoo Finance",
+      "summary": "",
+      "date": "2026-12-19T19:33:00.000Z"
+    },
+    {
+      "title": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c?oc=5",
+      "source": "Business Insider",
+      "summary": "",
+      "date": "2026-12-19T18:36:00.000Z"
     },
     {
       "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
@@ -184,6 +198,13 @@
       "date": "2026-12-18T17:00:20.000Z"
     },
     {
+      "title": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhZTBBekk0SnJYYjRNNUNrYktCQ2FkQ3JNbzhDbWNBSGJrNjhqOTF5OHRVY19MMkg1dW9OU0pGSTd1NkxiVThkb01XclE0UDlvYlNtc0lCb3NmVHFwUElOdFVLa01KckNhT01DemNDMDNjeGM?oc=5",
+      "source": "ZDNET",
+      "summary": "",
+      "date": "2026-12-18T16:54:16.000Z"
+    },
+    {
       "title": "Google’s Gemini Helium targets ‘high-volume workloads’ and subagents",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DYmw4UC11eU11Q1BBanlibk5PclB6THhkMThKQTB4QnVGNkRuWjZ1SkFjRERaV2xrMVp4ek5WSDdxbFJEb0xqT1JLZGpsanhvNURqdk9halJpOGk5eXJZOVNDcUJIdjRkby1PWkVjMU50VjVp?oc=5",
       "source": "The Next Web",
@@ -259,27 +280,6 @@
       "source": "Fortune",
       "summary": "",
       "date": "2026-12-18T15:56:00.000Z"
-    },
-    {
-      "title": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdEMtaTY3aFNlYTRqX29RNHZGZFVkRUxTdlotLTZvM0FPc0Jjc1pvMWtEbkNMZWRaYkszQVN0b085ZzhIVU1jNThMLWM3Q2x2TlJabjN4VzlFWjR2SlczaEw5LUR6d1duUUg3LU5UcTZOLWVkclhHemVlaUpzdGlKWWd6SWVlRGxyMGc2N2FqOA?oc=5",
-      "source": "MacRumors",
-      "summary": "",
-      "date": "2026-12-18T15:46:59.000Z"
-    },
-    {
-      "title": "Anthropic co-founder Daniela Amodei is now the richest self-made woman in America",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZndZMGpITFBwN21PMFgxd0h2NEtjVWZRLXY5Y2RNZmpLNGIydU5FT3F4aFRXcWVBeW9JZHF6U1ZZQ3pXRFcySG5OV2xSeEstcEhpemE3X2NfN2JMRDQ5ZDRnYWloTXhveHRfYkdoMlZaMU1JQnBjTUhZUG43aElQUDBDS0FMNzZFaElUektHUTZldw?oc=5",
-      "source": "CBS News",
-      "summary": "",
-      "date": "2026-12-18T15:15:00.000Z"
-    },
-    {
-      "title": "ChatGPT Plus Backlash Erupts As Even Casual Chats Drain Usage Limits",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOHc0Zy1mY1FQZFl5U2Y3aUhXRXVOMVhaaW43TzdDOVJJdmhUN2FzaGFhbWRxRXZSbjE0SWpMc0d6c3dkM3QtV1pOd28zV2pfa0F0eTY1R2NVRWtZNEVOV1NQUzFYZTk5ZU1wZFFaUXBJTHNkZERycDRWU2gwcFJTM05GMkRNTEZ3Y1hMa3V3U1d3QjFJZzhNRmdSLUFBdw?oc=5",
-      "source": "HotHardware",
-      "summary": "",
-      "date": "2026-12-18T14:35:00.000Z"
     }
   ]
 }
