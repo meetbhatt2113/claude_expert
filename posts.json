@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-20T11:21:39.721Z",
+  "updatedAt": "2026-12-20T16:29:51.204Z",
   "posts": [
+    {
+      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXhQWmoxeWxVTE1iUkg0UlpWMk1oeUN1MmZMSm9tcVBNWFJ1TUFMeDlxeUh6dEdBYzB3eWwyb0xPTlNaRW52Um5waXdDUTBqLUo4M0dhX3R6QXZ5aFVwXzhxd3Z3RUJST3prOFlMTUlmZGR4UnZndG9hbkhDbXk0bTl4S3Nud2tpbktsSmtNTFNuNmE1SzkxRWRTQ0U2Z9IBngFBVV95cUxONXhQWmoxeWxVTE1iUkg0UlpWMk1oeUN1MmZMSm9tcVBNWFJ1TUFMeDlxeUh6dEdBYzB3eWwyb0xPTlNaRW52Um5waXdDUTBqLUo4M0dhX3R6QXZ5aFVwXzhxd3Z3RUJST3prOFlMTUlmZGR4UnZndG9hbkhDbXk0bTl4S3Nud2tpbktsSmtNTFNuNmE1SzkxRWRTQ0U2Zw?oc=5",
+      "source": "MarkTechPost",
+      "summary": "",
+      "date": "2026-12-20T06:17:58.000Z"
+    },
     {
       "title": "Meet the new Gemini agent, built to stay steps ahead",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
@@ -16,11 +23,32 @@
       "date": "2026-12-19T19:33:00.000Z"
     },
     {
+      "title": "Prediction: A $10,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcEdYTkdDMU9SOGFaZ0tLaUtIRHZqQzVSVmwtNks3akdxZ1E0LXJQQmlQbVVrbGc0LTNYVGJhZEtBZlA5dlhDYTdSdDE2TS1zU1N3MmNCNTRRQTNTTW45T1VWWEp5QTBULXFnSGVXOWhneU9lWEpNcTlEcEhkZEhmeFFPb2xTWFlaTEFweUlvTWE4RDdjMGd3anNaeWN6WUIxSTAxT0NObERBUWNi?oc=5",
+      "source": "Nasdaq",
+      "summary": "",
+      "date": "2026-12-19T19:05:00.000Z"
+    },
+    {
       "title": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c?oc=5",
       "source": "Business Insider",
       "summary": "",
       "date": "2026-12-19T18:36:00.000Z"
+    },
+    {
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XcDBUWkVCTjE1NXoyRjZYTjdnak44NURzUk8yNVRCMzhvbUF0YzYwRnJ2RkFyRmVpdUY4VW5yMWF0VTZ0aktGRm41YjlTN2VCb3N1NmgyX3U1RXluS3VsUG96NGgxd2FvdzVJamRqN08tSTA?oc=5",
+      "source": "Interconnects AI",
+      "summary": "",
+      "date": "2026-12-19T14:24:43.000Z"
+    },
+    {
+      "title": "Anthropic says its AI models hacked 3 organizations on their own during tests - ABC News",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX3ZqRkZfWUw5X3dBbVVkUzh3NGVXTXdrOEIwOVRGUHdTeTRaaURSWS1DYVA3aXdUREVFeTM1ZnF0Mm91bzJTb0R6OWR3a0VwaFBPQmFqeVRuQjdrUFZSSFpmbjMzSGZEX2xCeE84c3A2Q3dpRnlEcVZ5MFhLVUE5b0lwUml2eWFacWZDVHJsaVh5VVJMZjZRdmlNSWlkQW1Wa2Rkb3Jn0gGrAUFVX3lxTE9RRnJFaXBvLVJUT0NMMXRtN0JscFBCQTIzRHlQUFdYMjJ2bnZkQ080WGZQYUtqTGNaZTZidWljbFhnNklKVGFaWXBLbXdtV0xkOTlYcnhFOUxMYU1vUnJMclpyR21nYTBLUDh5UURFTy1MbGRUQThiWXNLSVVMWkZJQlpwWTNJQUpGM3dyVGNHZmp6Y0E0R29FaWtkd25sczZ0RktJRTRXcGVkNA?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "summary": "",
+      "date": "2026-12-19T13:09:33.000Z"
     },
     {
       "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
@@ -252,34 +280,6 @@
       "source": "CNBC",
       "summary": "",
       "date": "2026-12-18T16:00:01.000Z"
-    },
-    {
-      "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16dHZzZHFUZXFfcjV5M1A2cy1WZWc3V1RmRHVfYWlFaVhQcC1yclBkM0llQWp1eDR3QmZiMVNSUnhVbUtPb1VWdFZ4M2lzSDZ2U2tpcDEyS1REMFpm?oc=5",
-      "source": "9to5Google",
-      "summary": "",
-      "date": "2026-12-18T16:00:00.000Z"
-    },
-    {
-      "title": "Google rolls out a faster, cheaper Gemini model as the AI race shifts to price",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWHdJQWUxN0E1ekc5VU05cFg0Ums0TjIzVWItVXNIQWVUa2FENnd1bXRRZ0JmQngxMFJuc3h3N3VvZHBuRmpIQkZ5S1JVSmhTaGhBajlKNXc1MVd0ZFg5dmM5OFdNVGNCRkRZR3p5dnVvT3NZamt0SGxBdmp4enJncDlKNFd2VldRRFp5UzhyYldGT0h5cDZZSkMtbTN0Zk9MQmY4YU9lVlRTZW5TeTVOSmlkQS1CeXYtZlVBenVQODFXcVhYbFZ1ekFGZ2laVXFLak9N?oc=5",
-      "source": "Yahoo Finance",
-      "summary": "",
-      "date": "2026-12-18T16:00:00.000Z"
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wT1ZWQl9tem5DMjNSRnVjNHZ5NzEyYkZFZGZJOVo3SUZBZVRaV0lybHRCZTVTZnl3NmpCd0tqWUlQY2xpLXhadWRqendMX0NBYlNOeHJUQlZocENxVi1MbTdyc2dWRHNNQ2kxMnFNZDZIZ19DVVppVGwzRENUZw?oc=5",
-      "source": "TechCrunch",
-      "summary": "",
-      "date": "2026-12-18T16:00:00.000Z"
-    },
-    {
-      "title": "With a $33 billion net worth, Anthropic president Daniela Amodei is America's richest self-made woman",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcHYtMDVoak1ySjVnc3RPMG1yMEtEd1hYTVBxcW0zb2RfZ0JoamdDN216UWpKRmN5eTUtSEUtdy02eF9GcXlqRUtESUpmaVRzc1NnRnpQVHU0bTRqMk5kNlcxZW9nbnZKc1pxVXA0R2xWNmdrNUgta19CMXMtaEloQmZTSVN5X0lSb01CVFJBR1JhbVlTT0QzR3k4WDZkVzBRUk5NTldvUHlWWVltOWttWnE2YUFVWUJHeVd3MlJtR05jM0VXSkMzdy1FX0F2QUIza2c?oc=5",
-      "source": "Fortune",
-      "summary": "",
-      "date": "2026-12-18T15:56:00.000Z"
     }
   ]
 }
