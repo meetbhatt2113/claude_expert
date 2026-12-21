@@ -1,12 +1,40 @@
 {
-  "updatedAt": "2026-12-21T03:00:30.196Z",
+  "updatedAt": "2026-12-21T13:46:47.811Z",
   "posts": [
+    {
+      "title": "Anthropic entering the Nasdaq-100 proves profits can wait in the AI era",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWljTWs3cG01Y3VlRmxsUmRMV2RRd3VaY0VTRndIRmJEUzdlVDFfdXFFZXRoYWx3MFI5dGhLLXdqSWpjSkRZY1ZPYmFOeFNEb0pFby00LXFXSmtjX0NoQzQ1V3VpUDZWdXFsNjk2Wlh2N3FPQVkwWUVKUFFET3RTd3ljTWozeE1mRmdIMjA4STNnbDN3MGJ1WVVDRTJSMVBTdXpZaDNqWmkwSld6WEdrNURvWHY0MDlCWWVYdEJoeHBDZ1p2Tk9v?oc=5",
+      "source": "Yahoo Finance",
+      "summary": "",
+      "date": "2026-12-21T10:16:06.000Z"
+    },
+    {
+      "title": "Nine predictions for 2027 from a generative AI realist",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vc0g4N0ZPOEcwLTU5V3lNZlhqZExSSU1zUTV5U2VjSlJsRnZrem03dWhLODllMkdNQ3VxelRDOUpfNC1zZDdTOGlmS3YxU0RLNEdQalRxNURvV2MzVlpiWjRzWkNWMjFhV2FGYWFOSWxwLXZu?oc=5",
+      "source": "Marcus on AI | Substack",
+      "summary": "",
+      "date": "2026-12-20T23:22:10.000Z"
+    },
+    {
+      "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOck03bmlRMVVjZUIwendacGtEWDlVaFNLd3Z4cEZ5cno3YzY4dTd4b1RNRzYxSE5tT3JkWjRSWC02TkxyN19wUEloY2ptVDZaa0NUNU5yVFl6cGFEMGJGcG8ycFI2UlR3R0RhbmpEZWdtaGVIWVpRYW5ia0hVVXZEeHpoaDMzQQ?oc=5",
+      "source": "Help Net Security",
+      "summary": "",
+      "date": "2026-12-20T23:12:25.000Z"
+    },
     {
       "title": "New Claude Restrictions on AI Research Prompt ‘Declaude’ Backlash Against Anthropic",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUnRjUC1HNFAteHdKT3ZRcENKN1JHOHhGNG9acjh6ZDNmN184MF9Pb3pETVR6MjFVQ0tYZUJCSW56cDEwQXFoNlYxN292aE9WVFJYTUpWa1N3SHd6RkkwWlVheWNjTC1hQm5MSXRaaHhxUXlNQlBycHFUVTBrNDRieWJtM2YyZ0lvTVAxNVRjdTgxSjhkMlhvMmlEdHdGdWhJV2U3bWVlbVljOTgyU1BMR3k0Vlo2ZXlKVndzRmlld0taZU1peTNXZkdWMDlvcnM?oc=5",
       "source": "Forbes",
       "summary": "",
       "date": "2026-12-20T22:14:08.000Z"
+    },
+    {
+      "title": "OpenAI delayed its IPO while Anthropic went public in a selloff. Now lenders are getting squeamish",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNk1EQ0RLSHZSNzZscnI1X1dlSzJvZnQxN2MtUTVwNHNzdERSQk5Yb2pKMXlPMG9pOVR4ZXFld2RDWEdIbFFGeDNzZGlaVjE2LUtVMU1Xd0N6XzNNTEVfaXBrSHZ5Q29rNTBKTjNBTWd5XzJqWmt4NEJDNnVkQmItem9Kc1hXM1lzWllURnF6aUVQUTVvc19xQnAwdVpadzBlZldqdWZGWQ?oc=5",
+      "source": "Fortune",
+      "summary": "",
+      "date": "2026-12-20T22:06:00.000Z"
     },
     {
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -35,6 +63,13 @@
       "source": "MarkTechPost",
       "summary": "",
       "date": "2026-12-20T06:17:58.000Z"
+    },
+    {
+      "title": "I tried OpenAI's Skydive, and it's everything I thought ChatGPT would be four years ago",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOVI1V0VLTDR3Mkh1WE5FSnRuUms4RzNNazhjRnFpYXk2TlpQSU1aTVZIazJsUkUwYXNEc3BZWldsa3h1aWw2TEgzdzhWc1BYeGpBbXYyU1B5RTFGbmN2bDg4MXpuTXlCV3dOY2xvX013TGV2Y3RKeDlmS1d5amNyVTh1Q0JPWUNBRWcwdlEyZTZuZDRMbmNObVZUUC0yWlRlOEowRXpVX3NiZw?oc=5",
+      "source": "XDA",
+      "summary": "",
+      "date": "2026-12-19T21:00:19.000Z"
     },
     {
       "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
@@ -245,41 +280,6 @@
       "source": "OpenAI",
       "summary": "",
       "date": "2026-12-18T17:09:14.000Z"
-    },
-    {
-      "title": "Market beyond your means",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zMWtqbGdpa2tNbmxTdUMyYlhRVHlHYzJDTDNoZ1RtU1BKOF9wS1lNSHdESFRyM0tjN1U4WjROOGJzMGdZUWJFTWdsMnNfSno1ZHFhSXZ1eUZUT3lrTDVJ?oc=5",
-      "source": "OpenAI",
-      "summary": "",
-      "date": "2026-12-18T17:09:14.000Z"
-    },
-    {
-      "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEZsZ0xOaFJGX280Uk5NWnJqOHc3b3NQNTJsbzZfRC13aGJza29MS293OW5zdm9Xd2lYZnJadWFaQmQ2MUV3TWxRdXkxV2hnSXVYZmdNb0I3RmxlN0pQRlBwSlJOVGQxUktQRXktWG1kS3V1NkJJVW5tbUYyUWRIWFpTWjdFVnFYSHEtd3ZteHhYMGRiTktqNkVJNHRWaHE1T3dId2NCeDkza3BLREdkeA?oc=5",
-      "source": "Google for Developers Blog",
-      "summary": "",
-      "date": "2026-12-18T17:03:13.000Z"
-    },
-    {
-      "title": "Looker governed metrics for the Data agent in ChatGPT Work",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORGt4WDdYSEwzVDUwTWRzZ2hEeFNUdExsYXBONXktbzlfME4tN3dsYVJZUmlyNWdZY0pzcUl4VmhDbWNqOXFSd1ZtZE1mTnd0ZS01M0NtUWxaN2o1VUYzSGYtT2RjOVZXbUgtOWhDUG83YTl5MnJFQ3J3ZndsMmFrelZMMV9lSkVZMndfbWMwVDg0UWx5OTFzXzV1cGFZYTd5NDZvRV8wcHozLU0tc29UMjBTRndnRFFXSnc4?oc=5",
-      "source": "Google Cloud",
-      "summary": "",
-      "date": "2026-12-18T17:00:41.000Z"
-    },
-    {
-      "title": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BMFZaeEpFUVowRmliWGZBaG1DY3VEcUxoQUxCVDRuTzVvQkdZeDJFYU1lbzhmWmpmV1JkWVN6VEVWRGo3a2dlZmNybDhWMVZEc0RSekZmQUtYUlBUVHBxMjh2RnAzUQ?oc=5",
-      "source": "The New Stack",
-      "summary": "",
-      "date": "2026-12-18T17:00:20.000Z"
-    },
-    {
-      "title": "With ChatGPT for Marketing, OpenAI Makes a Direct Play for the Marketing Department",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdnltcEF0Y0tvTHhUTUZsMk5lNG9vRjBUUWdjbmhfMUU4TElDOTk2eXdzS1V4bmdQZzhQY2l2bDBta0R2el9PMWtuRHN2UEhCeFVSVWJCMUJGY0k2aGE3ZE1QVG5LYTBSdExxdEdrNjczWS1JS3l2YWgxb3lYVDNZd1N6MXJwTE5xdDJPWmZDbWNZY2E5Wm1iSXQyN2hvbXV4U0hPRjdWVWthZFlIYzBjMUh3?oc=5",
-      "source": "ADWEEK",
-      "summary": "",
-      "date": "2026-12-18T17:00:11.000Z"
     }
   ]
 }
