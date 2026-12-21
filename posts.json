@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-20T20:54:25.123Z",
+  "updatedAt": "2026-12-21T03:00:30.196Z",
   "posts": [
+    {
+      "title": "New Claude Restrictions on AI Research Prompt ‘Declaude’ Backlash Against Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUnRjUC1HNFAteHdKT3ZRcENKN1JHOHhGNG9acjh6ZDNmN184MF9Pb3pETVR6MjFVQ0tYZUJCSW56cDEwQXFoNlYxN292aE9WVFJYTUpWa1N3SHd6RkkwWlVheWNjTC1hQm5MSXRaaHhxUXlNQlBycHFUVTBrNDRieWJtM2YyZ0lvTVAxNVRjdTgxSjhkMlhvMmlEdHdGdWhJV2U3bWVlbVljOTgyU1BMR3k0Vlo2ZXlKVndzRmlld0taZU1peTNXZkdWMDlvcnM?oc=5",
+      "source": "Forbes",
+      "summary": "",
+      "date": "2026-12-20T22:14:08.000Z"
+    },
     {
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5",
@@ -84,6 +91,13 @@
       "source": "NPR",
       "summary": "",
       "date": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
+      "source": "OpenAI",
+      "summary": "",
+      "date": "2026-12-19T08:08:17.000Z"
     },
     {
       "title": "Anthropic expands Claude safeguards on AI research",
@@ -261,25 +275,11 @@
       "date": "2026-12-18T17:00:20.000Z"
     },
     {
-      "title": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhZTBBekk0SnJYYjRNNUNrYktCQ2FkQ3JNbzhDbWNBSGJrNjhqOTF5OHRVY19MMkg1dW9OU0pGSTd1NkxiVThkb01XclE0UDlvYlNtc0lCb3NmVHFwUElOdFVLa01KckNhT01DemNDMDNjeGM?oc=5",
-      "source": "ZDNET",
+      "title": "With ChatGPT for Marketing, OpenAI Makes a Direct Play for the Marketing Department",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdnltcEF0Y0tvTHhUTUZsMk5lNG9vRjBUUWdjbmhfMUU4TElDOTk2eXdzS1V4bmdQZzhQY2l2bDBta0R2el9PMWtuRHN2UEhCeFVSVWJCMUJGY0k2aGE3ZE1QVG5LYTBSdExxdEdrNjczWS1JS3l2YWgxb3lYVDNZd1N6MXJwTE5xdDJPWmZDbWNZY2E5Wm1iSXQyN2hvbXV4U0hPRjdWVWthZFlIYzBjMUh3?oc=5",
+      "source": "ADWEEK",
       "summary": "",
-      "date": "2026-12-18T16:54:16.000Z"
-    },
-    {
-      "title": "Google’s Gemini Helium targets ‘high-volume workloads’ and subagents",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DYmw4UC11eU11Q1BBanlibk5PclB6THhkMThKQTB4QnVGNkRuWjZ1SkFjRERaV2xrMVp4ek5WSDdxbFJEb0xqT1JLZGpsanhvNURqdk9halJpOGk5eXJZOVNDcUJIdjRkby1PWkVjMU50VjVp?oc=5",
-      "source": "The Next Web",
-      "summary": "",
-      "date": "2026-12-18T16:42:28.000Z"
-    },
-    {
-      "title": "Introducing Gemini Helium",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1VDRmsxUzNPbjFuaXBtM0ZtV3NDZzlFSm00dzN4ZGF5MzIyUXNITjhJU1hnRHgxTC0wUXhKalB2TEd6d3FTZTh5TWxYQ0F4VkpTT3V1WThjWm9CVmtBWjg1Y20zZXVjZmxaYl9pU2hQVXE1SmN5UHlwWnkxS0diUHpjbEtxblRIbDVQU2M0OE5GdmFmcE1IRVYzWWM1MVk?oc=5",
-      "source": "blog.google",
-      "summary": "",
-      "date": "2026-12-18T16:35:20.000Z"
+      "date": "2026-12-18T17:00:11.000Z"
     }
   ]
 }
