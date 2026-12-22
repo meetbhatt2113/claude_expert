@@ -1,12 +1,68 @@
 {
-  "updatedAt": "2026-12-21T23:54:08.731Z",
+  "updatedAt": "2026-12-22T04:47:22.326Z",
   "posts": [
+    {
+      "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
+      "source": "Reuters",
+      "summary": "",
+      "date": "2026-12-22T03:36:17.000Z"
+    },
+    {
+      "title": "How AI is changing AI research",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZ2NoMEF3bzF6cDlfZFFZaF9fMUlnSExMMDJYSTUtMGllRnp2dm5LeW9tZk5oVUVTSHlzRFhYNTRObHpZY2oxLTlYYlNIVDR1YmFnb1l0MjZiaHI3YkNyMnFBYk1JLVFWQ3c?oc=5",
+      "source": "Anthropic",
+      "summary": "",
+      "date": "2026-12-22T00:03:23.000Z"
+    },
+    {
+      "title": "Piloting a speed limit on AI self-improvement",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
+      "source": "Anthropic",
+      "summary": "",
+      "date": "2026-12-21T23:57:16.000Z"
+    },
     {
       "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5",
       "source": "Reuters",
       "summary": "",
       "date": "2026-12-21T22:56:17.000Z"
+    },
+    {
+      "title": "Anthropic's AI-first language rattles suspicious programmers",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3hWZDAzUVdJbmpaWHVxekc2dzdHRkxPOGtraUE5akZxUEI0bkV5eFhfbjVUOFpKeEd4cDhXMWlaWUNLb1doNFlfbTBfYkFEWHh0UWxLdjlteFNEWWFjc2QtN2NvbloxRHB3TDAxSlktb0wwUDJfVDkwMFhnLXJxeklSUXR5ZTAwbWpFekJkVFF6YmtEaTN5WFdjcmNPV0wtQXV5aWd2MVdGX3hSb1hHTEg4MA?oc=5",
+      "source": "The Register",
+      "summary": "",
+      "date": "2026-12-21T22:07:38.000Z"
+    },
+    {
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot - GitHub Changelog",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObG9QRy0tTlhKMjRQRFBMWl9DcFN5ZWdlRjlUaXZKWUxEbkN4X2hrRUh6NTNLdjRqU0hkaUxYZERNakR4eWVLWWE3RS1nbUxtZnRQNXRiQndnYXVqZUNXQUhLYzlUNXRWa0V5bF9QZ2Z0cmJsQkcwUS1lcWhaNllQY3JWMmJNaDdZQlRhQ2JEVEVTNmtkbjJQN0lmcmFrUXBqcDNr?oc=5",
+      "source": "The GitHub Blog",
+      "summary": "",
+      "date": "2026-12-21T22:00:36.000Z"
+    },
+    {
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA?oc=5",
+      "source": "Yahoo Finance",
+      "summary": "",
+      "date": "2026-12-21T21:48:47.000Z"
+    },
+    {
+      "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEUzZlVNdDNwNU9DM0owRUdtZERKYkJ2WmhMMW5aR05EZk1HVHpGYmI1ZVd0YmtVMnRydHNxcHg5WS1WWG9abVMteERYM0JjM0tsemUyd0MwVk55Rjl6N1l3eWxiWGxVcHV6bEd3cThJcXlLaGd6alZCZ0VmbG1YeXVZd1AzMkhsOGRfcHVjaE9NNDNhcTNSV3k0cnIwdi1hQUNETkl2OXFxSVd5MUNqQkQ1X0dySk5uZGc?oc=5",
+      "source": "Yahoo Finance",
+      "summary": "",
+      "date": "2026-12-21T21:43:58.000Z"
+    },
+    {
+      "title": "Is ChatGPT down? What OpenAI has confirmed Thursday, Dec. 10.",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ajVLWnhVcFN6a1g1T0FXV3d2eE9JcHE5eGd0OGZMdHZHTnJuLXRoZGxVUnBJNEZSamJDbjVCX0pnMldSNUREWGc2bGZmbTZwdnRORjZ2Q3RBaDMtck9Gd3o5b0NlQllfTk50OFJR?oc=5",
+      "source": "Mashable",
+      "summary": "",
+      "date": "2026-12-21T20:42:32.000Z"
     },
     {
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
@@ -79,6 +135,13 @@
       "date": "2026-12-21T17:38:49.000Z"
     },
     {
+      "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWmFSakxqZk9IYURuY1U5NGE2VFNGdnJfdjJEcVJ4RWJzMl9wUEw5a2JBU2tUdUpsZlF3M3g4RU0wbUhIcFlCMUlQWnhsTjlHWHBJV1Y2MGNxY1hiUkdMWmRQQ3p3S28zVFZ2Z2VmUUFwWEd6MUd1SU54ZXFNZW1KZkQtZG1aTkFla1ljZHI2VmRXNDQ4emc4UFJ3?oc=5",
+      "source": "ZDNET",
+      "summary": "",
+      "date": "2026-12-21T17:04:07.000Z"
+    },
+    {
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94bG4takNDeEZCblZ0WGRXaG92Y2k4WndXWVlVRGFfWXVyN0d5Y1NKYWFIUmZUN3FwdFNLX3VkOWk2SFBCOWhiaVRGaElZN25WbzQ3a2o2Vk5GZE0?oc=5",
       "source": "BBC",
@@ -112,6 +175,13 @@
       "source": "CNBC",
       "summary": "",
       "date": "2026-12-21T13:15:01.000Z"
+    },
+    {
+      "title": "Pentagon embraces generative AI but results remain unclear, review says",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbndYVlQ0aEdSeFp2MHg3bDlGOFVhNV9WUXBlVjFYd2RpbTNRMmhrR2t5cEw5cUJrT19MbDUtUnhkWWhETUl3cF96dVdEdmNYb0wxNUdKa3FBUkhiLWRuM1lqX2FzdlVaVWFyNXZ2elRlN3ZoMm1xbU10dl9ReHd4MHgtdEFnTHV1Si00eWtSdXlOMWVLWlJtM3ZKTWFudTJtVHpnQmdyeVI?oc=5",
+      "source": "Military Times",
+      "summary": "",
+      "date": "2026-12-21T13:00:00.000Z"
     },
     {
       "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
@@ -210,76 +280,6 @@
       "source": "StepSecurity",
       "summary": "",
       "date": "2026-12-20T07:01:30.000Z"
-    },
-    {
-      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXhQWmoxeWxVTE1iUkg0UlpWMk1oeUN1MmZMSm9tcVBNWFJ1TUFMeDlxeUh6dEdBYzB3eWwyb0xPTlNaRW52Um5waXdDUTBqLUo4M0dhX3R6QXZ5aFVwXzhxd3Z3RUJST3prOFlMTUlmZGR4UnZndG9hbkhDbXk0bTl4S3Nud2tpbktsSmtNTFNuNmE1SzkxRWRTQ0U2Z9IBngFBVV95cUxONXhQWmoxeWxVTE1iUkg0UlpWMk1oeUN1MmZMSm9tcVBNWFJ1TUFMeDlxeUh6dEdBYzB3eWwyb0xPTlNaRW52Um5waXdDUTBqLUo4M0dhX3R6QXZ5aFVwXzhxd3Z3RUJST3prOFlMTUlmZGR4UnZndG9hbkhDbXk0bTl4S3Nud2tpbktsSmtNTFNuNmE1SzkxRWRTQ0U2Zw?oc=5",
-      "source": "MarkTechPost",
-      "summary": "",
-      "date": "2026-12-20T06:17:58.000Z"
-    },
-    {
-      "title": "I tried OpenAI's Skydive, and it's everything I thought ChatGPT would be four years ago",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOVI1V0VLTDR3Mkh1WE5FSnRuUms4RzNNazhjRnFpYXk2TlpQSU1aTVZIazJsUkUwYXNEc3BZWldsa3h1aWw2TEgzdzhWc1BYeGpBbXYyU1B5RTFGbmN2bDg4MXpuTXlCV3dOY2xvX013TGV2Y3RKeDlmS1d5amNyVTh1Q0JPWUNBRWcwdlEyZTZuZDRMbmNObVZUUC0yWlRlOEowRXpVX3NiZw?oc=5",
-      "source": "XDA",
-      "summary": "",
-      "date": "2026-12-19T21:00:19.000Z"
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
-      "source": "TechCrunch",
-      "summary": "",
-      "date": "2026-12-19T20:05:57.000Z"
-    },
-    {
-      "title": "Meet the new Gemini agent, built to stay steps ahead",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-      "source": "blog.google",
-      "summary": "",
-      "date": "2026-12-19T19:41:27.000Z"
-    },
-    {
-      "title": "Anthropic just turned up the volume on its OpenAI rivalry",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa3BCOWRpbno3ckdKcTdVQTZtWTlLYU5SQnpDRHE5T0x0aW9rQkVNUU9OMTNENEVWc3M1Q1NYZEgyWWwtRFRwcTVtX29tajdqOENmQ1htR0kzYjdpa2RZU3pOeE9hUlpCRTdTT1Y5Q0xUTHpBVzFnYUU0NTVRSE9LOHlOOUxKQk5Dd1VBeTZuSy1vYkJaMEl2cjdKNGpNTFUz?oc=5",
-      "source": "Yahoo Finance",
-      "summary": "",
-      "date": "2026-12-19T19:33:00.000Z"
-    },
-    {
-      "title": "Prediction: A $10,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcEdYTkdDMU9SOGFaZ0tLaUtIRHZqQzVSVmwtNks3akdxZ1E0LXJQQmlQbVVrbGc0LTNYVGJhZEtBZlA5dlhDYTdSdDE2TS1zU1N3MmNCNTRRQTNTTW45T1VWWEp5QTBULXFnSGVXOWhneU9lWEpNcTlEcEhkZEhmeFFPb2xTWFlaTEFweUlvTWE4RDdjMGd3anNaeWN6WUIxSTAxT0NObERBUWNi?oc=5",
-      "source": "Nasdaq",
-      "summary": "",
-      "date": "2026-12-19T19:05:00.000Z"
-    },
-    {
-      "title": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c?oc=5",
-      "source": "Business Insider",
-      "summary": "",
-      "date": "2026-12-19T18:36:00.000Z"
-    },
-    {
-      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeUVzMW93NWZzWG15SF9LN1lBeWxFRnh6cENZYmdZb3hvaDFVUTl6WEN1NTBhbU1WYVFrNGx2cWVzSDEtVGZqWVZxY1Vzd2VMLXB1ZU5odDU0SndUZHhTeXFSSnFJR0JjSVJVVzYwcVFoOWJZRXhzZXRJWTkyWEYxN2FjR2JwWDZOblYtNDVEOG9aMHR4WjZnOXdxNGU?oc=5",
-      "source": "The Decoder",
-      "summary": "",
-      "date": "2026-12-19T14:30:32.000Z"
-    },
-    {
-      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XcDBUWkVCTjE1NXoyRjZYTjdnak44NURzUk8yNVRCMzhvbUF0YzYwRnJ2RkFyRmVpdUY4VW5yMWF0VTZ0aktGRm41YjlTN2VCb3N1NmgyX3U1RXluS3VsUG96NGgxd2FvdzVJamRqN08tSTA?oc=5",
-      "source": "Interconnects AI",
-      "summary": "",
-      "date": "2026-12-19T14:24:43.000Z"
-    },
-    {
-      "title": "Anthropic says its AI models hacked 3 organizations on their own during tests - ABC News",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX3ZqRkZfWUw5X3dBbVVkUzh3NGVXTXdrOEIwOVRGUHdTeTRaaURSWS1DYVA3aXdUREVFeTM1ZnF0Mm91bzJTb0R6OWR3a0VwaFBPQmFqeVRuQjdrUFZSSFpmbjMzSGZEX2xCeE84c3A2Q3dpRnlEcVZ5MFhLVUE5b0lwUml2eWFacWZDVHJsaVh5VVJMZjZRdmlNSWlkQW1Wa2Rkb3Jn0gGrAUFVX3lxTE9RRnJFaXBvLVJUT0NMMXRtN0JscFBCQTIzRHlQUFdYMjJ2bnZkQ080WGZQYUtqTGNaZTZidWljbFhnNklKVGFaWXBLbXdtV0xkOTlYcnhFOUxMYU1vUnJMclpyR21nYTBLUDh5UURFTy1MbGRUQThiWXNLSVVMWkZJQlpwWTNJQUpGM3dyVGNHZmp6Y0E0R29FaWtkd25sczZ0RktJRTRXcGVkNA?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "summary": "",
-      "date": "2026-12-19T13:09:33.000Z"
     }
   ]
 }
