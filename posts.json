@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-22T04:47:22.326Z",
+  "updatedAt": "2026-12-22T13:09:46.818Z",
   "posts": [
+    {
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
+      "source": "blog.google",
+      "summary": "",
+      "date": "2026-12-22T10:45:53.000Z"
+    },
     {
       "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
@@ -28,6 +35,13 @@
       "source": "Reuters",
       "summary": "",
       "date": "2026-12-21T22:56:17.000Z"
+    },
+    {
+      "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcG9rVE12dmV4R1VaTmhNaThoNkNKcUREUmhOdFNlM21mXzUzTTZHU05zajZDM25kSzA1OGdQaXBxdGJQTDVWZGFwT0NiSkxPLTY0OVY2N1R3dElrMFdYNmtPRkNsd2FiSlpYNEpzYUNfZm5Cc3VwdlN6Wl80VGNJQnhfR1UzaUJEX0NSQTNhX2NjSVFQUHFWU0lueUFpQmJyRmx1Sjh0OUJEZ2FRMFhZSWVSZHR0NXZGWS1sZzhuQ0xmUQ?oc=5",
+      "source": "SiliconANGLE",
+      "summary": "",
+      "date": "2026-12-21T22:30:00.000Z"
     },
     {
       "title": "Anthropic's AI-first language rattles suspicious programmers",
@@ -77,6 +91,13 @@
       "source": "Amazon Web Services",
       "summary": "",
       "date": "2026-12-21T19:58:28.000Z"
+    },
+    {
+      "title": "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSFVkN0p4VFZsX2ZDQzFVaDR2UHQ4cmxQS2RtYWZRd0hhMlZZSHlPMkdHdFZFMnhlZGZDWjJoSVhmZ2p6Ujl0czcwekJjTkRPTGw1elJjZW0xSzc0R3B3NVEwc1dJdmtoRHAzVXA4eG02RWdjU3BIMW1lVUhhNDNKSDVvb3p5TU1uV0FkZEwxeWluLWtZVmVOTE41TmpUZHVsRXpneGJUci1aRHlIQXFQTjRHSm93LWZBTFE5Yw?oc=5",
+      "source": "Bloomberg.com",
+      "summary": "",
+      "date": "2026-12-21T19:30:44.000Z"
     },
     {
       "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
@@ -259,27 +280,6 @@
       "source": "Axios",
       "summary": "",
       "date": "2026-12-20T15:52:51.000Z"
-    },
-    {
-      "title": "Claude Duet is replacing Google Gemini on my Android",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNzhhNFhQbEF2UjZWZFJjY0xVakpEd3lFSVdTMDM2UUpvTkxNYWxod3pVVGZYendSUTVHZDlUYk91ZDVsQ1N5WXd2N29SbXl5VmNhSUw2WEUtVEQ4VmtDQnVkOG5GeEFDd0NzTDkzeHJtcGkzQ2FjSGh4Wi1ReWJNUUZONkk2WmxZemZN?oc=5",
-      "source": "Android Police",
-      "summary": "",
-      "date": "2026-12-20T14:30:10.000Z"
-    },
-    {
-      "title": "I Sent ChatGPT a Photo of My Messy Closet—Here’s How It Helped Me Transform the Space",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50Yjd5em9BaDBMV2JrR0xBb0pWdnRnQ0tDZEtQYkV0Y2VGNHNISzNUVGo3aWRsQXdTS2hILVpSN1ZHazROaGg4a052U3VfR0htV29ZaFE1bGdGdGlmYjViR3NQT1Zia1ZNUVhmUGJLSlE?oc=5",
-      "source": "Real Simple",
-      "summary": "",
-      "date": "2026-12-20T12:00:00.000Z"
-    },
-    {
-      "title": "Twenty Pull Requests, Eleven Projects: How One Account Ran Code in gemini-cli's CI and in Vercel and Netlify Preview Builds",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NSHNWMTVLcWZ5M3pxakZTN0Jqa0k1NUZlMmNoUGFXV01PM0d0X2xZZmtjMmlRWk1xcUlla3l0OUJXR1ZBSS1aM0doS25xQWZhR04zLW1UM1hEazRkV1JBR2tSNmg1SFd6THhNUWZfRjNPMU5BZnpMNWg1Yw?oc=5",
-      "source": "StepSecurity",
-      "summary": "",
-      "date": "2026-12-20T07:01:30.000Z"
     }
   ]
 }
