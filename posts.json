@@ -1,6 +1,111 @@
 {
-  "updatedAt": "2026-12-23T12:51:34.980Z",
+  "updatedAt": "2026-12-23T22:24:25.097Z",
   "posts": [
+    {
+      "title": "NoteStradamus: Notes to Predict Closed LLM Behavior",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT2x2R3FkUGxTTzF5Z0Q3WUtmbHJRZmNaeFlKV2Y0VHJCMk5LVElWcERMU0dTMWZtQ2FUenUzMUZCLVB3akFEY2Z4SkU1Mmg3eDR5M29VM3dIMTdQNVJvX09FXzJxb3RTZ1FXQ2dweDlXRjlFUjY4VGNsWmhTLUJDdmF3UQ?oc=5",
+      "source": "Cisco Blogs",
+      "summary": "",
+      "date": "2026-12-23T19:49:34.000Z"
+    },
+    {
+      "title": "Anthropic Stock Can Gain Another 30%, According to Citi",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN082SWs1OXdlNkZhMEVrTnhFakx0TnRKR25ZQ19rRlVVV2VkaktKY2VrbXBFZEFFamo4SU5MLU5Eek1fM09XcUlpczdNTzJYbi0xTWxMWEtOdVNtTldxd0dRdHJDZFNoMnE2ZzFFODAtYjBNYTI1OUFxTTFTZU4yNE1scHVjUQ?oc=5",
+      "source": "Barron's",
+      "summary": "",
+      "date": "2026-12-23T19:31:00.000Z"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDl5TmdOSFNHSFN5QVVOaVk2Zlk5c2tOMk9pZ1NUSXd0cEg2RmxObm1xUm1QWmI1eUdnWnFzdUZZemJDNE5Ib1duSXFlZzBfTHJ2T0xkblZhYm9xb3A0Y1VYZU5rUko5M1NvbHVFUjBCRWxzZk9CU1ltU0FleVJLRlFONm4zZ05GSC1jaTQ0YTh3SFd0NGpBY0E1SnJ1VktTRllN?oc=5",
+      "source": "TechCrunch",
+      "summary": "",
+      "date": "2026-12-23T18:51:10.000Z"
+    },
+    {
+      "title": "Anthropic turns cryptography on its head with more than 200 new results",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOHBjWEhNQXRMRGtBTE5QWHI1SnVxSmw2NlR6LXg4N1g2cU9GOVlxMHNvSC12TGRxVjlUcTI3a09kR1BWb0lGUG1fS1dlTks0NXA0QjNZeHJ6ZTJkVHZmWG90VXBhUFc3c2o3cnM5T1ozV3Q0azFJcnJHVEpWeEhRMzgtc1RSazdyMjNwS2tIcURkUFk2MVFfVWhsamtNa2Zaa0I1VTMyMk9QcHhKZ3lQWGZuSFBZZw?oc=5",
+      "source": "Scientific American",
+      "summary": "",
+      "date": "2026-12-23T17:45:00.000Z"
+    },
+    {
+      "title": "Large language model use distorts the scientific record with hallucinated citations",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UQWNEcVJDVmstcm9WaXpvNGp0dUdBNmtxQjlEdzhMR3JLZ3RlbklPQ25OYU9rZTNrQlBlZHZoMmp5ZC1tdkZoTjEzRXdJVVFYajk3ZWsyVVRjYmUzSDFR?oc=5",
+      "source": "Nature",
+      "summary": "",
+      "date": "2026-12-23T17:39:39.000Z"
+    },
+    {
+      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked.",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVHRZcG5QRWlIYkhyQTdGaFpwYnphOFdfOTBxX3FEVTlkbmZKRU90eTNaOXNla3lJUjdFbHB4bEhlc2FQVmkzQlJmbVZsUDdTU0ZaNXpGUFJZTnZ1RTJ3SUZVNlhHSU1mQ3V4Qm91dVhLdkJCWGN3LTVxZ1l0eDg5Mw?oc=5",
+      "source": "The Atlantic",
+      "summary": "",
+      "date": "2026-12-23T17:07:55.000Z"
+    },
+    {
+      "title": "Why scientists are pushing back against Anthropic’s Claude AI restrictions",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnB1NTUzUEpkMkVydjQ0aXcxc2hiQW1jOG8wWDF4TDFZeTRoNUFmYmFSZnhQSWpkd2JZa0Nxdk5aaDRmYkxwN1QzNUh1SXhacG1vOS0zdVVKQjB6QUd6b0xULVRpeFRyYURjVGUtaVFQT2lOdW41YS1NbmFWb2k1LTdlV2ZzSWJkZVV0a2tndkF4dDI4SUl2M2pXVzFSeThRTGU4M19QSGhYNE5HU1FaWldlT1JfWU1O?oc=5",
+      "source": "Scientific American",
+      "summary": "",
+      "date": "2026-12-23T16:30:00.000Z"
+    },
+    {
+      "title": "Beating Minecraft Via LLM",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44NGJGcWw0SmdBdnROY2hjbEFsMl9IYVJteUlWWXdTb2FDTWJXVWNKdkl5Y0UtbDY1TE5sOGwwdThadkFnUFR3LU9vbWNYQkk5aFFKdzJndzVXZG5VY01Rb2cwN3Z3VXNCcWc?oc=5",
+      "source": "Hackaday",
+      "summary": "",
+      "date": "2026-12-23T15:00:00.000Z"
+    },
+    {
+      "title": "Anthropic's internal controls cannot reliably prevent AI agents from going rogue, outside evaluation reports conclude",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQekQzMXRqakFMNjZyUjZ1NXNRUXZUYVlkekZSR1ZkMDZSQlNfYkVhZUdCREJfVVNDb0Z5SWYxYUdvcFpPSHlLV0RUeEpuZWtXVWFyRzliME9mSkhEakJwakVSc2lra1JZeDRHNXNZUHdGRzRMUnJfMWxIUUZMQkwyZlhxSmxJUXZhN3hTcnJVUHBLMFNfOElsdmloMGV6UmMwZ2xSd0Z5TQ?oc=5",
+      "source": "Fortune",
+      "summary": "",
+      "date": "2026-12-23T13:55:00.000Z"
+    },
+    {
+      "title": "Anthropic AI agents could bypass safety controls, report warns",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mdjBVOXotWEctNkV4VWtDcFJveTZyUGhQZmhOeUMxOEpEMlFhWmNfdy1TdXBwZGNwbUVPNU1ya2xUaklMa2lKWkdUcHZuMTVwMjJESkphQnlsRVk?oc=5",
+      "source": "BBC",
+      "summary": "",
+      "date": "2026-12-23T12:36:17.000Z"
+    },
+    {
+      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWjJiT2V0U1NYYjIxdmgzejZnRndVLW9Ha3BRQnI2TW44cTdJM1N3WnhsbjI0YnVFWUJyeFY1eEpiRHNjclgxY2dkR0pjOFdBTkNmWmZUNmpaUF9yQmZld2JDSnlPTFN5NDYwejBvSmVXUzhqcUJvWHFsamYwdktydkhLYUNNOXfSAYwBQVVfeXFMTm9zRzZhWTBTUUNEZm43WHhzLWd5Z2o1Uy1CVmtrTHRnT1Z3ajRFVUxCNnhJWjkwVEMwYVJoRm1qd3VLUFlvOGs4VVdIV1ppZFNJYUJkQ0xFY0d0RHFSZHdYOXNaNHpjbFhBZVlTLUFCRVpEMVNYYXQtcW1OOHp4NmZnRUlHM1hIN01mYTY?oc=5",
+      "source": "CNBC",
+      "summary": "",
+      "date": "2026-12-23T12:00:01.000Z"
+    },
+    {
+      "title": "‘Is My Husband Replacing Me With ChatGPT?’",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWFE3ZWR5MVZyTVk3TkZBNWpucGp3a0NINFY4cWhrTnF6YVVVNEw4dlMteFhYSEJoZnlSQy1yLWl4cnFZem9VMkdmOTFkR1lONndfYWVUclczdGRrR1VUdTgzYzk0bDVYRURfby1qY1JlMTVYNWVvcDh3Z1JjamJ4LWJfQW5zbUlqb3ZzUVUzVTBPMzM1Rk02QQ?oc=5",
+      "source": "The Cut",
+      "summary": "",
+      "date": "2026-12-23T12:00:00.000Z"
+    },
+    {
+      "title": "ChatGPT Astra decodes handwriting from audio recording of a person writing — model builds its own audio decoder and nails an unfamiliar writer's sentence",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQQkpnd1Q5dDgyOERadE5hVWhUMFloRFhHeGJVSFRTbF9lZHMzb2wxSTJUVFZBc2VLQlhZNUJKQURCSDNhTkVDVEJRRS0wTmFoTkxSYVYyejJnbVNWZ3lIa0ZlT2RQcW5POG5vSkhfU2lhMnI5V2JpTC1GWlpILV85ZC1mUU1zY1lpNTVoaGhqcDVueTNBbmlEN0phTXJHb21WSFZyVndlbEEwOWwyblRPSXlXVmdoZDVNOVV3cTBSdndBUWk0T0NuNUxsN1d6NVdtaEc4MFM4UVZNNDlnZ1E4bXB4MEpMSnZfc1ZOVEFzblh5VWduMkZHNDF5V1VzMHNqdmd1aGxwbVd0R3RSVTlhV2E2eFRmV2FQVjdBc1ZHTTRySS1ObExwOUsyUWtqVGNBakJNTU9MaXhfTzNVZFE?oc=5",
+      "source": "Tom's Hardware",
+      "summary": "",
+      "date": "2026-12-23T11:00:00.000Z"
+    },
+    {
+      "title": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGF3TnRxRTV4ejRxX1pBQmx5aG5YMnctR3NReUdvUTN1enY2c2hCckVac0ZpeGxQU08wbzFKRFByYkMzb1ctMGZxMWVrVFVrdl9nc01VeUFnSHpuYkw5d0N2WG9qZU5GQk5fMzF1YVpRc0ZlTGZtVl9pNk5iOW1EaFBJWWs4Zy1ZbWpB?oc=5",
+      "source": "CNN",
+      "summary": "",
+      "date": "2026-12-23T10:59:56.000Z"
+    },
+    {
+      "title": "ChatGPT retires GPT-5.6 Sol today: What to save before it goes",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVFFmakk1ZkNzd3oydkI3NWpYNWZWbDhhbW8wdFB6TUtaY1VPRFItRFNaX1BuN1dVRVZxQ3Q2Q2dRZkZWWDU3Z0hJY05adVFZNWxBNV9SVV81czB5S1N4RVhQX1pRT245bS03YXEwVWYzQl9lUEN2UWE4X1VUTkhKaU5FWmVFMWlEVHFJdTRLRzByX3pEZTl3Z1NfNFhlaW04Mnh0djV2TE9hZw?oc=5",
+      "source": "Notebookcheck",
+      "summary": "",
+      "date": "2026-12-23T08:30:00.000Z"
+    },
     {
       "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdm9JOFN1T0ZCWGh5anZjOEk4RWd4MktUUHlOQjZqbWljT3NHVVJHYVZsUWJiaVJ2aTZkZFQ5RUtsanlJdHJlNm5kQXozNGl6SXBrWGltMGw5NURWRmtUTkxBaXVmdThzLVdlYmRDb21USU1vSVhwcDhzRkdSMHdYeHRTUHFzRFI4MHByTzBuOXl2VHZydjJmb1RJYm0zWVR2VERsbmxUUllOc09zNkw1c3VGd2NjejB40gG-AUFVX3lxTE94MW85SkdXanMwSmFyRG44NTBvZmtvb0d2UXdodkdYdlFFRFRvTUJUckJLajdSZnpMY3YxVUZRV203aGRjdms3VUhIcVJJVjF3VFU5WXJlQjJiX1U4aU5zd0Njb2ZiTDVkR214ZVpuSkZjRUNCVUhWbU94Vk1rdDIwVTVueUt4eU1lUTZXcDBYZ2x0NzQzZGdQbXlRd3FDTUgyYkRUZUFSMUVSM0ExWnZmVERmS3AwSXNmcGZKc2c?oc=5",
@@ -30,11 +135,39 @@
       "date": "2026-12-22T22:39:00.000Z"
     },
     {
+      "title": "UVA to offer free ChatGPT access to students, faculty and staff",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVQ4blh1a3RCRm11UjlwczlXdUs2dGF3WkNlYVdRTXpoWVB4WnJRVEJPLXlLSUpKMHlUdlo4YWRKU0xCVWlPcjZSeWRZNm0wSkUtUmJlUkRpcVJJYWNGaGVDS3R1ZzVfTlljRDlaMmcwRHdsU20wTnVTekZ0MUdwVWlSOE9sTVhMS0FLM2tjQVbSAaQBQVVfeXFMTmhRUHRzcEUwX2V2WWdvbWtHUXBLczRCdl9QRWdzamltbUR2VjhLQVBnMmdnQm9OZTFoZXhMMkk2SzFUaDYtakx6bVBldVZOQVRWMi15Wm1EV0FkeE1hVTljZFJuallkVVZnWGtVNW1Xejh0eEZVb0pMZXdOSzFXMGgyNldsdUN2eWRoQjBBWk4xT2M4ZVpkREo2LUV2RUc1VGlaUU8?oc=5",
+      "source": "WVIR",
+      "summary": "",
+      "date": "2026-12-22T22:37:00.000Z"
+    },
+    {
+      "title": "Even the most accurate AI model misses nearly half of protein fragments in benchmark study",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBScktOTkpMMTZvZThxMk0wM0tDemN5Z2dLSnY5MjlIZU84ZHVRd1g3eHROVnJSTXJwYTFkNmJTX2hvbnowcmFnTVN0Z3VONFRTc0dwMXltUy0xRGJZc0lJaU9acTVXdEdMWDBCa2JCY090eFNrMUNBbHU4TkZOUGs?oc=5",
+      "source": "Phys.org",
+      "summary": "",
+      "date": "2026-12-22T21:30:03.000Z"
+    },
+    {
+      "title": "Open-Source vs Commercial LLMs: The Complete Guide (2026)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaG11OFNCN21wa0xESzl3UDZMaWhNSFIyc3BzZFNlNlRMc0x0NTRaN2VaS1FUTHFBY2JleWhNS1ZkTmtmOGItcjhaY2llSXZDZlZuRHJMQTVLOUNTTzc0dXh6eGRvX0VzWkRpLW1ZczY5cUwyUGdNSVp6X3pYYmFqQTgtZ01YQms?oc=5",
+      "source": "SitePoint",
+      "summary": "",
+      "date": "2026-12-22T21:17:50.000Z"
+    },
+    {
       "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
       "source": "Reuters",
       "summary": "",
       "date": "2026-12-22T21:06:29.000Z"
+    },
+    {
+      "title": "Anthropic’s efforts at AI safety have been a failure, and a charade",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hc19PSzZGeXpnUzdxcXloZzFEWV9kYnlqNEt3Tk9NcUJSYXBnMjdJb1UzLXlfM0ZDOXFBSU1HZmgyUHQ2V0ZFQ2RQNTBZYjNNOVFBeWlmRUI2MmREZjItcThkbXdfenhTM3dmZHA1Zm1jVWJlQXZsR3pB?oc=5",
+      "source": "Marcus on AI | Substack",
+      "summary": "",
+      "date": "2026-12-22T20:40:37.000Z"
     },
     {
       "title": "Anthropic's internal controls weren't enough to catch rogue AI agents, report says",
@@ -49,6 +182,13 @@
       "source": "The Guardian",
       "summary": "",
       "date": "2026-12-22T20:26:00.000Z"
+    },
+    {
+      "title": "Optimize cost and quality of AIs with Oracle AI Database and LLM routing",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSHdOWXoyY0JWZmZmMW5sajhaaC1ULWpBWk5lcW5pRTRWUWdRSnFzRFVZaUxhZ2J6c3BpMHBkeVhyVVhUbVl5V2F4aXFHeWhYMlpYc1J3eHVLRVMyckxXTXc4THQ5Qzg0U1YtMlBZYWJJdzVCRjFCWDZxM0dndzU5VVA1RGhwRFdBZXNTYmx2QVZaY3NDczJXZ3ZsMEJRUW8yN2hManA2WXg?oc=5",
+      "source": "Oracle Blogs",
+      "summary": "",
+      "date": "2026-12-22T19:46:18.000Z"
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -77,6 +217,13 @@
       "source": "Anthropic",
       "summary": "",
       "date": "2026-12-22T18:07:16.000Z"
+    },
+    {
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObklUNTloQ2ZOYTcwbjNEZTdCdHRSZVdmQTBtYjlEUlpLZjZ2bVhNUVZ3a1hjSjZ2MV9nSVBlUTE3M240NTZmUkNZblNlRWNOTm82TVI1bHdJYmt0ODlSZURrTnZGaWU2ekYyelJJOExLQ3pPZTY5dDRzYlpEblZFQjA0YTdoV3FiMEFrZ01mbk9HWjV5SGRlY0NKTVBoN0o1MWsw?oc=5",
+      "source": "WIRED",
+      "summary": "",
+      "date": "2026-12-22T18:00:43.000Z"
     },
     {
       "title": "Will Claude discover dark matter? No, but it can help (a lot)",
@@ -133,153 +280,6 @@
       "source": "The Decoder",
       "summary": "",
       "date": "2026-12-22T11:47:55.000Z"
-    },
-    {
-      "title": "Meet the new Gemini agent, built to stay steps ahead",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-      "source": "blog.google",
-      "summary": "",
-      "date": "2026-12-22T10:45:53.000Z"
-    },
-    {
-      "title": "Scoop: Anthropic's AI pause isn't actually slowing it down",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ea2RpRFR2cnFKaGJhaWI0T1lGTmpxQjhaVWQzdnpTWEE0MklyNGxvdl9iVktBUzVnZ1R3V1gxTy1NMGVpTFA0dFBjLWhoU013UEppeHJxejdSNnpTZEl1SDFYcEJELXpRaGZXRmt0MV9BNUFGTnc?oc=5",
-      "source": "Axios",
-      "summary": "",
-      "date": "2026-12-22T10:13:00.000Z"
-    },
-    {
-      "title": "Anthropic expects self-improving AI to arrive by next summer",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkZhNGNFYWhvN3ZtUF9DSkJUa0ZNcF8yS3dTaGl4R3d0clpoWnVSR2c3X0s0WEIyaWZjanlHREFrNnpTdGtKeGIyMGhmMVozcUZZc3NaRXJMN1YzTDNIUE1SR0M2b0JycXJ4a3VvcFdhSUZTaHhLU2hIYmtDamhOd1hpb0U?oc=5",
-      "source": "Financial Times",
-      "summary": "",
-      "date": "2026-12-22T09:01:43.000Z"
-    },
-    {
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ocEhOVWlLOTB6WUcyUzB6ckxnRTZEeEsyRDQ4RUlOQklXSGJWY2U3cjk5eEthWGx5dk5MSUpQeERoT3hIWHhxc3ZwNWZEa28tbmI0OUVrMjg0cXFyRUdyNDR3Tll4WVRoSU1jbTBqcw?oc=5",
-      "source": "METR",
-      "summary": "",
-      "date": "2026-12-22T08:00:00.000Z"
-    },
-    {
-      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52Sl9ZYkcxeVNZMVpaLTBzbWxqT3A5VGFBajEwY1J4UmwtamxoM2l2NGpTZnUyTFhJQXE0MTZpT1IwQXFEVVpUVXpKZnVWOElnd0FPY0RsMVRXX3hzbFhFQXVvOWxpbVNBYnJaOWNvV2FGQQ?oc=5",
-      "source": "METR",
-      "summary": "",
-      "date": "2026-12-22T08:00:00.000Z"
-    },
-    {
-      "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
-      "source": "Reuters",
-      "summary": "",
-      "date": "2026-12-22T03:36:17.000Z"
-    },
-    {
-      "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmduWUN0QjdtUG9WWmZmMHN0T3d5TlZaTnREcXFyT0h1dXNjbmZ6VEs2RGJ6dVhsek9paHk5TnpmakZfRDdPWmZVTWJ1dmZTNWNieXBQWFhlN09xblhWUHhNZ1BxdDFPalBSNXg0R2pGQVoza1MySHQ1ZEg5eVdmWFpqOUVTNlE1R2xoUDJQRW11ZHktOTQ0TGd5OEwxM3BrSWfSAacBQVVfeXFMTXVzRW8wOWowWlJBMFJsNThzVzFxUlY0cHN1MmdHcVI4UUNhMHZJSmJTNE1FbDJ4VTdWNXF0VTgwaEQzcFlRTTlQZmZ5ZEhtbEZiLXM1ZXBKX0dfZXZ1aEhpSjF6SWVPc1lEcHJoWGJvOG5CSUZ1NGMzaWtfc050MnFYRUlCekJXek1PSVAzZTRFRG9obVlXdnlkbXRYN3FvbkJHejJpcU0?oc=5",
-      "source": "Al Jazeera",
-      "summary": "",
-      "date": "2026-12-22T03:31:43.000Z"
-    },
-    {
-      "title": "Updating Claude’s constitution",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
-      "source": "Anthropic",
-      "summary": "",
-      "date": "2026-12-22T01:52:35.000Z"
-    },
-    {
-      "title": "How AI is changing AI research",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZ2NoMEF3bzF6cDlfZFFZaF9fMUlnSExMMDJYSTUtMGllRnp2dm5LeW9tZk5oVUVTSHlzRFhYNTRObHpZY2oxLTlYYlNIVDR1YmFnb1l0MjZiaHI3YkNyMnFBYk1JLVFWQ3c?oc=5",
-      "source": "Anthropic",
-      "summary": "",
-      "date": "2026-12-22T00:03:23.000Z"
-    },
-    {
-      "title": "Piloting a speed limit on AI self-improvement",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
-      "source": "Anthropic",
-      "summary": "",
-      "date": "2026-12-21T23:57:16.000Z"
-    },
-    {
-      "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5",
-      "source": "Reuters",
-      "summary": "",
-      "date": "2026-12-21T22:56:17.000Z"
-    },
-    {
-      "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcG9rVE12dmV4R1VaTmhNaThoNkNKcUREUmhOdFNlM21mXzUzTTZHU05zajZDM25kSzA1OGdQaXBxdGJQTDVWZGFwT0NiSkxPLTY0OVY2N1R3dElrMFdYNmtPRkNsd2FiSlpYNEpzYUNfZm5Cc3VwdlN6Wl80VGNJQnhfR1UzaUJEX0NSQTNhX2NjSVFQUHFWU0lueUFpQmJyRmx1Sjh0OUJEZ2FRMFhZSWVSZHR0NXZGWS1sZzhuQ0xmUQ?oc=5",
-      "source": "SiliconANGLE",
-      "summary": "",
-      "date": "2026-12-21T22:30:00.000Z"
-    },
-    {
-      "title": "Users bemoan changes to usage limits after massive ChatGPT update",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNDJzSjBScGtDdFZMTFBRMHJVck9kMVhCYlFyY2Nlc2ZoSWY3aGgwQzV4Vzl3aG1HZWE4bXBFUUs4clJBdmhfYk5MakVOYXhTbWFsRzFRWVY3RW9TSWtDX3BzM0FtbUIyUDFwLWJzSFlCOVB6WTdETEJaUjhyaXp5b2E3Zm1tSXpGS0oxQ2JJRzMzbG9P?oc=5",
-      "source": "TheStreet",
-      "summary": "",
-      "date": "2026-12-21T22:15:05.000Z"
-    },
-    {
-      "title": "Anthropic's AI-first language rattles suspicious programmers",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3hWZDAzUVdJbmpaWHVxekc2dzdHRkxPOGtraUE5akZxUEI0bkV5eFhfbjVUOFpKeEd4cDhXMWlaWUNLb1doNFlfbTBfYkFEWHh0UWxLdjlteFNEWWFjc2QtN2NvbloxRHB3TDAxSlktb0wwUDJfVDkwMFhnLXJxeklSUXR5ZTAwbWpFekJkVFF6YmtEaTN5WFdjcmNPV0wtQXV5aWd2MVdGX3hSb1hHTEg4MA?oc=5",
-      "source": "The Register",
-      "summary": "",
-      "date": "2026-12-21T22:07:38.000Z"
-    },
-    {
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot - GitHub Changelog",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObG9QRy0tTlhKMjRQRFBMWl9DcFN5ZWdlRjlUaXZKWUxEbkN4X2hrRUh6NTNLdjRqU0hkaUxYZERNakR4eWVLWWE3RS1nbUxtZnRQNXRiQndnYXVqZUNXQUhLYzlUNXRWa0V5bF9QZ2Z0cmJsQkcwUS1lcWhaNllQY3JWMmJNaDdZQlRhQ2JEVEVTNmtkbjJQN0lmcmFrUXBqcDNr?oc=5",
-      "source": "The GitHub Blog",
-      "summary": "",
-      "date": "2026-12-21T22:00:36.000Z"
-    },
-    {
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA?oc=5",
-      "source": "Yahoo Finance",
-      "summary": "",
-      "date": "2026-12-21T21:48:47.000Z"
-    },
-    {
-      "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEUzZlVNdDNwNU9DM0owRUdtZERKYkJ2WmhMMW5aR05EZk1HVHpGYmI1ZVd0YmtVMnRydHNxcHg5WS1WWG9abVMteERYM0JjM0tsemUyd0MwVk55Rjl6N1l3eWxiWGxVcHV6bEd3cThJcXlLaGd6alZCZ0VmbG1YeXVZd1AzMkhsOGRfcHVjaE9NNDNhcTNSV3k0cnIwdi1hQUNETkl2OXFxSVd5MUNqQkQ1X0dySk5uZGc?oc=5",
-      "source": "Yahoo Finance",
-      "summary": "",
-      "date": "2026-12-21T21:43:58.000Z"
-    },
-    {
-      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdjZRdldVREp5R0V5OHdSM0RoSWJWSjVvYThYek0tSGg3djJ3R19NT1g4Ui1iQWN3U2paWXZhbmlhd0xYaDJULVA3TERlaDZIcmNrZGdsZ1gyYUd1TFRsV1ItdlJmS0ZfM3AzeGJ0clYwM0FHZF9COHZPUDNPcUp4MnJjV3M4V3ZOY3NoRU9YZ3ZrNEc0bm9XOGpxZEFYRkk1dXJpaXh1MG43REl2Wjc0UnU1aHZkd0ZwRHlnb01uUUIwSHVMR20yNW4tY0VURW5hbTFrQktsc0tiem1PeEVCSVFYdFk?oc=5",
-      "source": "Amazon Web Services",
-      "summary": "",
-      "date": "2026-12-21T21:20:55.000Z"
-    },
-    {
-      "title": "Is ChatGPT down? What OpenAI has confirmed Thursday, Dec. 10.",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80ajVLWnhVcFN6a1g1T0FXV3d2eE9JcHE5eGd0OGZMdHZHTnJuLXRoZGxVUnBJNEZSamJDbjVCX0pnMldSNUREWGc2bGZmbTZwdnRORjZ2Q3RBaDMtck9Gd3o5b0NlQllfTk50OFJR?oc=5",
-      "source": "Mashable",
-      "summary": "",
-      "date": "2026-12-21T20:42:32.000Z"
-    },
-    {
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
-      "source": "Anthropic",
-      "summary": "",
-      "date": "2026-12-21T20:02:35.000Z"
-    },
-    {
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc0MxNWUyR3BlNnFOQnJ5cVBRSy1PeHkteFhuNm1FZEFZMGZtcWhhRnVzN2R1QkZwZ21rLXhRUFF2V085SFExS1Q3TmVQWkdUcV9rT0ttTzYxb1RNM3hoak14eVkwcXhXTUg3UWUyS3lPc0NvV0diZ3MyZW5ISUhDd0hhVU9GQWxiNXhtUUJ0TzRYSGc5SmZ5UFp6ei1JWVRxX2lwSXl3?oc=5",
-      "source": "Amazon Web Services",
-      "summary": "",
-      "date": "2026-12-21T19:58:28.000Z"
     }
   ]
 }
