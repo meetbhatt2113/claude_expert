@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T04:00:28.987Z",
+  "updatedAt": "2026-12-24T12:56:01.345Z",
   "posts": [
     {
       "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds",
@@ -7,6 +7,13 @@
       "source": "SiliconANGLE",
       "summary": "",
       "date": "2026-12-23T23:38:00.000Z"
+    },
+    {
+      "title": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnJvX3EzZDVXQjFlUUlKcFpTSGtoWFZoUlpvVHNfaGxCS240LVQwS2dlMGpJMGYzTjlnTTZ1WkxrX3Y2Y1ZCM1dqOTNmUXVfeUtOM0pndlhDZmkxRkVfWklkczluUXBEck10LXZiVEhqZXE4RkxTS0E3Yi1sNGVfaDU5dkFPOXpFRl9ocWZRcGM1QmJqclJVckVDVQ?oc=5",
+      "source": "WSJ",
+      "summary": "",
+      "date": "2026-12-23T23:02:00.000Z"
     },
     {
       "title": "Tools for building a golden library for all of mathematics",
@@ -51,6 +58,13 @@
       "date": "2026-12-23T18:23:00.000Z"
     },
     {
+      "title": "Anthropic Stock Rallies To Break Skid Amid Opus Excitement",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBURXIxclFqSDV3WHl1SjZhMEcxbllCbldGSkIybWpPci1mN1lNbG9scDJ1T0RiVDZmVU00OFRWREpYdkVrbTY1Z1FURUNoLTZYWjRkc1hXUm5kWF82UDhRS0hnUTd1RlZiaEcwQzJOcHlsOUNtTUJIRXF3TQ?oc=5",
+      "source": "Investor's Business Daily",
+      "summary": "",
+      "date": "2026-12-23T18:10:00.000Z"
+    },
+    {
       "title": "Anthropic turns cryptography on its head with more than 200 new results",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOHBjWEhNQXRMRGtBTE5QWHI1SnVxSmw2NlR6LXg4N1g2cU9GOVlxMHNvSC12TGRxVjlUcTI3a09kR1BWb0lGUG1fS1dlTks0NXA0QjNZeHJ6ZTJkVHZmWG90VXBhUFc3c2o3cnM5T1ozV3Q0azFJcnJHVEpWeEhRMzgtc1RSazdyMjNwS2tIcURkUFk2MVFfVWhsamtNa2Zaa0I1VTMyMk9QcHhKZ3lQWGZuSFBZZw?oc=5",
       "source": "Scientific American",
@@ -63,6 +77,13 @@
       "source": "Nature",
       "summary": "",
       "date": "2026-12-23T17:39:39.000Z"
+    },
+    {
+      "title": "Anthropic Researcher Reveals AI ‘Shadow Company’ Running Operations",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX0JGcUVYYzJhR2NMVzlDQXhON20yaWlIdjlSb0FhNXRUZGkyVldReldzTi1ITjJia0hjTmxBeEdwdlZIbHk2YUFheHBra3VrRU8wdV9mVXBRSzNCVmFBM0ZUbmExa1RIcl9mZjc2Q2JsMVFGRVZEVUMxemdHUU9wUFlPODltaXc?oc=5",
+      "source": "Newsweek",
+      "summary": "",
+      "date": "2026-12-23T17:08:00.000Z"
     },
     {
       "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked.",
@@ -191,6 +212,13 @@
       "date": "2026-12-22T22:37:00.000Z"
     },
     {
+      "title": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw?oc=5",
+      "source": "CoinDesk",
+      "summary": "",
+      "date": "2026-12-22T22:08:16.000Z"
+    },
+    {
       "title": "Even the most accurate AI model misses nearly half of protein fragments in benchmark study",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBScktOTkpMMTZvZThxMk0wM0tDemN5Z2dLSnY5MjlIZU84ZHVRd1g3eHROVnJSTXJwYTFkNmJTX2hvbnowcmFnTVN0Z3VONFRTc0dwMXltUy0xRGJZc0lJaU9acTVXdEdMWDBCa2JCY090eFNrMUNBbHU4TkZOUGs?oc=5",
       "source": "Phys.org",
@@ -233,6 +261,13 @@
       "date": "2026-12-22T20:26:00.000Z"
     },
     {
+      "title": "Anthropic stock extends losses after Nasdaq-100 debut despite flurry of product announcements",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONFdwSG1ld05ueXhQX1RyVDFKQVo3RFIwY1hzZDBpSXp2akhsYThFNUxDaVBxd0pUam85UmRaRFlaZzhFZnN3MXhPaWRENUVYZ2V1eTN5OG95UjZyb3J4MWhVM3d1Wk5JdDBSMndZa3JwQlZZdmFzdXgteU02LS1EbGJPVXQ1LVFPMEdfTWlSQ2htTXlQSFE0NHdGSUxObzF6bTU4NHoxQjRkSktqWUxJU1VkakozRm8yLXdjRmxSSF9qeWZPcThPU2oxR1VnQzhaTVlZVnl0VzA3RS1mZWNhUDBSbDZ5Ymdr?oc=5",
+      "source": "Yahoo Finance",
+      "summary": "",
+      "date": "2026-12-22T19:47:42.000Z"
+    },
+    {
       "title": "Optimize cost and quality of AIs with Oracle AI Database and LLM routing",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSHdOWXoyY0JWZmZmMW5sajhaaC1ULWpBWk5lcW5pRTRWUWdRSnFzRFVZaUxhZ2J6c3BpMHBkeVhyVVhUbVl5V2F4aXFHeWhYMlpYc1J3eHVLRVMyckxXTXc4THQ5Qzg0U1YtMlBZYWJJdzVCRjFCWDZxM0dndzU5VVA1RGhwRFdBZXNTYmx2QVZaY3NDczJXZ3ZsMEJRUW8yN2hManA2WXg?oc=5",
       "source": "Oracle Blogs",
@@ -240,46 +275,11 @@
       "date": "2026-12-22T19:46:18.000Z"
     },
     {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVUpLT3ljWkhNSXpjN05RZXpOOW45Y3B6ZTU4NVhtZWVvVEFGTUVtcEI0b2k1X2JvOUlyWE9WbjRubGZrQTlrS2NUZnRtcDZQcnNnR2xlRWRxeTJXWW1HcXYzNnUxS1RLcWhfZQ?oc=5",
-      "source": "OpenAI",
+      "title": "Anthropic Issues Heartfelt Apology—to Its Own AI Model",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaENOeC1oNDhLWVZpRVBqZUZYNDFZcVJrU29IUFBVRUdBSktKQzM0M2dUUHUzaHB6VF9vUHJkSGdXWmY5YURwWnBLWWZ4TjFwOXVIaXp5bmFnN2xUZHNaOTdwUk1aVWdxTkxXaGtyYTFzOXU5UDFpaEFlelFUYUpSVmI4bndoOGFnMGdsSTJR?oc=5",
+      "source": "Gizmodo",
       "summary": "",
-      "date": "2026-12-22T19:03:18.000Z"
-    },
-    {
-      "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5",
-      "source": "Financial Times",
-      "summary": "",
-      "date": "2026-12-22T19:00:15.000Z"
-    },
-    {
-      "title": "Anthropic Stock Can’t Hold Its $2 Trillion Valuation—and That Makes Total Sense",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CaFlpOXF6cGNfeFZSb1dxa29iREZ2b1prMWVBd0dQTXpxNFB6VFFILU5DMWtzRUJFQmM3bU13ZEtFUU9WS05qZXo0c0tCbkhhaS0yNk1nOExlVkN0OWFraXdwaWcxNDQtS2JPSkNLTFFtRldTb3lVcG5jNkwwZw?oc=5",
-      "source": "Barron's",
-      "summary": "",
-      "date": "2026-12-22T18:21:00.000Z"
-    },
-    {
-      "title": "OSS Scanner: Early results and updates",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jOUZWWG5hS2hxcHljUUNVTk05TTkxbXNoMXFmT05sNS1vTzFmUlJzWTVoZ2Q4Zmpnc3VIa3NTQTY5Y3RJYkNVY0lqVDZNbWxnWmxJNDZuQXVWZXRoZHZ6cFRMMk9VQQ?oc=5",
-      "source": "Anthropic",
-      "summary": "",
-      "date": "2026-12-22T18:07:16.000Z"
-    },
-    {
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObklUNTloQ2ZOYTcwbjNEZTdCdHRSZVdmQTBtYjlEUlpLZjZ2bVhNUVZ3a1hjSjZ2MV9nSVBlUTE3M240NTZmUkNZblNlRWNOTm82TVI1bHdJYmt0ODlSZURrTnZGaWU2ekYyelJJOExLQ3pPZTY5dDRzYlpEblZFQjA0YTdoV3FiMEFrZ01mbk9HWjV5SGRlY0NKTVBoN0o1MWsw?oc=5",
-      "source": "WIRED",
-      "summary": "",
-      "date": "2026-12-22T18:00:43.000Z"
-    },
-    {
-      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USlZBUy05cU5YOV9ZaUZxQWFEREhpTHdZOHd1NHVHWjFsNXItTVk2dURtSFBkZjRBQ2h0NzMycGVZOTViWGZ0bWhpWERtNHNsOGJTNDdqRHZfdDNyckxSYzJSdEE5bS1oUzkySksxbXhnZzB2dWc?oc=5",
-      "source": "Anthropic",
-      "summary": "",
-      "date": "2026-12-22T17:24:46.000Z"
+      "date": "2026-12-22T19:30:32.000Z"
     }
   ]
 }
