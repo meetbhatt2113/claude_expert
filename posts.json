@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:47:58.876Z",
+  "updatedAt": "2026-12-25T12:48:04.991Z",
   "posts": [
     {
       "title": "Google Antigravity resets Gemini quota as holiday surprise",
@@ -14,6 +14,20 @@
       "source": "The Hill",
       "summary": "",
       "date": "2026-12-24T23:08:00.000Z"
+    },
+    {
+      "title": "Google Maps Is Getting Gemini AI In CarPlay",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
+      "source": "InsideEVs",
+      "summary": "",
+      "date": "2026-12-24T22:42:00.000Z"
+    },
+    {
+      "title": "Gemini 4 Neon 2 Leak: Two Sightings, Still No Model Card",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OVnQ4R1JZbFhqTFc3N1dGLXFzNExUbFptcDN4VlJoVDZ2SWhwVGZMMTZfWXVFSlYyTkRZcjBfeWhwV3hxNkl6WXpZS2VKUTJOSHB1dERLTmhvdS1vUXItVQ?oc=5",
+      "source": "OrcaRouter",
+      "summary": "",
+      "date": "2026-12-24T18:44:30.000Z"
     },
     {
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -42,6 +56,13 @@
       "source": "Search Engine Roundtable",
       "summary": "",
       "date": "2026-12-24T12:51:00.000Z"
+    },
+    {
+      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRjM4Tkg5X0V4dXQ4dHpvbG9NTFpzUTVtcXBsZV9zU0dMaHRGaWFHSVgxT3ppcGxGRUZpdDJFLVdwU2pGaTdKMW9qVEdpNV9NcF9MQjV0akgwSDlKRE9WRGdSN2toZkYzYlFfQmNBeHNpWk9kaTFtNXlxTzJZejU4dm9jczRzelpyWHZOblc3VjVhUGlIS1oxeQ?oc=5",
+      "source": "The Decoder",
+      "summary": "",
+      "date": "2026-12-24T11:46:27.000Z"
     },
     {
       "title": "Google Gemini upgrades are rolling out to all supported Android devices",
@@ -77,6 +98,13 @@
       "source": "SiliconANGLE",
       "summary": "",
       "date": "2026-12-23T23:38:00.000Z"
+    },
+    {
+      "title": "ChatGPT & Codex for Intel-based Macs will no longer be supported",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcnViVzJHS2NoWDhUTW9yQVZ0SzRQeE52TTZhNFFiSnZnU094dnZLdGhQVGlSMURfTWVocHdXZGYxMmtTb3JFbC1GWmF0ci1uNjlpdXBpakxENU5aYmVYMWpEb3FhNVVOWnJmSnRSNGRZcjdOR0lfRXVTcDhfSmRCNUtvSjloZkxXa0hEeF9VRFNtRTd6N1JrQWJReTFHYXloMURTa21DdDM?oc=5",
+      "source": "AppleInsider",
+      "summary": "",
+      "date": "2026-12-23T23:12:00.000Z"
     },
     {
       "title": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents",
@@ -252,34 +280,6 @@
       "source": "CNBC",
       "summary": "",
       "date": "2026-12-23T12:00:01.000Z"
-    },
-    {
-      "title": "‘Is My Husband Replacing Me With ChatGPT?’",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWFE3ZWR5MVZyTVk3TkZBNWpucGp3a0NINFY4cWhrTnF6YVVVNEw4dlMteFhYSEJoZnlSQy1yLWl4cnFZem9VMkdmOTFkR1lONndfYWVUclczdGRrR1VUdTgzYzk0bDVYRURfby1qY1JlMTVYNWVvcDh3Z1JjamJ4LWJfQW5zbUlqb3ZzUVUzVTBPMzM1Rk02QQ?oc=5",
-      "source": "The Cut",
-      "summary": "",
-      "date": "2026-12-23T12:00:00.000Z"
-    },
-    {
-      "title": "ChatGPT Astra decodes handwriting from audio recording of a person writing — model builds its own audio decoder and nails an unfamiliar writer's sentence",
-      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQQkpnd1Q5dDgyOERadE5hVWhUMFloRFhHeGJVSFRTbF9lZHMzb2wxSTJUVFZBc2VLQlhZNUJKQURCSDNhTkVDVEJRRS0wTmFoTkxSYVYyejJnbVNWZ3lIa0ZlT2RQcW5POG5vSkhfU2lhMnI5V2JpTC1GWlpILV85ZC1mUU1zY1lpNTVoaGhqcDVueTNBbmlEN0phTXJHb21WSFZyVndlbEEwOWwyblRPSXlXVmdoZDVNOVV3cTBSdndBUWk0T0NuNUxsN1d6NVdtaEc4MFM4UVZNNDlnZ1E4bXB4MEpMSnZfc1ZOVEFzblh5VWduMkZHNDF5V1VzMHNqdmd1aGxwbVd0R3RSVTlhV2E2eFRmV2FQVjdBc1ZHTTRySS1ObExwOUsyUWtqVGNBakJNTU9MaXhfTzNVZFE?oc=5",
-      "source": "Tom's Hardware",
-      "summary": "",
-      "date": "2026-12-23T11:00:00.000Z"
-    },
-    {
-      "title": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGF3TnRxRTV4ejRxX1pBQmx5aG5YMnctR3NReUdvUTN1enY2c2hCckVac0ZpeGxQU08wbzFKRFByYkMzb1ctMGZxMWVrVFVrdl9nc01VeUFnSHpuYkw5d0N2WG9qZU5GQk5fMzF1YVpRc0ZlTGZtVl9pNk5iOW1EaFBJWWs4Zy1ZbWpB?oc=5",
-      "source": "CNN",
-      "summary": "",
-      "date": "2026-12-23T10:59:56.000Z"
-    },
-    {
-      "title": "ChatGPT retires GPT-5.6 Sol today: What to save before it goes",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVFFmakk1ZkNzd3oydkI3NWpYNWZWbDhhbW8wdFB6TUtaY1VPRFItRFNaX1BuN1dVRVZxQ3Q2Q2dRZkZWWDU3Z0hJY05adVFZNWxBNV9SVV81czB5S1N4RVhQX1pRT245bS03YXEwVWYzQl9lUEN2UWE4X1VUTkhKaU5FWmVFMWlEVHFJdTRLRzByX3pEZTl3Z1NfNFhlaW04Mnh0djV2TE9hZw?oc=5",
-      "source": "Notebookcheck",
-      "summary": "",
-      "date": "2026-12-23T08:30:00.000Z"
     }
   ]
 }
