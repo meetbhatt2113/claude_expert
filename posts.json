@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-25T22:17:21.037Z",
+  "updatedAt": "2026-12-26T03:45:41.140Z",
   "posts": [
+    {
+      "title": "Am I Obsolete? ChatGPT Struts its Music-Critic’s Chops",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQTDlld1BncHFTTHpjUXlPY0Q4WW03ZUhJTDhnNVl2b1hrZUhaV2t0U0FwOWFldkdLQ2UzRXVxR3lYcGxfR1Baem5seXhScGpfemdVTkRmWjJPcWNOcXpoaVZPRQ?oc=5",
+      "source": "The Boston Musical Intelligencer",
+      "summary": "",
+      "date": "2026-12-25T20:12:45.000Z"
+    },
     {
       "title": "Opinion | I Miss Freshman English, Before ChatGPT",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakpTbk1FWldSYWxsM2Z3U0g4bVRGajJMRjFKbjNwY0ZONmRBR1ZhcXY2bHlqNzZfVHBrZFRiQTFubTJZaDh0X0czVDlnUzBoVW1CbUp6QTBtY0F2NFFlNTE0T3htZFBDaHFGZ0VOUmtGT3lBbVNpSGZxV1dLS09oYQ?oc=5",
@@ -49,6 +56,13 @@
       "source": "InsideEVs",
       "summary": "",
       "date": "2026-12-24T22:42:00.000Z"
+    },
+    {
+      "title": "Google Launches Cyber-Focused AI Model",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdWlOM2NqXzIyaHZQRkFmamVrZzlFMkhxU3dtemh3c3RkQndzb1N1YWZRdXdYSFc1bXZpWkRtY21QWFRUc2VuRE9OWTNDYVNvci0zZzNkM0p2NDNMRU1CRGp1UG9SQ3I2MnJ2anlIdzZacHk4WXFEX1Z6MEFiLWl5d2hMQU1hSDBGa0pfdWhR?oc=5",
+      "source": "WSJ",
+      "summary": "",
+      "date": "2026-12-24T20:50:20.000Z"
     },
     {
       "title": "OpenAI revives AI model whose bots held wedding, created a 'daughter'",
@@ -170,6 +184,13 @@
       "date": "2026-12-23T23:02:00.000Z"
     },
     {
+      "title": "ChatGPT faces backlash over a change to its $20 subscription",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVUpCUV9zbDFOTEtwZjFYWFF1UzVWSXlIU3FyT21iM2FTeW1KdzdkTVZWeDJkLVNieFM2UlR0a1BfQl9NNHRtd05FUmRPVXU3dkk2WW1MeWl2V3hLNmpmSFlwU0RGMHNYcE1wNVdqb1ZfLUNrSUxlbG9HYTBQemNwazU3SnpwQldTcXNXcXQ4eUl3UXV5LUNYeUxNOWFvVWM?oc=5",
+      "source": "Yahoo Finance",
+      "summary": "",
+      "date": "2026-12-23T22:47:00.000Z"
+    },
+    {
       "title": "Can you trust those viral ChatGPT videos?",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zMVJPTWNmaE1NcG1NU0hhRjk1WkNidUx4VlRWTzYtNVRlZENPblNYRnlrVzFKc0RZMWpnWExkMHJ1bTZQWV9udmxJLVd2dkV3LThUbWFsUXVtYkdPdkhUZDQ3V2tMamxtYmdoR3JyWmxtMHM4TjVsV3RSRQ?oc=5",
       "source": "CNN",
@@ -259,27 +280,6 @@
       "source": "Investor's Business Daily",
       "summary": "",
       "date": "2026-12-23T18:10:00.000Z"
-    },
-    {
-      "title": "Anthropic turns cryptography on its head with more than 200 new results",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOHBjWEhNQXRMRGtBTE5QWHI1SnVxSmw2NlR6LXg4N1g2cU9GOVlxMHNvSC12TGRxVjlUcTI3a09kR1BWb0lGUG1fS1dlTks0NXA0QjNZeHJ6ZTJkVHZmWG90VXBhUFc3c2o3cnM5T1ozV3Q0azFJcnJHVEpWeEhRMzgtc1RSazdyMjNwS2tIcURkUFk2MVFfVWhsamtNa2Zaa0I1VTMyMk9QcHhKZ3lQWGZuSFBZZw?oc=5",
-      "source": "Scientific American",
-      "summary": "",
-      "date": "2026-12-23T17:45:00.000Z"
-    },
-    {
-      "title": "Large language model use distorts the scientific record with hallucinated citations",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UQWNEcVJDVmstcm9WaXpvNGp0dUdBNmtxQjlEdzhMR3JLZ3RlbklPQ25OYU9rZTNrQlBlZHZoMmp5ZC1tdkZoTjEzRXdJVVFYajk3ZWsyVVRjYmUzSDFR?oc=5",
-      "source": "Nature",
-      "summary": "",
-      "date": "2026-12-23T17:39:39.000Z"
-    },
-    {
-      "title": "Anthropic Researcher Reveals AI ‘Shadow Company’ Running Operations",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX0JGcUVYYzJhR2NMVzlDQXhON20yaWlIdjlSb0FhNXRUZGkyVldReldzTi1ITjJia0hjTmxBeEdwdlZIbHk2YUFheHBra3VrRU8wdV9mVXBRSzNCVmFBM0ZUbmExa1RIcl9mZjc2Q2JsMVFGRVZEVUMxemdHUU9wUFlPODltaXc?oc=5",
-      "source": "Newsweek",
-      "summary": "",
-      "date": "2026-12-23T17:08:00.000Z"
     }
   ]
 }
