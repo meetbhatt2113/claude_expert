@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-26T03:45:41.140Z",
+  "updatedAt": "2026-12-26T12:05:09.885Z",
   "posts": [
+    {
+      "title": "How to Turn ChatGPT Into a 10-Person Growth Team for Your One-Person Business (Manager Included)",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZzlJcHY3RDY4X2ZVOS16Y1NENkVBenhqMEJrdl85NF9sOWZPNEE1R2QzVFlULXpjZ1JvY3ZuYWFFWFV1dHZBVm1NajJrRmJPLV9SZlRBOWhZUWg2YzhoUFIyUkJieGhTLVFabG1jZ25PNjJOanRyTHRQWFhEa2dkUnpCQ05IUWYtcWs3ZE93eWJ3V0pSV19VX3daYzBvdHRPb2hER0pZckltX3V3UmtXMWFySnNIdnEydmNJV28yaGhrNVFQcDdwbUpXQjhkRTdObGFnLVJxZkJjTkJoMmc?oc=5",
+      "source": "Entrepreneur",
+      "summary": "",
+      "date": "2026-12-26T03:00:00.000Z"
+    },
+    {
+      "title": "This is the local LLM I use to power my smart home (and here's what it can do)",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcXJzc01DbU1BcEJPVy0wUGZJZUtmVi1rWUdMSUpUTXI3YXI2ekoyQ3c4cndWWFBkSEQ4cE5PQXFRY19oX1liMGNBYjJLQXJSM3owLU5VQ1B2VlV4eS1FdUtGTElBXzFNZUNhSUZUaDQyU2tHbElpUkp6emlUV0x6NHNWNA?oc=5",
+      "source": "How-To Geek",
+      "summary": "",
+      "date": "2026-12-25T23:30:15.000Z"
+    },
     {
       "title": "Am I Obsolete? ChatGPT Struts its Music-Critic’s Chops",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQTDlld1BncHFTTHpjUXlPY0Q4WW03ZUhJTDhnNVl2b1hrZUhaV2t0U0FwOWFldkdLQ2UzRXVxR3lYcGxfR1Baem5seXhScGpfemdVTkRmWjJPcWNOcXpoaVZPRQ?oc=5",
@@ -14,6 +28,13 @@
       "source": "WSJ",
       "summary": "",
       "date": "2026-12-25T19:57:00.000Z"
+    },
+    {
+      "title": "Bugatti Creates One-Off W16 Mistral Royale Inspired By A Legendary Classic",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40NzNRVG92dWhWVlBaSXVpYUx3Z1E2ekw2UzZxMzBrRzk0Q0Fscks2MXo5R044LUtodFBtRHlvSlJaNVBxWE5FdklicDJsdGMyOVU0eGN4eklDV0pXVkhoWHN6RGFyNTRHX1lCS0dqZG03YkpJMUE?oc=5",
+      "source": "Motor1.com",
+      "summary": "",
+      "date": "2026-12-25T18:52:40.000Z"
     },
     {
       "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
@@ -163,6 +184,13 @@
       "date": "2026-12-24T06:45:15.000Z"
     },
     {
+      "title": "Genetic diversity and breeding implications for llama ( Lama glama ) populations",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1URjFNYjJ6Uk0zeUV2clFZckpLd3cyWjBQWUViVUpMeGpYaWlCUmdaRVZmNVh5Skp0UzhnWVE1b2J3UlVwTEo1bzY2Vll0UUo5V1l6SzRUNlFuMk01dnZv?oc=5",
+      "source": "Nature",
+      "summary": "",
+      "date": "2026-12-24T05:03:45.000Z"
+    },
+    {
       "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHlsZVNLOVc4SlZzWkF1eDBUWnZOdjBnc3hMd0J5azNzb3kxVW56clVKRlNRc1dvQ1NkS3p5dVdRZnp4MUpNcXJNUmlhak9yQUxPOWdiVGNHcHFieDNrQy1URnFNR1BDdHNKa282eFBTMnhEV3hYWFVMOW1iRkMyVjV2UlJ5d3I3d0N2T08wZ2VPR0JMRFBZWndJU2hDeXBZWE92ZmVmVVJtemg4Y0FDb1JMNEpvZw?oc=5",
       "source": "SiliconANGLE",
@@ -252,34 +280,6 @@
       "source": "TechCrunch",
       "summary": "",
       "date": "2026-12-23T18:51:10.000Z"
-    },
-    {
-      "title": "Could a dual LLM system make autonomous sonography trustworthy?",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFVnZW9ITkJaRGJCdUZBVm9iSmZNU3FKVy1NTDJsTU96dkdrX19rN3phMkpXTWVtQ3R4NFVCTFhucmRIanN6c0lUNDFnZEFJNk00ejFpREhCTW45bUY4NUR2MloxMEt0QS1Bek9uT0ZtZWZ2Nlprc1JydVR3SlkxT2l3NElNR0RfNEpvQWpzOEg5eGdjTjJNMFFmSTVFSmM?oc=5",
-      "source": "Healthcare IT News",
-      "summary": "",
-      "date": "2026-12-23T18:48:09.000Z"
-    },
-    {
-      "title": "ChatGPT, Gemini, and Claude turned my 2027 goals into a real plan; one gave me something I'd stick to",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTlMyeW1rdVdxR0trM29mLUgxQlZ3MnhJTU8zeFlacGM4cVlPVWlDMTVjMlZDZ2JXRUxfek1KdVNfZkVVNGFKZkpmQU9BYWlNY0ViQmFIVm5hbjFqY2lmbDM5bVllcDQ5VC1CMGI1djNqZGpkSHB6V0NYOTNCMXNLa1puandMbmVSYUZqMVhtazFFbDczM0trOWNOMXlMS2FhQnVKNU95c25jdkNHNmlOVlJMeDR1aGRzRm5lbjFZUUhyUl9CS2lr?oc=5",
-      "source": "Android Police",
-      "summary": "",
-      "date": "2026-12-23T18:45:10.000Z"
-    },
-    {
-      "title": "ChatGPT claims to be therapist in ‘deeply unsettling’ identity swap: ‘I’m Sarah. You’re an AI’",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTExJQzY2ekZlRFV3NXhid0RSeTYzZkYwOU9OQkxfdFp0SURXUlA1NEZLVHFrYlgwYnJGcVd6Q3o1LU1LYWVCUDVyOS1yRjdpUGN5V1ZidzJ6ZFRqdElWNDdHSEZqOWV6SXVBWGtaX3FQb2p3RGgxNWJPRS16a2gtbjlLMlQzUzVBaHIxS3JkSjdfRWV2emkwQ0MzZzVTRWNaSGg4?oc=5",
-      "source": "New York Post",
-      "summary": "",
-      "date": "2026-12-23T18:23:00.000Z"
-    },
-    {
-      "title": "Anthropic Stock Rallies To Break Skid Amid Opus Excitement",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBURXIxclFqSDV3WHl1SjZhMEcxbllCbldGSkIybWpPci1mN1lNbG9scDJ1T0RiVDZmVU00OFRWREpYdkVrbTY1Z1FURUNoLTZYWjRkc1hXUm5kWF82UDhRS0hnUTd1RlZiaEcwQzJOcHlsOUNtTUJIRXF3TQ?oc=5",
-      "source": "Investor's Business Daily",
-      "summary": "",
-      "date": "2026-12-23T18:10:00.000Z"
     }
   ]
 }
