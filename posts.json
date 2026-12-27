@@ -1,6 +1,76 @@
 {
-  "updatedAt": "2026-12-27T12:19:46.408Z",
+  "updatedAt": "2026-12-27T21:40:26.926Z",
   "posts": [
+    {
+      "title": "Google tightens restrictions on use of Gemini to break encryption",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTBSWGxKWU54emtYaTVLZTFzZzJSTVJmbEpfSWh4eGtMd3I5Q3R4SnlxNWt1TXdYSkVpd2VWdDZ0SG9iSjV0YVZvaU9oaEItMUtNNWZudG9KUkFKWEt0S0M2d2pOdUI0X29ndThKb1JjWTJBd20wWGZOT3J0alluT0U3VjBDSDU3d2VNZXRhRDNXdncyUHRYQ19hOWpwSnVWa2xXVHgwYzRyY29lTXUtLWxxUQ?oc=5",
+      "source": "Anadolu Ajansı",
+      "summary": "",
+      "date": "2026-12-27T20:25:01.000Z"
+    },
+    {
+      "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN05mUFdPSlM5ME1CNG1aLVAwdjhnWDNPY2l2RUFmTi1QQmp5ekRaeFJ3NkhOYzdrX2R3YXlpaFh3ZWVVWFlpNVNMWFZJUS1xQ1gzakJoU2lOWlpaOS1wSWRSVXN6a3hOeWtxMWRycHlYV2tBeER2bXNnTEJzT2FmaU9IS1FQQzlqQzlINTVsdVdiaEVOMDNtSHQ0QmJIbmwySFd0SXpPemxXeFBSZGJV?oc=5",
+      "source": "Business Insider",
+      "summary": "",
+      "date": "2026-12-27T19:34:00.000Z"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2s2dVNiU2J5RC1nRmNQcGVzNTBOMWxnTU84eXdRMl9BWGN4dG9aVkItQ0c1WVJ4WVZGTjhXeDdRZGVaSVZEaWZSd1ZWM042dnhMU2dxMGJ3S3FDdFloNkUtUmdMeFV3Ynh5MDIyT3BnNDhnSW5BNUdPQ29tTHhTQ2JIblNQR1hLRkcyandjUkp6ZnFxaXNtVnp3R2I4bE1na0RVOS02eUJjeXpIVGpLdTJVSjA?oc=5",
+      "source": "TechCrunch",
+      "summary": "",
+      "date": "2026-12-27T19:32:22.000Z"
+    },
+    {
+      "title": "The Important ChatGPT Security Settings You Should Be Using",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRzgyTEdDRUZrWFpfMzVnWU5leDVnUktjOFA1dE9xcEFVVExqU2taOGwxX1JsUVcyVVowR3JTcnlwZzF4VGNlYk9DLXJ5enZmc0lOcmRGaGh5Q3hDbDYtUUJ2Sk9DdmFxMHc3MVJNTE5jMy1GcjR0UmZRdTNuYXVod3kxOThfOVJhVFB2Z0t3?oc=5",
+      "source": "Engadget",
+      "summary": "",
+      "date": "2026-12-27T18:15:00.000Z"
+    },
+    {
+      "title": "Claude May Seem A Little Meaner Than ChatGPT, But It's For Your Own Good",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DSTE2aE5LZ2k0WGhZZThwcUZkM1A4OXlOQWJWeGVIc2dpVXo3QXYycUdlSnc0UkVrLVNEcGVtRlpCRkdVOEdQMl80WkVoT0NfbEg2Y21kQ2lCbm1jWFl3cUIzbWNUQi1CRGowemdSZnFrOWhwLXFlN0ZPUXBvQQ?oc=5",
+      "source": "Engadget",
+      "summary": "",
+      "date": "2026-12-27T16:15:00.000Z"
+    },
+    {
+      "title": "Watch ChatGPT’s Memory Feature Raises Privacy Concerns",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZHNyRXlQVTdJbkk1ci1ZcEUwQXp6Q3FVYThPbXBzT3ZLTXlTQU03MEdSYkRxZF9QMm5PRTRoV2NQMnMwbTA1N2NhSWlRa0NsQkc2Z2pvSDFRbGlCNmxGWm41aXZOanpYQUc1VC10Wi0xVTdFWDJNSWhRX3MwbjhiblVuOHRFYXp2Y0VUWXZocE9TQlhHNjY0dnVLMnU0TnhlTk5rVlp3?oc=5",
+      "source": "Bloomberg.com",
+      "summary": "",
+      "date": "2026-12-27T14:55:13.000Z"
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVG9qZUYtQzluUU43cndfNThqZ3pmQml1ZWpmRWVmMkFRS3FfeGwxb2RtLVV5QmI4bWthLTJIOGVtWTE2UlRhRDRHcFMzMlAzeWZ6eVBlNWxnS1gwMFVsdnpLUkJ1Z1dWVzFhRFF4TnpoZUJ0cEZXbUNLZ0RhamRwUg?oc=5",
+      "source": "Google DeepMind",
+      "summary": "",
+      "date": "2026-12-27T14:53:54.000Z"
+    },
+    {
+      "title": "I asked ChatGPT, Gemini, and Claude what they know about me; one answer made me change my settings",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUENyM3NPMWpldS1BbDBIRnZHUkNiQk1mZGd2RGZRd1FVZjZncEhHdkZ0UnhMdkNwTDlhRFBrc3RPZzYtUGJERWZia2ZRam9RUGUzdElJYjVMMUlDTWJ0b2lRdnFfYjJtdWYtTzlXNVJsMnhXSlBoRWI0R3ZuTGRpRVJ3Qk40SjlwOHNmWEZLenlZQlZ3NnRQQkFTZVRETWxOaTUzWlIybVVPMndQTjdxbXVZVjhHT0p0azZIRm9abVJjVkxj?oc=5",
+      "source": "Android Police",
+      "summary": "",
+      "date": "2026-12-27T14:30:10.000Z"
+    },
+    {
+      "title": "Claude Or ChatGPT? Here's Why You Should Actually Use Both",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wdFdUcXFMYjRfcE83b0wwS2lSbW9ndzFPQmQ4NXNscjE3RWdzZjBpRF9hX1YtSUVDYWh3bEdpLTByNjUtWnllZTkyUWUzTGdGYm1JVEdKblhtVTV5SmVfYWZULU9PODdwNnp4RWl3djE4bEtRV1I5OHhrMTA?oc=5",
+      "source": "Engadget",
+      "summary": "",
+      "date": "2026-12-27T14:00:00.000Z"
+    },
+    {
+      "title": "I used one Gemini prompt to organize my week, and it caught deadlines I'd forgotten",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWFdYNDFsRWFlOHdDaWlYRFpvLW5LSWV3Z1FkTGtDQnZ6RXlOcjJKaVMwVmxkSHpWV20wTVFmUjA2a01lM2F5anRjNnZWM09EME9iWUlrcEVhY1VpNHJYbmdWMjdXdHAxeFROdFdZOWlkbHRMNkJOVmx0M29Gc1E2RHU1Tko5UXFxZDJOem16VnlhNXYyTkE?oc=5",
+      "source": "Android Police",
+      "summary": "",
+      "date": "2026-12-27T13:45:10.000Z"
+    },
     {
       "title": "9 Free Local AI Tools for Model Fit, GPU Costs and LLM APIs",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlMl9ULUdlN0w3NnE3WWszTDdLVTVTdEl5RURpOVM4NW41X3dpckhVNF9Za0tMTDlnYlJmQVpSMk8tcDZHR1RZM21aWUJCX25VZjl3bGhPeVdaaDl3UkFKNA?oc=5",
@@ -28,6 +98,13 @@
       "source": "Android Police",
       "summary": "",
       "date": "2026-12-26T22:00:10.000Z"
+    },
+    {
+      "title": "Google Search edits photos now, so I tested it against Photos and Gemini",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON1k0NDFfSzlZTTh0SHZPNld4VUJ2MVNfbEZZTjNGZnpCSk16ZUdIRElSRzRBQUFQUF9PenZwWlhTNllxTm5FajcySGdQU2o1X2VSaGN3dFJWcTBQWm1mRVdGZXRsVlgxTjQyWnFNY1NYSXZ2SU1pSzUtcC1wVWhQQWpEWnQyR25xNUJVaWpkeHB3azFvREEwZDVLRFhFYlV6TGk4X0lfamxIOFNVb2c?oc=5",
+      "source": "Android Police",
+      "summary": "",
+      "date": "2026-12-26T20:15:10.000Z"
     },
     {
       "title": "Day 6: Prompt Engineering Basics: How to Get Better Answers from Generative AI",
@@ -163,6 +240,20 @@
       "date": "2026-12-25T08:16:04.000Z"
     },
     {
+      "title": "ChatGPT 6 Release Date: GPT-6 Astra Launched Sept 3",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91NVJoUlllTUQyMFpSQWFVT2RXdmE1R2FKWXdaUV9LNXpGUnMtOE9yQ08zdjE2a09mMExoV1oyRDJTM3k1bjZvN0V0MDE3RFVPWGduaWI3dDRvY0dR?oc=5",
+      "source": "Fello AI",
+      "summary": "",
+      "date": "2026-12-25T08:00:00.000Z"
+    },
+    {
+      "title": "Gemini Pricing 2026: Free, Plus, Pro, Ultra & API Costs",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wVjJONnhJWDF0R0VkeGNaTVRlN01LTmxBVnkzeXl4dk5JeXc3QzU5Q2U3VTYyd1ZlLTdXN3pTZjVFeWxVamJUdkdpUQ?oc=5",
+      "source": "Fello AI",
+      "summary": "",
+      "date": "2026-12-25T08:00:00.000Z"
+    },
+    {
       "title": "Family of FSU shooting victim files lawsuit alleging ChatGPT helped shooter plan attack - ABC News",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcFRwdm9DbzFEUmtPM20tak56NHlWZW9qQmYwVG41RHhVb0FjTFhmd3pzVDBJY3FHSEJkYlJWOVRHc1NuTDlXamJuczV2c2x5VVAzQ2JReHFCbXU2STZiX1JwU1QweFBVR20zQmd5VGJiZms2SW8zTmpYYloxSHJqTWhFdVBrbHp5UVNRX292UXI1Z0k2YU0xSjY1WlhRTFNw0gGmAUFVX3lxTFBCQndEby1CU05yaHFFcG5HMlZYdi1JODVHYUxzVjdnSHBfSG5BdHZPRTJHSE9FSTNoMVlvQmdqYnlXSGZ2QnlhX2p2amVVN3ZISmpxamVJeU54UnBGdW5reDUyU1hJay1fLXA2T3V5TTlLR05hWmFyZDFLUjRDY1NPeVZkcm41U2I5cHlndV9kZ0xwMkIzaU9BRU5OX1lCM1ZKalpKWlE?oc=5",
       "source": "ABC News - Breaking News, Latest News and Videos",
@@ -189,97 +280,6 @@
       "source": "InsideEVs",
       "summary": "",
       "date": "2026-12-24T22:42:00.000Z"
-    },
-    {
-      "title": "Google Launches Cyber-Focused AI Model",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdWlOM2NqXzIyaHZQRkFmamVrZzlFMkhxU3dtemh3c3RkQndzb1N1YWZRdXdYSFc1bXZpWkRtY21QWFRUc2VuRE9OWTNDYVNvci0zZzNkM0p2NDNMRU1CRGp1UG9SQ3I2MnJ2anlIdzZacHk4WXFEX1Z6MEFiLWl5d2hMQU1hSDBGa0pfdWhR?oc=5",
-      "source": "WSJ",
-      "summary": "",
-      "date": "2026-12-24T20:50:20.000Z"
-    },
-    {
-      "title": "OpenAI revives AI model whose bots held wedding, created a 'daughter'",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTkRVVDlqZXlMNVhCQjZoUEVCS2FjQUZaSkR2Y2hZU2l5Vy1SSW5ueHBaRUdTM1l6TEJpRFZlMU9VSTJvV0RoQjRfYWJweGpjaTN5NlFoRVZNZWJHUGRxQ1RUcy1lLWR4NE1lbzdJdGVZVm0xNklfWnR0ZDZzMXBsdE1QYzhwY0JZeGg4SHdNSGdQSHhiTFZSSGNDSXdkU3NLVkdMLWxfZ3d6Zw?oc=5",
-      "source": "New York Post",
-      "summary": "",
-      "date": "2026-12-24T20:26:00.000Z"
-    },
-    {
-      "title": "California woman asks ChatGPT if it has a body after it reports being tired, then it claims her identity and insists she’s the AI: ‘So spooked’",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMW5naEp2cEdUUmd3YkVWV1BDMW44MHRHYmFHUWZpczZqRHpmZTFxc0FHOEl5OENUSFA5cTZtUXlHMXRYSklLdVBnWEFNUmE2bnpvRGFjbHRmM1hrMXlqQ043T3hfTEVZR2pWV1NiMDVWUjV2REpzbi1paWFEM2tWMXg5b2RvMF85VkRvRUR3S0h0R05MNjNnLQ?oc=5",
-      "source": "Yahoo",
-      "summary": "",
-      "date": "2026-12-24T18:45:00.000Z"
-    },
-    {
-      "title": "Gemini 4 Neon 2 Leak: Two Sightings, Still No Model Card",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OVnQ4R1JZbFhqTFc3N1dGLXFzNExUbFptcDN4VlJoVDZ2SWhwVGZMMTZfWXVFSlYyTkRZcjBfeWhwV3hxNkl6WXpZS2VKUTJOSHB1dERLTmhvdS1vUXItVQ?oc=5",
-      "source": "OrcaRouter",
-      "summary": "",
-      "date": "2026-12-24T18:44:30.000Z"
-    },
-    {
-      "title": "Stop Using ChatGPT for These 11 Tasks",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdVBpQWR1S0JXYm1zQlZjcHg0THhaeVd3c2o0cm10SXFGTGhFNG16YUlqTDdxeXhmc0ZoMmg4dzFSYi1wdEIySGt1Rjl0WklGZGhXbnpReHk0WjBLdlgxX1JDaURZR29wbmVUeFZFR3Bubk1NZHVVLXl2ZDZGbEtiRVllV2VvWVlGR0NCc2NRREx2dzQyYjlrS2xHelFXbmItY3Qw?oc=5",
-      "source": "CNET",
-      "summary": "",
-      "date": "2026-12-24T17:46:00.000Z"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZmRkbEJLUTFXVmRzY3hiejM5QWt4N3JxdEVKWWpYVXVmWEU2LXBxdnZ5OTdkeFZ3bE03Rl84b3d3cUFfS2hkR3c0YlVTTHBYbWN2MmFFQ3pYM0lwY01EWnpsT1lhYkNScjIyeklzbkYzSnEwWkVldm52YTRwcmc5eTJvcVRkWktJRFp3dkFEYVhfMXJBcEpIVw?oc=5",
-      "source": "TechCrunch",
-      "summary": "",
-      "date": "2026-12-24T15:00:00.000Z"
-    },
-    {
-      "title": "Claude made my cluttered Android home screen feel brand new; Gemini and ChatGPT couldn't",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDlDSmtNN1RsNzQtZ2lfU3dwY0lpc2UtNElIdC1CX1F3azdhT1pzcW4zZTA4SHJqR0tDUE9xRjE0UmsyUUFkblR6bTN5X3Y3T2FqT2VSOUpRc2VUdEZSSkNBc0hNNEhJN2JwZzFwVHFUODg4SWVyd3ZpWGRnaWljb3kxYlBwQm5jVWc?oc=5",
-      "source": "Android Police",
-      "summary": "",
-      "date": "2026-12-24T14:30:10.000Z"
-    },
-    {
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51cnB2QUQ2QzNjckdNdnBoeU5ocW9PcklaQVFUdFR0MTh1bGw4T3lKLVY0MTZuWUtMVFpMQWx3NEFldlh6V1ZTdnFRUVBCVVlTNUdFZW4wVGJ1cGlEMGlXSWR1dDNPNFUzNlJ4YWNqNUluMmRBNmRrNWVRVVY?oc=5",
-      "source": "The Hacker News",
-      "summary": "",
-      "date": "2026-12-24T14:06:00.000Z"
-    },
-    {
-      "title": "WA parent sues Google over Gemini AI chatbot collecting student data",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTUFMcXBscEJzRnFIWFZEbXhkQzdaaEtTRWJyZUFnU1NMS3ZGYk4wczFTQ2JpTFRLbXBjenBEWDdtLWhJZUFpMDVUVWlRampqQllfMGx3eHZONjJfQjlSbUx3T3FabGNVZjA2b01BNS1FYWhLeUpxLWlTUlpvUUNNcWhhYkE1cHdMbGhGWW5MaUtYSEV3QkJJZ1FKSF9WUXdPWmxWbHV1b1ZXdGozajNZQnhwT1IzcGo1YWc?oc=5",
-      "source": "The Seattle Times",
-      "summary": "",
-      "date": "2026-12-24T14:00:00.000Z"
-    },
-    {
-      "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOODZnXzRuYi1SbXJxSjQ3dnpLVWQxSllHU19fc2QzNVA2WkYzWlp3ZVNPYUlnamhJMlJ0X2U5N05ZY0Q0eHNTQjBnaDlpNUJDWjV3dVk2ZXdZVmJzbmhGSGQyWGlpTUNid2NWYlpWd01BUWJKTmNoUXBmclE2UWI1Y0tDUlRuOVZZa3JLSHVxcjFfVlZTTjRpeTRkN1FCNWY5a3lWcXk2azBNTm_SAbABQVVfeXFMTWFOTXhja1dyWXA5NVc1eFRPU3NCN05RRVZkNzVnZng2U2pWZ1p1LWVYVHFGNTY2QlhpbC1od0stTzlQOFJ1QzExaG9hNXhPZEZKaC02elZGdWctVTVxTmRBRE1hbk91Y2ljVkk4dExETTVwT0lia1J1X19RRWNjSEEtalRuVm8yM1JvSEpuMGF3WTBJMWZfUEh5Q0lMMWN6Tkc2cmlLa3FWSUNjUXpVT08?oc=5",
-      "source": "CNBC",
-      "summary": "",
-      "date": "2026-12-24T13:10:13.000Z"
-    },
-    {
-      "title": "OpenAI On How ChatGPT Search Ranks Web Results With Personalization",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2FQNFEzcl9tMjh2TTRuU1E3R19CdVBBaTNzbi05Zm43cDRidW1WM3cwSzJNTl9UUWpKZEhaSDE0RmRyTzAzME8tR1pqVk9nYUxNYnNVaXdUSXRhMUZaaXRna3dod0xFcE5PMG5Ca0hZWFZHOGxYVDFJVTBTRHJhOGhlajdFdw?oc=5",
-      "source": "Search Engine Roundtable",
-      "summary": "",
-      "date": "2026-12-24T12:51:00.000Z"
-    },
-    {
-      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRjM4Tkg5X0V4dXQ4dHpvbG9NTFpzUTVtcXBsZV9zU0dMaHRGaWFHSVgxT3ppcGxGRUZpdDJFLVdwU2pGaTdKMW9qVEdpNV9NcF9MQjV0akgwSDlKRE9WRGdSN2toZkYzYlFfQmNBeHNpWk9kaTFtNXlxTzJZejU4dm9jczRzelpyWHZOblc3VjVhUGlIS1oxeQ?oc=5",
-      "source": "The Decoder",
-      "summary": "",
-      "date": "2026-12-24T11:46:27.000Z"
-    },
-    {
-      "title": "Google Gemini upgrades are rolling out to all supported Android devices",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aZmpsX1l3LWo0WW96eWRjTktJeWVlZkVGbjQtXzc4UFJSZlhnQnJ4VEhaeU1scWszbnQyZldoaEkwNmZ5T2xtR3FqcVFKRGxRWEZBX05EWmJmTHNfQ3hQM2s3bkFRMDZBa0tuOXdTSzYyU1JMdmc?oc=5",
-      "source": "Mashable",
-      "summary": "",
-      "date": "2026-12-24T11:00:00.000Z"
     }
   ]
 }
