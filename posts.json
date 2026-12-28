@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:40:26.926Z",
+  "updatedAt": "2026-12-28T03:50:05.902Z",
   "posts": [
     {
       "title": "Google tightens restrictions on use of Gemini to break encryption",
@@ -70,6 +70,13 @@
       "source": "Android Police",
       "summary": "",
       "date": "2026-12-27T13:45:10.000Z"
+    },
+    {
+      "title": "Ant Group AI team joins global backlash to block Anthropic from using its models",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDgxQW9XbUk4ZUNuR1BQY1NuRzR2cDl3b1lGMmdVUFR3RFNqOXdGdjFrcEJZSFBHdU5HQU04Zm5IS1c0RjNNOEdpVFY2S2FNVHp5RFlLLUc4OU8zY1NRM0VDVHlSOTVha2dRYW9VQUN1VlZfTHRqaWM3QjRweVFsazVRNXM5d2FHRjhjMW9BNmlZQ0hDNkhSNUFzQk1nZ2tNdjMtVFBJRTFLbWNWWDZJdUp1T0ZfUUQ3emRoaWhBS1NkQ2lpNVHSAcYBQVVfeXFMTTVCYXJBV3loTWpRQmY0VXhHMmVmUXhMVGNkVGdQMElNZU15Z3JEcURWRHZCTVhRdTQwajRDR2Q5WS1qVXVaUHk2ZjZqTjRhTUk5TkpQaUFGTUVmUDlBaEx3UFZPejUtOUtURVlaVm92MzJxeGtmRElQR0NVc3g3ZTlrUmFRNWx2cld5RE92M244akdtckxNYzNXMnd2a19uMWpqZkRvaHNJc3dtTlFMaWNOQ1I3akYxMjVkMmNWSTRwVnZ1aFFR?oc=5",
+      "source": "South China Morning Post",
+      "summary": "",
+      "date": "2026-12-27T08:59:17.000Z"
     },
     {
       "title": "9 Free Local AI Tools for Model Fit, GPU Costs and LLM APIs",
@@ -273,13 +280,6 @@
       "source": "The Hill",
       "summary": "",
       "date": "2026-12-24T23:08:00.000Z"
-    },
-    {
-      "title": "Google Maps Is Getting Gemini AI In CarPlay",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
-      "source": "InsideEVs",
-      "summary": "",
-      "date": "2026-12-24T22:42:00.000Z"
     }
   ]
 }
