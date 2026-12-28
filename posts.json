@@ -1,12 +1,96 @@
 {
-  "updatedAt": "2026-12-28T03:50:05.902Z",
+  "updatedAt": "2026-12-28T15:03:30.060Z",
   "posts": [
+    {
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcmFiUDhMVzBMbkRJY00teGdXN3FETTNhRjFyUlhqZmM5Q0xDcXluYjlWLVl3dEJBTGEwdkxVMHVZdE9lNUw3bW5ZNGhSc0gzUzl4WGtBQ1NzSXBrd1FYOTcwaXM5aEtRaUhZVFRfQW11VXVFSExmcjZsZ2kxd2J4Sk9vSmV1Skh6YlliVXNfOXnSAZYBQVVfeXFMTU9IcmxYdWU1UkR4Umk3WmJwdlVPRkZvRnRpNlJqOC1vMW1DQzJtYXFXcWV3ekQyZ1J5d0dZeGZNaVgwQTJ5bEF5OVh0YnR0SVpEZUlvZC1VbnhhcGhneWxtMTJBd2RQUlVXQWFCRG1HMzFGdkJWZThuMVlseXJsNEtXX1RrXzVLVUdZMXBNYnU2MHcxNnhB?oc=5",
+      "source": "SecurityWeek",
+      "summary": "",
+      "date": "2026-12-28T12:15:22.000Z"
+    },
+    {
+      "title": "AI firm Mistral hit by cyberattack, underscoring hacking threats",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHdYSmo5c21PeFYzdVRsSFZuc05lZU5FSWIwLS1ub1ZyQjQ1dHF4cmNZeVZlbE82dWdxZHJrMnFBaGZ2R0hjWmpiVWstTE5GOFdfNHNUU3lzTnp6THAxTGRFMkNRY1NWbjRlTmVXbjZoLWFOd2JaaTZ3VHJxRWo4UVhDQ3NuaTRKVDNmckU3Q2pIOXM4bUtZVldrMm1BM1FxbFhCMWswRHd4dw?oc=5",
+      "source": "Semafor",
+      "summary": "",
+      "date": "2026-12-28T11:17:00.000Z"
+    },
+    {
+      "title": "Google starts blocking Gemini from encryption-breaking work",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNGNmei1qdFJtQ05zUk5XRWswYTV1ZlRKX3ppSlE1RklHaVlUV3ZNVmN0SHhLQ3A0NV94U2RGMDd0QTJpNnJRWjE2TDFrbzdsdk9PMzU5LVVPYmprYWNBcXd6R1JUYS10Yi1kdVF0VUh1dXlfRm1CVmpiMlJPSlhscQ?oc=5",
+      "source": "The Next Web",
+      "summary": "",
+      "date": "2026-12-28T09:35:39.000Z"
+    },
+    {
+      "title": "Google bars Gemini from helping crack encryption (GOOG)",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNmhJYTRnZnRLMkVKYlVVdEZZMUc4aW1ESG15WHVQbEtsbU41UU9TeG4wd2lQUTAzeVY3VTV4X0ZyN1ljOUxzc0NQTHkzUmJPQXQyekJJRWY4dEtaa2pWQ1V4V0pfeGhHcWx6bGNOYlVESmhOT3ExZ2RPSXUxdkg0OTlTaV95N01BemszVzNLZw?oc=5",
+      "source": "Seeking Alpha",
+      "summary": "",
+      "date": "2026-12-28T05:39:44.000Z"
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HNWJobVpaMFF5bmJtSlVwelVMcVA4QkhqbjNTeDk0VmhsVHNQVWkxazJXTkczX2UzeG10eEVXMVBmaXp3clJwWVZ0TC10bFNLaFdobmU3cXZnRHRtbU9wNFZmS00wQTduaUNWV2NGdHpQRWplVnBFUHJyYVZPdw?oc=5",
+      "source": "The Hacker News",
+      "summary": "",
+      "date": "2026-12-28T04:34:00.000Z"
+    },
+    {
+      "title": "France's Mistral says security incident hit sandboxes",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFI0RHpqbEw2WUNwM2FlbTdGQkhsME8xaU8wekFhRU10N2RmZ2prMlozSmd3ZWVQWVM0RjU4RUJGeE1IT1lIU21MZDhtRTZlMTdlSVR4c29QYk45VmhFakxiVnZxYXl1NnNoMVg0czJWZWY1c3BxUUdNeUNlUlN2eHhxWmdGMW5YbTR6NjUySVNVRU1CX1A4N3IwSjhKNU1JZklld2NWSnY?oc=5",
+      "source": "Reuters",
+      "summary": "",
+      "date": "2026-12-28T02:10:14.000Z"
+    },
+    {
+      "title": "France’s Mistral AI Suffered Cyberattack in November, AFP Says",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5",
+      "source": "Bloomberg.com",
+      "summary": "",
+      "date": "2026-12-27T23:35:51.000Z"
+    },
+    {
+      "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObXpiYnVZZXpxaWh5bkRVT3RIWUlHckhVTGVXanh5M0l2eURmaUZkNGdIU2ZNaUxlMmEzal9RX19EaDV3UThpcllYUXJ1TjFxNHFEeHEyaGxrQkFQZXI4M0xna1hSYTZYTzh6cHZkb21fNVREZl9xN19FYk5aOUluQ2xMblZQUXdWejdJQ29DWi04eTctWGlWNWVsNWdSZw?oc=5",
+      "source": "Yahoo Finance",
+      "summary": "",
+      "date": "2026-12-27T23:00:09.000Z"
+    },
+    {
+      "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPanJjLV9FUlFhUU9ZU2lSaHFEY3ZEWkVDREU3cjNnaGFvQVhaOS16VzgtUWtFa3dfV1prZkxOY0ZkeWVvelBLMkp2TGx5bS1pRGZ2ZXgxSEFtSHNTemhrc3NHR0p4a0xqRXNYd1d4aW84cngtSFFSS1ZZc1YwbEFHNFlnNXF2WmRIaHMxVWFHUVhOdFFFUFFweXlIdVgxcDBKYnBtVENfeHpsdmdoczhHNmpzMUlvckpu?oc=5",
+      "source": "SiliconANGLE",
+      "summary": "",
+      "date": "2026-12-27T22:33:00.000Z"
+    },
+    {
+      "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5",
+      "source": "Reuters",
+      "summary": "",
+      "date": "2026-12-27T21:37:46.000Z"
+    },
+    {
+      "title": "Google Bars Gemini From Helping Break Encryption",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOUpXU0E5NmhoOUpBVzFCdWhBM1hsbHQ5Y0ppMGxibE5aQ1hkV1VWdno4WGdRVDRkRkNYQW55WlZmWkl5b05UVWx1bkJLc3VYYmZkT1BDT3pYNV85NGtmT0FxTk12MmFlWnRrOFlwNGdaQktoemFyMkNhYlNMeGgyN2ZXRFFVcFozeUV4bA?oc=5",
+      "source": "The Information",
+      "summary": "",
+      "date": "2026-12-27T20:40:00.000Z"
+    },
     {
       "title": "Google tightens restrictions on use of Gemini to break encryption",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTBSWGxKWU54emtYaTVLZTFzZzJSTVJmbEpfSWh4eGtMd3I5Q3R4SnlxNWt1TXdYSkVpd2VWdDZ0SG9iSjV0YVZvaU9oaEItMUtNNWZudG9KUkFKWEt0S0M2d2pOdUI0X29ndThKb1JjWTJBd20wWGZOT3J0alluT0U3VjBDSDU3d2VNZXRhRDNXdncyUHRYQ19hOWpwSnVWa2xXVHgwYzRyY29lTXUtLWxxUQ?oc=5",
       "source": "Anadolu Ajansı",
       "summary": "",
       "date": "2026-12-27T20:25:01.000Z"
+    },
+    {
+      "title": "Google Says It’s Adding Safeguards to Gemini Aimed at Preventing a Cryptography Apocalypse",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNFB6NFhJZjR6YjRpVmQyNXpDQzZnUG5PaEppVUJ0S1JhWnlITnNnREtuRF9wanhqQlI3TmkxM2N2Mjk3RWJLdXRSMEgzTUxhbDByZFp1bDVTU29SQklqU240dTBJLXVYRG0wWk9yaXlaVEJEZ1JfSzI2Q20wS2JUVVJmSzBFTVk3bXVIMEpxNWEyZ2Z0NjRvdXFqaHluNUI2R3pKMG9scGwxV194QmRzMUlsNWFteWhpZHdEVw?oc=5",
+      "source": "Gizmodo",
+      "summary": "",
+      "date": "2026-12-27T20:21:57.000Z"
     },
     {
       "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
@@ -30,11 +114,39 @@
       "date": "2026-12-27T18:15:00.000Z"
     },
     {
+      "title": "Mistral AI tells users an intruder got into Vibe workspaces, may have exposed code, files and passwords",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbnd0aXY3Vmg5QnBNR2doQlpYUVZWQlFjQXVLdlVURFJxQzJZSDJGQjR5dFR3OF9LZDhsMG9aeF81elIteWIyNFZ3OF9LSDdOMHphNTFFZ25rRmJhVjM0Ukt5NHltU0pMQ0FPdWk2U3ZCUTlFYWpOQzJYcGhCcXNMNVd1djQxbUE?oc=5",
+      "source": "CASRAI",
+      "summary": "",
+      "date": "2026-12-27T16:30:20.000Z"
+    },
+    {
       "title": "Claude May Seem A Little Meaner Than ChatGPT, But It's For Your Own Good",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DSTE2aE5LZ2k0WGhZZThwcUZkM1A4OXlOQWJWeGVIc2dpVXo3QXYycUdlSnc0UkVrLVNEcGVtRlpCRkdVOEdQMl80WkVoT0NfbEg2Y21kQ2lCbm1jWFl3cUIzbWNUQi1CRGowemdSZnFrOWhwLXFlN0ZPUXBvQQ?oc=5",
       "source": "Engadget",
       "summary": "",
       "date": "2026-12-27T16:15:00.000Z"
+    },
+    {
+      "title": "Mistral Vibe security notice covers November 3 and 4 sandboxes",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PckNWcFZrQWthdUJOdFdjR2U4WXN4QzcxVGxQRVgtaURvd3RjTnZvOVRzVi1MUEI1RmJnejNDMXRHbFVpdGcyb2NMZWFGZjhpb29leVFGekM3TEtkaGVreEZqR1R3ejlfbzRVUTh1dk9qb1U?oc=5",
+      "source": "Hacked.com",
+      "summary": "",
+      "date": "2026-12-27T16:11:46.000Z"
+    },
+    {
+      "title": "Mistral AI warns some Vibe users of an intrusion in early November",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQclhWcWtENkN6TU02VFpIM2FLLV9Fck4yaGRwMVVRYWMtNDNxN0JIZUVVSU9Gb1RaMkFEVm1FUmppZHhjTUlCaU55VS1seGQyYXpOV2hoaDFldnlYVm5reVFZam1JYUNzbGxhS1FPZ1FHeEpDRUxKUlVkS0g0bXdYVTRfei1DZVpiMDA5Sk5vZmMtaFhpd1BZOHlHRlNCZ2s?oc=5",
+      "source": "ActuIA",
+      "summary": "",
+      "date": "2026-12-27T15:58:19.000Z"
+    },
+    {
+      "title": "Google Maps Is Getting Gemini AI In CarPlay",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
+      "source": "InsideEVs",
+      "summary": "",
+      "date": "2026-12-27T15:47:12.000Z"
     },
     {
       "title": "Watch ChatGPT’s Memory Feature Raises Privacy Concerns",
@@ -58,6 +170,13 @@
       "date": "2026-12-27T14:30:10.000Z"
     },
     {
+      "title": "Still not using ChatGPT Dots? Here are the 9 most useful things they do for me, from email to saving money",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYmtPWkdnV2NlY0MtM1ptbXZGN0haZFd1S0V0WFZYWlBSUzZUZE9OTVd6X0V2OS0ya3EwWXlPVG9GTURwRXNveWNvcGhoQTczT0Y5NVljX1VvcTAtR3JNS1k2S0NXR0ZwUUwyUEJhMDRQbGNVc0R2ZXU3c0ttZFE2WWI1ellob3ZIOS1vSG1NaUpfb2NlN0Q5aVV5SGFzVWp1Q1VLQjEtYWJjeTkyQ2FBcWtVTEJaYkZVTGZDcUt6VWo4OWhlcG5IQTA0blMyYkh4MTNLSmNBWFdXSThjX3p3SVdEZUI?oc=5",
+      "source": "TechRadar",
+      "summary": "",
+      "date": "2026-12-27T14:30:00.000Z"
+    },
+    {
       "title": "Claude Or ChatGPT? Here's Why You Should Actually Use Both",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wdFdUcXFMYjRfcE83b0wwS2lSbW9ndzFPQmQ4NXNscjE3RWdzZjBpRF9hX1YtSUVDYWh3bEdpLTByNjUtWnllZTkyUWUzTGdGYm1JVEdKblhtVTV5SmVfYWZULU9PODdwNnp4RWl3djE4bEtRV1I5OHhrMTA?oc=5",
       "source": "Engadget",
@@ -70,6 +189,13 @@
       "source": "Android Police",
       "summary": "",
       "date": "2026-12-27T13:45:10.000Z"
+    },
+    {
+      "title": "Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBTTcyeU4wZThvODBBY0FHMGJfblpmRnU1Z3NNeDhxekxxSVRrV3U4Z1JjQkhQVDVnd0Q5X2V6blRlNDY0LWZGejJWZUxhbGtnZTc0eS1FSGtHZFlBOEJ3ZFl6SzdHa0hJLXlEM3hOUzEtMld0NEcwSzhDOA?oc=5",
+      "source": "Marcus on AI | Substack",
+      "summary": "",
+      "date": "2026-12-27T13:40:20.000Z"
     },
     {
       "title": "Ant Group AI team joins global backlash to block Anthropic from using its models",
@@ -154,132 +280,6 @@
       "source": "Cosmopolitan",
       "summary": "",
       "date": "2026-12-26T12:12:07.000Z"
-    },
-    {
-      "title": "Harvard Researcher Says Anthropic's AI-Generated Biological Hypotheses Contain \"Obvious Biological and Chemical Constraints That Claude Has Overlooked\"",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWGRCR0xyNUswLV9TWVpXVHhqdFpSSEpLdUFvTDlBM2p4NEFKeXQ3US12cS0tLVhVR25jWV9VVlRKUXFpWkFRNmlsSnFVQm1XTWs3cm4xTzRTRndkWUd1cmdJcDU2VFJDMzFtT01EUUZPTGxLS1JHX0JqZXFtVVFDRUhvR2lBWmRUMjVHQnZBZUZBVGgwLUhsREptV3FBQ1lQV3c?oc=5",
-      "source": "Futurism",
-      "summary": "",
-      "date": "2026-12-26T11:50:00.000Z"
-    },
-    {
-      "title": "Today’s horoscope: Gemini - It’s time for new beginnings (Dec. 26, 2026)",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTzZtbUx5d25wdEdLY3BtR0tRSUJHNGVkS0tOeV9za0lDR1dSZUZYS3FsZ3VVR1FWRUp3dWRwSlJGeG1KNmg0ZWtQaTdTOUx4cmNsRF9aNS1nVmpPYy1aYlh2MWZ3cW10anBNWWJjVmZTczhYM1NFblB3OXNGNzZTUE5kVkEyTzFHYVdBR29MRHEyUEFpV0o5S2ZuYV9qVFNhTmNFUWxQUkZUdG5Ib3fSAcIBQVVfeXFMTlg4dVlwTDUxRTlhN1UwbFpCUUl4c3Z5Zk5oc01MUi1OcE5aY29SSC0xeVA5R0lhbUwxZ3lNZVdtSGw0RV9Eb0s4NGp2Y2stQll4MlJ2ZGhYTmN1RmNpZjlySE1mbTExdmVpZE1CR2NkM2puT1ptNGtWSWYxVVRzdDBIZUtrUC10REVBQm9oUklIV0hfV3RTNXJkMDEwTTlVbEduSHFSTjczUjRwTGR5N1dmUDJEYXZhcjdtZWdWUlgzaXc?oc=5",
-      "source": "Cleveland.com",
-      "summary": "",
-      "date": "2026-12-26T11:00:00.000Z"
-    },
-    {
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeFRRVnF1X242WE9jTkdTeGtCU3BIV2duWUdVNzNQblJRN2RIbmZWOHFQM1Nld0FZa21WVTVRQXJPWmJQRmNYaXJ5aDZXRjk2OVJiTnhKWTJEWXVWb2o3T1RBVkdmRkh4UGlSelFPS0FyZHROejBzRUYyaFJYUTRDREhsRks5dUE5TS1aRXlDb1BCaWVxdFlSSHVtQnBnWEtSZklDRXIwc2ZPdw?oc=5",
-      "source": "WIRED",
-      "summary": "",
-      "date": "2026-12-26T10:30:00.000Z"
-    },
-    {
-      "title": "Where Will Anthropic Stock Be in 5 Years?",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONWtaUmZhVDRFY1hsb0w5RFJneG9yblVfeEc3dWNoUnRVY3YzRUticUJxb0pfSEdJelY1bTVCdlFDSEI2OXdNZVpfS2RBX21oYUdadmhpb01yT3FfbDNvcjZFTWhhV1l6TW5vMDdBLVJ4YXJGblY3UWFPZG9BVGJETnYySmlkXzZGQXRz?oc=5",
-      "source": "The Motley Fool",
-      "summary": "",
-      "date": "2026-12-26T09:19:01.000Z"
-    },
-    {
-      "title": "Claude vs ChatGPT: 2 New Models, 2 January Deadlines",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOHEwZngxWGhnWld4VG1VQ2lTalF4RHBkU2hmVjV6MWhnWGNZSmE5dXhkTHJHRDhCdzNYVmhISVhYYW9hcURnY1hyUnhsbGxBb1V2d0dwOVgzcXluVDJ5OF9aSnNQbmhsYVFqUjhrUlNwSnlKS0NsNmVuMlJrclBUUktzc3IyVUFtQ1hz?oc=5",
-      "source": "shattered.io",
-      "summary": "",
-      "date": "2026-12-26T05:28:39.000Z"
-    },
-    {
-      "title": "How to Turn ChatGPT Into a 10-Person Growth Team for Your One-Person Business (Manager Included)",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZzlJcHY3RDY4X2ZVOS16Y1NENkVBenhqMEJrdl85NF9sOWZPNEE1R2QzVFlULXpjZ1JvY3ZuYWFFWFV1dHZBVm1NajJrRmJPLV9SZlRBOWhZUWg2YzhoUFIyUkJieGhTLVFabG1jZ25PNjJOanRyTHRQWFhEa2dkUnpCQ05IUWYtcWs3ZE93eWJ3V0pSV19VX3daYzBvdHRPb2hER0pZckltX3V3UmtXMWFySnNIdnEydmNJV28yaGhrNVFQcDdwbUpXQjhkRTdObGFnLVJxZkJjTkJoMmc?oc=5",
-      "source": "Entrepreneur",
-      "summary": "",
-      "date": "2026-12-26T03:00:00.000Z"
-    },
-    {
-      "title": "This is the local LLM I use to power my smart home (and here's what it can do)",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcXJzc01DbU1BcEJPVy0wUGZJZUtmVi1rWUdMSUpUTXI3YXI2ekoyQ3c4cndWWFBkSEQ4cE5PQXFRY19oX1liMGNBYjJLQXJSM3owLU5VQ1B2VlV4eS1FdUtGTElBXzFNZUNhSUZUaDQyU2tHbElpUkp6emlUV0x6NHNWNA?oc=5",
-      "source": "How-To Geek",
-      "summary": "",
-      "date": "2026-12-25T23:30:15.000Z"
-    },
-    {
-      "title": "Am I Obsolete? ChatGPT Struts its Music-Critic’s Chops",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQTDlld1BncHFTTHpjUXlPY0Q4WW03ZUhJTDhnNVl2b1hrZUhaV2t0U0FwOWFldkdLQ2UzRXVxR3lYcGxfR1Baem5seXhScGpfemdVTkRmWjJPcWNOcXpoaVZPRQ?oc=5",
-      "source": "The Boston Musical Intelligencer",
-      "summary": "",
-      "date": "2026-12-25T20:12:45.000Z"
-    },
-    {
-      "title": "Opinion | I Miss Freshman English, Before ChatGPT",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNakpTbk1FWldSYWxsM2Z3U0g4bVRGajJMRjFKbjNwY0ZONmRBR1ZhcXY2bHlqNzZfVHBrZFRiQTFubTJZaDh0X0czVDlnUzBoVW1CbUp6QTBtY0F2NFFlNTE0T3htZFBDaHFGZ0VOUmtGT3lBbVNpSGZxV1dLS09oYQ?oc=5",
-      "source": "WSJ",
-      "summary": "",
-      "date": "2026-12-25T19:57:00.000Z"
-    },
-    {
-      "title": "Bugatti Creates One-Off W16 Mistral Royale Inspired By A Legendary Classic",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40NzNRVG92dWhWVlBaSXVpYUx3Z1E2ekw2UzZxMzBrRzk0Q0Fscks2MXo5R044LUtodFBtRHlvSlJaNVBxWE5FdklicDJsdGMyOVU0eGN4eklDV0pXVkhoWHN6RGFyNTRHX1lCS0dqZG03YkpJMUE?oc=5",
-      "source": "Motor1.com",
-      "summary": "",
-      "date": "2026-12-25T18:52:40.000Z"
-    },
-    {
-      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUFA1RS1CQU51TlhyM3BrbmhZTXcwZXBYRnZPWDQ3MnhMVFV4MlBsZFZCa2VPampPdkNvd0N6Nk1QMXctbl9rM0J0bDdBMXJ5b0toQ0xKdTIwUFNLUU5TUWY3clZmOFktdlJ5MHNnTF9NZ254VUw4VWotQllPT2ZKQ2JISGxXS0U5VUo2TVZuQjJTVTlPZHZmWG9oQlFreXBZd3c?oc=5",
-      "source": "The Decoder",
-      "summary": "",
-      "date": "2026-12-25T14:32:20.000Z"
-    },
-    {
-      "title": "I gave Gemini, ChatGPT, and Claude the same 5 everyday tasks; one was consistently better",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXZrbm9LMkJfZTVjc3pNb3FGOXZWSW5Ia1pudzRlXzUyU2xTWXd0Vi02X2tSSU9qa0xMNFlOWFlDNlhRZ2Z3SUxQeFRhUnc3T0czd3JuVEdrb0NaTmJPSXhnbDM2SUtFcEZ0SlV1RGE0SW1yM3Q1bGFsXzYwSUh4VTJLZHpNSTFuQVo3YUEyZDVFaklnZUhieVo0S0NLTkN2bXZxTi1aMF9XVEdDUlE?oc=5",
-      "source": "Android Police",
-      "summary": "",
-      "date": "2026-12-25T13:45:10.000Z"
-    },
-    {
-      "title": "Put your whole team on GPT, Claude and Gemini for a one-time $64.97",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUE0wQnhLclc1UE5MLWNPN0JPY2hudXQzWXYtMHlPaFZYQTdnRXBWQTZzRjc4RjlxTWZIQ3NfMmEtaXlxdm52dzlvNUhqUFRxWVJLMEltYWFtUVYwUkNjeXM0dFpSRjRGMGJTU1ZjR1JpNFc2ZnZpVVZIZlJ1U0dIbGUxLVhZN1ZoRWdGcGhyS0d1NUV6eEE3UGZweDhZZ19tR0hsTDVPVDkzbGxGWTR4Qg?oc=5",
-      "source": "Macworld",
-      "summary": "",
-      "date": "2026-12-25T08:16:04.000Z"
-    },
-    {
-      "title": "ChatGPT 6 Release Date: GPT-6 Astra Launched Sept 3",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91NVJoUlllTUQyMFpSQWFVT2RXdmE1R2FKWXdaUV9LNXpGUnMtOE9yQ08zdjE2a09mMExoV1oyRDJTM3k1bjZvN0V0MDE3RFVPWGduaWI3dDRvY0dR?oc=5",
-      "source": "Fello AI",
-      "summary": "",
-      "date": "2026-12-25T08:00:00.000Z"
-    },
-    {
-      "title": "Gemini Pricing 2026: Free, Plus, Pro, Ultra & API Costs",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wVjJONnhJWDF0R0VkeGNaTVRlN01LTmxBVnkzeXl4dk5JeXc3QzU5Q2U3VTYyd1ZlLTdXN3pTZjVFeWxVamJUdkdpUQ?oc=5",
-      "source": "Fello AI",
-      "summary": "",
-      "date": "2026-12-25T08:00:00.000Z"
-    },
-    {
-      "title": "Family of FSU shooting victim files lawsuit alleging ChatGPT helped shooter plan attack - ABC News",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcFRwdm9DbzFEUmtPM20tak56NHlWZW9qQmYwVG41RHhVb0FjTFhmd3pzVDBJY3FHSEJkYlJWOVRHc1NuTDlXamJuczV2c2x5VVAzQ2JReHFCbXU2STZiX1JwU1QweFBVR20zQmd5VGJiZms2SW8zTmpYYloxSHJqTWhFdVBrbHp5UVNRX292UXI1Z0k2YU0xSjY1WlhRTFNw0gGmAUFVX3lxTFBCQndEby1CU05yaHFFcG5HMlZYdi1JODVHYUxzVjdnSHBfSG5BdHZPRTJHSE9FSTNoMVlvQmdqYnlXSGZ2QnlhX2p2amVVN3ZISmpxamVJeU54UnBGdW5reDUyU1hJay1fLXA2T3V5TTlLR05hWmFyZDFLUjRDY1NPeVZkcm41U2I5cHlndV9kZ0xwMkIzaU9BRU5OX1lCM1ZKalpKWlE?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "summary": "",
-      "date": "2026-12-25T03:26:13.000Z"
-    },
-    {
-      "title": "Google Antigravity resets Gemini quota as holiday surprise",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04aTRxQV8ycUFqaFNIRzFLUHo5emZOWFN6Sl9zcmIyYkdaSGlXX0c1UGVHNXk5Z3k5WVR2RlJFWFlndEhidlJ3OEoxWV84Ymc3cEszdlo4QnhzLXY5NnpVM1lzVFJGRjZiX0ozcmtZNFlLTU45X09tOXJTYVFGQQ?oc=5",
-      "source": "9to5Google",
-      "summary": "",
-      "date": "2026-12-25T00:28:00.000Z"
-    },
-    {
-      "title": "OpenAI resuming internal use of AI model that planned wedding",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yaTF4OVEzQzk5b0k5WUZhT0dyajY0VHVJUVVCVDBLcmJoNFFvTHVuR1V2SEExb2xEWTI2X29vejlpb3JPaUZ6aXpnR3ZNNDAtMy1MY29RTjRHTTJLT0xVQkloajRKX3B5NXlBLW1aZW1VSVN2QnFSeXJDaFZUZ2fSAYQBQVVfeXFMTzJfeWk1ZDF4UTBhdE9UeFM0bnpwZVIwYmdwUFptVlpzTkNFU2lMUXh0STJfQTdOVl85TlFSTVV4LXJmNEFXdklOM2hMdW1obE1Vb3BYRUR0LXo5U2ZNZUZRZnV3WHE4UGxqandhdGE5NTY5Z2h1R0pCOHZmVGY1b05IZDNh?oc=5",
-      "source": "The Hill",
-      "summary": "",
-      "date": "2026-12-24T23:08:00.000Z"
     }
   ]
 }
