@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-30T04:03:09.922Z",
+  "updatedAt": "2026-12-30T13:22:07.876Z",
   "posts": [
+    {
+      "title": "AI encryption fears grow as Google investigates Gemini code theft",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWTlJXzd0OWRZRHEtcGE5V0w0ajdfOTVGRjVucW1iQ2hBdDFocE5CVFJuNnBuVi1tWWsyRVRSM1N6cEUwX2d4SnduNW5adFdWQlFHQ3FNYllETTJ3S0ZGeTdSakNYbkxBbkg0YW9lTDNIZGZmRGQxbXVXM3RsTldXejdqdWp6NU9iNExMaXJfUDNTX1RlVlpZeEdKS0ZMbmlXVTdFVmt4QVdzWEZMUFhnZTg0Mk5xQQ?oc=5",
+      "source": "Los Angeles Times",
+      "summary": "",
+      "date": "2026-12-30T11:00:00.000Z"
+    },
+    {
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5",
+      "source": "AP News",
+      "summary": "",
+      "date": "2026-12-30T10:46:00.000Z"
+    },
+    {
+      "title": "Google's Gemini AI code stolen by unknown hacker on Christmas",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JLM09uQm5SVlQ2ekthTWsxeFl3U2sydlY2TlRGMXQ1VnRSUzNnRmdDRjhsVURrN0JQcHRaYWJZUUxnU0tocDZRSFJaMW5ESGduZVpwRnRISFFfSVZYcWR0NmFUelBSbkdqQlpEdG9vUnh2SEpkZS1XZjBiYXJhVm1jZmJBS3PSAYcBQVVfeXFMTmxWTHpfZVZuS3ltTzdYRTBxTm9GWGpwN2RZVGR5dE9mSzlROW5vel83emYzLTdxbVZKNVI2a05QNlA0c0QtR251bTRXaHhrc1Y0N2U0aEgtN2JZTVd4VFVSZ3g2MTFkRVBRRFE2VVVORHNsNXNILUkxZm03QVZZTjFQOFJVVDlZ?oc=5",
+      "source": "DW.com",
+      "summary": "",
+      "date": "2026-12-30T10:08:17.000Z"
+    },
+    {
+      "title": "Hacker copied code for two Gemini AI models, Google says",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbEpyQkxfdDBBdmFMb0I2TjBXdV81cFVMMmtjTndFczdTRExWUm1WNVMwaVB3VjFyV0VESWZva3IxM3RjemVpbUlFR1FCQXdMOUliZldjU0tLSV93QUxuaW56Nm9JaDkwWDMtY0ZDUVVxUXZQNEMwQmtHOHkyTDR2bGRtMmlicEcyNU12UEhxMWJUUjhReUxMV1ZHNXV6OWU1N2IzMmZB?oc=5",
+      "source": "France 24",
+      "summary": "",
+      "date": "2026-12-30T08:16:15.000Z"
+    },
+    {
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - ABC News",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1hOdk1jQXEwb0ZTSl81R1BRRnFKVXV3MS1zcm1hOWQ5dlV0MGhzS0xabUhfNnY0VnVFU0xzaW9CMzl6QjJZaUIwcVZHUEFtOGtWRVZfVXJqdjV0dEdVMDlMZVNwWDFzRjlPRm1IZ1RCeVNVRlZZYzg4MnZwRV9SMVFDWloyaFZkaEVPQ1A2Q1Z1cnctQWF5Vk5wZGs5cVhYS2fSAacBQVVfeXFMUHhJT1BkS2t6VlY0SVRWaVN2bk5pWGRObEhpXzJqSm1HRTNlN2pyS1Y1ZkZSeXR0cFRjSGNpRVZtbXEtaWhUbVc2T0s5RFdoNlpYZWhDR0U5V21QYVNkckxyUUZaSlRXa3VBX2J3M055QXlkOHU4RWNzb2pOYmhweVdBXzVuaGZyUDdaRElQY281b2xLaFoydWtxa2ZLM1h2RGk1Mk1YdXc?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "summary": "",
+      "date": "2026-12-30T08:14:09.000Z"
+    },
+    {
+      "title": "Google says hackers stole code from Gemini AI models",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV1kxbGtxWVZDTm1mMUJGb2lOTmkxTjBHODRRYUlnN0VnUVJZZWMzUUNnQ0MybGZrVXcwWXZHN3NMOXctVE85dmIwNjJCREwyLXNFNkR6bWNBazQzNy1hcXhkSWRFN3VMbUZ1c3pmNjFwbU9DZDVHLWxHU2tZVFNkTG53VjMzdVhlUEdrekxKYmdiZ0tONEN6a2RCaW5EZ9IBowFBVV95cUxNZ1VUSWhoSmdzRkVKLWVVb3QtcjZ4bXdBSnVUNENKdExqZTAyTnA4ai0wM0lYNXVtYmlfUXQxR25LUHIzSERqSURaNnpNdC0yVGlSamJKenNMOE1LSFJwT1g5LXlJX3hONVIwaHFjeUQ2MjF0Y19oM1RoeS13SDA0aXhCTFV4X0VOREp6dTIxU0ZlTXpzejFVanN5WTZibkFjVUZ3?oc=5",
+      "source": "Al Jazeera",
+      "summary": "",
+      "date": "2026-12-30T06:07:25.000Z"
+    },
     {
       "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1UDNNV2FyQXFsblQyQkp1TWRDNzk3TWMwejdkQTE4NTV5VUdocXA3RmI3Zm40SlZmQndGM0pzU3llejNueFdqTm5JazRBWFh3UEU5YW90bUw4UnNhbjJrcjN5aTdFY3ExWkJjVGhJeE9aNnZieGZ2a3pR0gF_QVVfeXFMTlczd1BydEMxNl9NU0JkOHU2al83RmVlNXFVNUJCTnAzcDdzaU9UWWpMdEo1ZTloMlh0UUg5MHdnTGxDeXdRWlREbU40d1p3Z0JoQlgydWxLdlhHQzNGQXYwWV93Q25ISGhEeGE0Uk5MS0QzOUpROXAzZ1RsUEpuMA?oc=5",
@@ -9,11 +51,32 @@
       "date": "2026-12-30T03:26:00.000Z"
     },
     {
+      "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5",
+      "source": "Axios",
+      "summary": "",
+      "date": "2026-12-30T02:17:39.000Z"
+    },
+    {
       "title": "Hacker Stole Google Gemini AI Code",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMSWJxZVhBdHlNZFJFVXBlazlmVTFPeE5jRHFFYXhOT2xpOGJKX05peTNjb2YyUkd1QlFQSXRLYUVKZlphODZnVUlrdUcwYlkwWmF4NUVyNWhrYnVONHVId1dpbHlzdjV5Snk4QmNUNVhvNnJWNE5lUFdhcnQ?oc=5",
       "source": "MacRumors",
       "summary": "",
       "date": "2026-12-30T00:48:00.000Z"
+    },
+    {
+      "title": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours.",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT2RrYk5KUDdVRUFEcHF0eDZ0VEtOWDIwQW5aNEV2Zzg4SVc5Mm1lLWtaOUJMWFR1OGNhbDdnWDlWdVdzWkxNU0s1d2hQbkkzYm1XaGlKRVdTN3hETmE3UG9TRE0wc3ZrQnBBVTFrYzY4clZ6RkdnVXVEMWpTdDY2MnR2OWpCWTVtTE1YMGIyV1FWVXVPYVFaX3RkZ2ZwdjhvWTVDNDVBUEVPdzFxbnF5Y3p6Um1FblBVMlFBSUlGVHk2Ul9mdGpiU2U1NGdwQQ?oc=5",
+      "source": "VentureBeat",
+      "summary": "",
+      "date": "2026-12-29T23:15:51.000Z"
+    },
+    {
+      "title": "I replaced Google Search with Gemini on Android for a month; the experiment surprised me",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHJweTgzLUZOYXJZTXphb2ozemkzN3NhbVNwQTBzbnBtQ0RGUFZweE5pYVB4a2hiSGVpVmE0V1U2Qk1ZRVkwTF8tdUNtbzJha0dTQ09LUlJRajBEeWZtd0tPeFRTRFpQWF9HcGtWSHQ5M2IwcGpJVkJNeVNFM3gzR2pIb0FjYWx2M0RNYnFDR1NXYzlLcWQ3V19SaHhPZWNIaWdCcW12enlNUUF5OUxGaGZ1LTk?oc=5",
+      "source": "Android Police",
+      "summary": "",
+      "date": "2026-12-29T22:00:17.000Z"
     },
     {
       "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
@@ -86,6 +149,13 @@
       "date": "2026-12-29T18:53:10.000Z"
     },
     {
+      "title": "I connected Gemini to my meeting notes; now it does half my follow-up work",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRVdJcHZVMzBBT1lsaDlvTnVFaEpCcjdqUnZJUnowNmJOSDg1RTZJb29mVnRQR3V5b1BrUVA5SXhqUHZ3MERqcWx1QUl5ajZXTFkyQVJyWnJMRXh1S1RBcm10b0hONFpBLXRhZmloczdRMzBlYU5wa3pYaXpKZllpNHRGRkUtREZ3aEpDeVR1NXJuRUU?oc=5",
+      "source": "Android Police",
+      "summary": "",
+      "date": "2026-12-29T18:45:18.000Z"
+    },
+    {
       "title": "Google says hacker stole code from two Gemini AI models",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWEtSMVFUYk9QdXhxLXNCaDN1RUYyVnFQOFNoSlNWTGxFRC1vR1JmTF9JTXdORk4xek9oajlOXzV4U2NPSXdacDRTT0NzRXB3WFVLcTZnbWdDdmZ1MlVYZVVQdE5tdWlXYU5CU2lSa0U0YUFMQnNodFV6UzRPeHhqblRjOGZSdVNJNkhpSWQwd0Y?oc=5",
       "source": "The Journal Record",
@@ -135,6 +205,13 @@
       "date": "2026-12-29T17:37:29.000Z"
     },
     {
+      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd2dId2lrMW40WUdwUkJuNkFQYmdIdkV3RXdKeXYzNmxMQ25HbWxmVTFFNVNMZnVhckdzOU50V2pIa3JlbDJqb3pUWmJKNWNXckJqUWMzTmVBT0FoZ1ZWaUhMeHE5ZkZJS1lCNEFaRUJmSlNBZ3RZYklDQ0hKNzNnNHFKSkNzUkU?oc=5",
+      "source": "The Decoder",
+      "summary": "",
+      "date": "2026-12-29T17:35:23.000Z"
+    },
+    {
       "title": "Google Says Attacker Stole Code From Two of Its A.I. Models",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0FQN185WHVGeW5lbXBTVEhnalhPelE1MFJnQ280YzR5NGp1MGZYei1Ea2dHM3JOcTdPXzg1Ml9TTnliYlBHb2pYNFVxWGxNNnQ5SWJ3TjU2VWJNMlZNTUhwWVVrSEpjdjVob1ZtMGJUZDUyeFBOYXJNYTNMd1UzcFhPeDZCZmhyelhkZDB1Q2U?oc=5",
       "source": "The New York Times",
@@ -147,6 +224,13 @@
       "source": "Virginia Business",
       "summary": "",
       "date": "2026-12-29T16:43:58.000Z"
+    },
+    {
+      "title": "Anthropic Removes Device Fingerprinting Code From Claude Apps Following Public Backlash",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWGVQbVY4dnJ3STRFNlgxSVVrN1JKV3U4VXJmV29kenN3Q1h2THNyUkYtNHZPRUlwckRrZXMxQ2ZUN0VycG52NzJnOVE5NzJJYTZuajRZRTNqdl9MbTdpREhUMVBIcHR4QTd1SnotOXd4Y3ZIdW1kOFpsb2FQTnhWZkFEeU1VdVRLeDZHSGhRNUluUzNXVnQ2SHFMYw?oc=5",
+      "source": "Engadget",
+      "summary": "",
+      "date": "2026-12-29T16:40:41.000Z"
     },
     {
       "title": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them",
@@ -196,90 +280,6 @@
       "source": "The Hacker News",
       "summary": "",
       "date": "2026-12-29T16:11:00.000Z"
-    },
-    {
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOURhR3dNa2oxVHN0NmJfV2FiRUZBc1dKY1N4Sk1Tc3NRUC1XTkF6SDJyTFVJYk10SmF2d2dyaTRYMmlfV3RsYzY4RHpUWFlrcEZTNktwaW9kZE55cU92WERVS1dTejBxZ2g4cjZtN0FGbF9QcnR5VXM0anhSUnFxYUpPSFk?oc=5",
-      "source": "The Hacker News",
-      "summary": "",
-      "date": "2026-12-29T16:11:00.000Z"
-    },
-    {
-      "title": "Google Says A Hacker Stole Code From Two Of Its Gemini AI Models",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFBqZ0Q4a3RXUVdLV3RHT00xUEZpdHNhZ053eFhZcDZRQXZCQTZ5U3pPcFBtcm84RGhNOThfS1JPZk5QajlOWURNRUVEcUI1bnRSUHNUM3Q3YXl6RGNZVFQxY1pYTnR0NUtuS2pSYlJIZW1WWXdCOHE4dktYMUMxdy10ZERoaWF1QTVKcW4tM1RwSlUteENYdkcycnBtU1k?oc=5",
-      "source": "Engadget",
-      "summary": "",
-      "date": "2026-12-29T16:10:24.000Z"
-    },
-    {
-      "title": "Google says code from two of its AI models was stolen in Christmas hack",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYTlxUDlIMDBTR2tkdUhDbVZXTmdVU2xCWTdTNDdkbFI0X1BGbkR5OGQ5NzNDamthMmx4NW5NN1Utak9FQVVJdS1qWmxBaVZsVVJkWFNpd2lib0hDbE9NaXhXWWsyLTc4STdKVzF6NV9GNHhzREpfNGJPVTc5ZFItcVdJek52SFQzblZlVHJhQTdPLV92VkJJ?oc=5",
-      "source": "Business Insider",
-      "summary": "",
-      "date": "2026-12-29T16:05:00.000Z"
-    },
-    {
-      "title": "Gemini South spots a nearby supernova in NGC 1433",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUU1Ld0txXzBlbkFrcF9TWTlrNWtsdjA4SFk5YUhnZVNETUdHVmJicWNzOTU3QnFUMFRRbDlKQzhmN3E2TWo5VDl4VWh1REt0akJqa2dWREFSTllWMUR3VHRwUkR3WTBjeWxzUmdHRGEtMTZ3QzVaQ3U5WEJ0bVhBdFlMZ19VQm1tdENYMQ?oc=5",
-      "source": "Astronomy Magazine",
-      "summary": "",
-      "date": "2026-12-29T15:54:14.000Z"
-    },
-    {
-      "title": "Google reports cyber-attack on two of its AI Gemini models",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ05id05pcVZEVzdyem0za2ZFckFXM1NkeU5rUXViSFFGcFZyaHAxZkZVMGtFLUdyalJBQVB0Vk9FcGJ2NC1lNWFiR1c3VUM3WFl0UURGU1V4X2p1RVExNlVmMUZkSExMWlNIaVVTaFViX0RKRlpmTUhCNVZqQW90RUg3SmtxelB2cGJNVjZiSQ?oc=5",
-      "source": "The Guardian",
-      "summary": "",
-      "date": "2026-12-29T15:44:00.000Z"
-    },
-    {
-      "title": "Hackers Steal Code from Google’s Gemini Models",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0pMVGtkMkt0YUU3NmUzNXhaM2hjd29VanpNdWdFOWVLWVlHMTlQLVZpRkhnQzd6bzl6SnZhUGxJWm1UNC1feFlVUDhSOU5yYzV0UGdWeWF1RXN5MHUySWdFeEFRaGtlT2s5cElLQ2JleFd6V25kOUhJMjUwOENzX1VVa0wtMElX?oc=5",
-      "source": "The Information",
-      "summary": "",
-      "date": "2026-12-29T15:39:00.000Z"
-    },
-    {
-      "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0J5ZjQ3T3puRkJtYlNuYVBMVU4xY0hxdjBDX1E5ZWNrbGxibFg5ckVhMGctVUpUZW1TMXhfQjRhdEtSRmVZcG5yLTBLX1VNbHNmMTVTVndadmpSeWtHSkJCYVNkWWt0aFM5RWg4R1I0THNtRjgzbjY0NkZMcU9zVHktSkxwcTRfTlh6VDVGUGxHNDJjWlFERFctTk5uQU0xS1c4NjhSY0xzVGtEaFlVV3pyVWdNb19rSnk5a01Xd00?oc=5",
-      "source": "The Guardian",
-      "summary": "",
-      "date": "2026-12-29T15:15:00.000Z"
-    },
-    {
-      "title": "Google says a hacker stole Gemini 4 Carbon and Hydrogen code",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS0IzMTlUYmFKTFFGUkc0ck5OUExMZ0Q1M3pVLXpUOVNMTHhMemNQeFBEenhkWjhsY3JuVDR1U3Vpa1BFZGVfVngxZmlYVF9XRzZ0eHIzTm44MlBJYjBxQVZpdzI1eDh4Wk05NWFyNmpTR1NZcllLOXNOSGVxZ0pMdzNvUGs?oc=5",
-      "source": "The Next Web",
-      "summary": "",
-      "date": "2026-12-29T15:12:06.000Z"
-    },
-    {
-      "title": "Hackers steal code for two Gemini AI models in cyberattack on Google",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQkJrYVlPQUNjR2l2NDhIZUxTczhzT1VfdVBPbmVDWXUxMHROQndDQTdkOTFILUctSTlRckc2YVZlOUVPMWtDMERXSmdvOWZyVFlQMlNWN1RZN3ViMnZHRzhFSl8tbGNNUjFtekFHalJZMmoxUzVKNjEyUUh1REJzYmFGOV9saGdQMG96MFlPU2xoSnk2SGc4VEJQVDd0bm1tY2FfTEJTYzBScXg2WTBrVA?oc=5",
-      "source": "CNBC",
-      "summary": "",
-      "date": "2026-12-29T15:04:38.000Z"
-    },
-    {
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5",
-      "source": "BleepingComputer",
-      "summary": "",
-      "date": "2026-12-29T15:00:16.000Z"
-    },
-    {
-      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY0liOU44S1hSTVBJQUp6S2pqMXhvdlc0Szg4TWdaSHBlUElkT2Zaei1YT1ZRVVotNFVxMWZ6aU1DbmtxUlJqWWl5djExU2lfRk1oeDJySlJfc1dNUWM3NXBKbGxPeDBzNlNVSDBGU2pzVEttNmw3Wi0zTDZHNG1XNkJIRVJXVGpSakt3VnVjVlFpMmPSAZgBQVVfeXFMTmVpWlhTdlB6Q2xuZG9JV0ppSFd0TGtieUtuOUpieTgtSk1YTHRHWXpoZmozXzFIWFhPMlU4emlJcllZcFFhYjBFd041dkdjclEySlp1a3ktTWE3djRxbEJ3LWd0VnpVTEp4azI5Y3lxcVd2WlM4VGlQTFN5Z1piZ29Ddm8wWE40YzdiM0U1cnQ5NkNvS200MnM?oc=5",
-      "source": "CNBC",
-      "summary": "",
-      "date": "2026-12-29T14:58:08.000Z"
-    },
-    {
-      "title": "Google says hacker stole code from 2 Gemini AI models",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTzRsTm5lVkp1SndjclNLMDdsUEl2aHF6TWstaFJIN1dDQnFQSXMtbUtkVFpua3lNdHhscjV0bGhzQUFKMGhzSk1hbTdsUmVncGNvWjZTY3IxY3RkSFFETmRQUEhkVm44MENZU2RYa1gtcWJLWnJBUEhsSmdjU2NhU0pCX2VjNHBLMzVJVjNNaHpWSlA0SFMzWGZJcUZydFFJNzVEemI0NTdid0hSaW5KeHRxVQ?oc=5",
-      "source": "Yahoo Finance",
-      "summary": "",
-      "date": "2026-12-29T14:39:05.000Z"
     }
   ]
 }
