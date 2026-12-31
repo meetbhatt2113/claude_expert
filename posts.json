@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-31T13:39:14.901Z",
+  "updatedAt": "2026-12-31T22:56:04.402Z",
   "posts": [
+    {
+      "title": "OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEFGMW1Ec3NVTzAyU3p0SGZGcW9mT0k5bERabS0tU1ZUaEd6c1VyWmNXSkxBdUFRbFA0R1hMY2N0a2pieEN3WkFxTEF2cF9QSmI2U1BDNlVCZ3RnSHpOTkZ1NUpsNml4TmNmSEtYR0VHRzFNaEozUzJpMVBsME93SWdHdkRRV0o2aV9rdjh3ZDM2WU5wVzdfNA?oc=5",
+      "source": "Business Insider",
+      "summary": "",
+      "date": "2026-12-31T18:19:00.000Z"
+    },
+    {
+      "title": "Anthropic stock is off to the best start of any giant US IPO since 1999",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUJsWmNTbENnUDQ0cjFIamxlM0ZydG1BbXNkR1pIRk5ObDBXNFY4Z3FXZG8zMDFJeXpUU0hQSmFIcHlXVUwzc2QtZndxVU1RV3NSR29DcVNuYzNjcklVaG9Gc1hxSGsxd0N5N3lXa3R4SkVyb3JFQzRQWERPWlN5d3lIaVZNUzNMSU1hUUQwWTZRQ1N5N0hVazNOaGVLdk1yYzIwaVpOV3BUZkdmWWdCNmR2SE9qcTV4SHA0TXFyMjB6YlV1eEFB?oc=5",
+      "source": "Yahoo Finance",
+      "summary": "",
+      "date": "2026-12-31T17:08:41.000Z"
+    },
+    {
+      "title": "I stopped asking ChatGPT the same questions every week; I automated them instead",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2xVNGx5cHR1eWdmR2t3Mkx0WHJJa3RwX1pfYnJocG14TDNuUGNuVnF6dlBuR3o0Y1VwbHR1N3hsV2VEMXphbnZ6NUlfRFJnMnFzVVJoRE0tN0pCXzJrck95azYyanpnVWdMVm9tZU9fZUFqRjBXd2lpTUtXUEJ1S1pLS2FRVGlCRWt5aXp3UDQwV2xlWjNrWA?oc=5",
+      "source": "Android Police",
+      "summary": "",
+      "date": "2026-12-31T16:00:17.000Z"
+    },
+    {
+      "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVAwVklhZm1yN3c2cmRBbEE2d1ZYOXFTSXdRSVN4Yy1KemsySExoeUpWMkpIV3ZEOWtTbnNJX1hYdF9kQlduVV8xNENrMjBHM2lGUzJNQzNJTFlIQXBYLU5TMm9YbXpVTTJnTHYtZ0hoemVpaTZTQk9FZjItMzJrX3k5SzhKQUlUdDFjam1Ja25TaE9uWjdERFBHYjhMaWlwYW12eU1NUXlUeHNYYVVvSXducDdlTHdqZnFfMHpMdTNnZ2VUa2VLbFdtT1BVRVpsU1BTSVd3?oc=5",
+      "source": "Yahoo Finance",
+      "summary": "",
+      "date": "2026-12-31T15:51:17.000Z"
+    },
+    {
+      "title": "Anthropic gives Microsoft a new kind of rival",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZzhxeTdXeGxQRXptb3pWNW0yYk1xZFNncUZrSlg2eVgxNFdydzBwNTdLeEtFM0ZyQTdmNWlscFJGamd6Q2hybkxTaVJSYWRtdExFQ25hcGI0MU91WVY4V0paQ3ZCLURNOC1RVGxwbTVlX0NRVUhqMHNkY3F3NE1IeDh1TlluUGZmM3ZHeXpmOGdoay1ZckdIcG1jbnJldw?oc=5",
+      "source": "Business Insider",
+      "summary": "",
+      "date": "2026-12-31T10:00:00.000Z"
+    },
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKMDhIZ3g5SW9RdmFCSHBWTFFPZ1k5dTlSUHBGVFR2VWc4bXhHRUpISUg3TDZjc2VWeWllNVlPeVA5b3RaaDRKOWRIV29pdXlyVlJRcWNzaVNmQXhYckhEVWFVY0h5YlNKYkJrVDZzNFpRVTBxUGdXRXBFRQ?oc=5",
+      "source": "The Hacker News",
+      "summary": "",
+      "date": "2026-12-31T08:51:00.000Z"
+    },
     {
       "title": "Generative AI in the Political Science Classroom: Bringing Politics Back In -",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcDlGSGRNYUNmYTk2THVrY0Y3aUwyT2t3LXVCY05RRTFTWWw2NzdzR01FVG1mMGVweTlJaTUzZFFfYWJQVzEycjJtU3VMdDBKMGFqWlFoU3ZISnVXSlRZa3ZIcmhfT0FxVjJjUlVaMXNUUlpzY2E5TlVDSU1qdEViWVo5SGJIbVI5ZFJ4WG41NHpXcElsOHRKTURBbTZNZFlQelBfTHl5MkVtQ1k?oc=5",
@@ -70,6 +112,13 @@
       "source": "Yahoo Finance",
       "summary": "",
       "date": "2026-12-30T18:50:59.000Z"
+    },
+    {
+      "title": "Update your Claude install to kill Anthropic's data theft",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVFvOHRPLVZmNW02WENuNUMxU21lc3JaR0R4MXdOUTc4QkJSR0ZSdmhuWEo0b1NWMUxVazJ5bXBtVUZ0M2pzdUlxTHhXX3RFd3VpTnRVVGJsd0ZuSUVmUVJZdlVfS2JnazZINGg3Y2lVLTRydENIQlhBeTdwbVI2bVl2WkxLT3ZxZXBjS3REMEhTSHJRMUJmTnpSdzJYcmFJ?oc=5",
+      "source": "AppleInsider",
+      "summary": "",
+      "date": "2026-12-30T18:49:05.000Z"
     },
     {
       "title": "I asked Gemini, ChatGPT, and Claude for my 2027 goals; one AI knew me best",
@@ -231,55 +280,6 @@
       "source": "ABC News - Breaking News, Latest News and Videos",
       "summary": "",
       "date": "2026-12-30T08:14:09.000Z"
-    },
-    {
-      "title": "Google says hacker stole code behind two of its Gemini AI models",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdjJpV3ZENmRLUE1NNWhNWENZbTVWOU1YSHY4NE02OFh2NWJGSlFwa1BqWHloekRSNXlNZmJDSWlvT1dDTWtqZFhwbXN6Y2pYX01FaXRMUTlGTU5IcmFjeHFIcXd1TC16UzlfQ2tZb1Zoc05ubzN2YVVtd1Z6ZEZYTmN4Z1JrVHk2SVdTUmxSbF9tOHNkVXZXWTQ5VHcyUzNQVFE?oc=5",
-      "source": "Euronews.com",
-      "summary": "",
-      "date": "2026-12-30T07:38:15.000Z"
-    },
-    {
-      "title": "Google says hackers stole code from Gemini AI models",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV1kxbGtxWVZDTm1mMUJGb2lOTmkxTjBHODRRYUlnN0VnUVJZZWMzUUNnQ0MybGZrVXcwWXZHN3NMOXctVE85dmIwNjJCREwyLXNFNkR6bWNBazQzNy1hcXhkSWRFN3VMbUZ1c3pmNjFwbU9DZDVHLWxHU2tZVFNkTG53VjMzdVhlUEdrekxKYmdiZ0tONEN6a2RCaW5EZ9IBowFBVV95cUxNZ1VUSWhoSmdzRkVKLWVVb3QtcjZ4bXdBSnVUNENKdExqZTAyTnA4ai0wM0lYNXVtYmlfUXQxR25LUHIzSERqSURaNnpNdC0yVGlSamJKenNMOE1LSFJwT1g5LXlJX3hONVIwaHFjeUQ2MjF0Y19oM1RoeS13SDA0aXhCTFV4X0VOREp6dTIxU0ZlTXpzejFVanN5WTZibkFjVUZ3?oc=5",
-      "source": "Al Jazeera",
-      "summary": "",
-      "date": "2026-12-30T06:07:25.000Z"
-    },
-    {
-      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1UDNNV2FyQXFsblQyQkp1TWRDNzk3TWMwejdkQTE4NTV5VUdocXA3RmI3Zm40SlZmQndGM0pzU3llejNueFdqTm5JazRBWFh3UEU5YW90bUw4UnNhbjJrcjN5aTdFY3ExWkJjVGhJeE9aNnZieGZ2a3pR0gF_QVVfeXFMTlczd1BydEMxNl9NU0JkOHU2al83RmVlNXFVNUJCTnAzcDdzaU9UWWpMdEo1ZTloMlh0UUg5MHdnTGxDeXdRWlREbU40d1p3Z0JoQlgydWxLdlhHQzNGQXYwWV93Q25ISGhEeGE0Uk5MS0QzOUpROXAzZ1RsUEpuMA?oc=5",
-      "source": "CNBC",
-      "summary": "",
-      "date": "2026-12-30T03:26:00.000Z"
-    },
-    {
-      "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5",
-      "source": "Axios",
-      "summary": "",
-      "date": "2026-12-30T02:17:39.000Z"
-    },
-    {
-      "title": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
-      "source": "Bloomberg.com",
-      "summary": "",
-      "date": "2026-12-30T01:32:00.000Z"
-    },
-    {
-      "title": "Hacker Stole Google Gemini AI Code",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMSWJxZVhBdHlNZFJFVXBlazlmVTFPeE5jRHFFYXhOT2xpOGJKX05peTNjb2YyUkd1QlFQSXRLYUVKZlphODZnVUlrdUcwYlkwWmF4NUVyNWhrYnVONHVId1dpbHlzdjV5Snk4QmNUNVhvNnJWNE5lUFdhcnQ?oc=5",
-      "source": "MacRumors",
-      "summary": "",
-      "date": "2026-12-30T00:48:00.000Z"
-    },
-    {
-      "title": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours.",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT2RrYk5KUDdVRUFEcHF0eDZ0VEtOWDIwQW5aNEV2Zzg4SVc5Mm1lLWtaOUJMWFR1OGNhbDdnWDlWdVdzWkxNU0s1d2hQbkkzYm1XaGlKRVdTN3hETmE3UG9TRE0wc3ZrQnBBVTFrYzY4clZ6RkdnVXVEMWpTdDY2MnR2OWpCWTVtTE1YMGIyV1FWVXVPYVFaX3RkZ2ZwdjhvWTVDNDVBUEVPdzFxbnF5Y3p6Um1FblBVMlFBSUlGVHk2Ul9mdGpiU2U1NGdwQQ?oc=5",
-      "source": "VentureBeat",
-      "summary": "",
-      "date": "2026-12-29T23:15:51.000Z"
     }
   ]
 }
