@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-30T23:04:20.372Z",
+  "updatedAt": "2026-12-31T04:14:44.480Z",
   "posts": [
+    {
+      "title": "Musk says SpaceX-Anthropic dispute resolved after cutoff",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3gtN1hIQXlRVkx2WnZEa0U2RnNJNVpSQ1ROVzN3ZnhuQk5VUnFLbnpvb3poT0s0OXl4cnR4S3l3MVRhdVdITk9JVVIxQlpvblRDSUZjQWVkbVZnSEJFUlFlVVNXOXB1U3NNZDRMNWVGNG12Q1Q4akJVeXpBNlJITC1wZFdNd0JCMFN0UHZVM0lFd2ItTmx6U09OONIBoAFBVV95cUxOZ2ZpR0JhTVJVa3lDTGI1Yk5NU0p3S1M4V0FoRGFOZlc4XzB0eWNINDdmRk1lcGlWblJNdUFsRFVTOG1iT09zcWVqQWxCVXEyajBwRTJoc24yX1dUVXNJRUdBZHl6MXlkNkFuREZvcnpkWmxlM2k1dGxDVTM4UzcxR2d2OGx1dWxFUTdrUHA2WjZibDVMWmNUeDBkNUMyY1c2?oc=5",
+      "source": "The Hill",
+      "summary": "",
+      "date": "2026-12-31T00:05:00.000Z"
+    },
+    {
+      "title": "SpaceX accused of training AI model on Anthropic’s Claude",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPckRWNnplalF4Qzd4YjhnbDNMOUtzdVZZV3FoWUYtNkh6ZzFJcW5Td1phclRyTnZkaDhZNmNlbzgxbFVsOG1UdFZ5bWE5YXdkWUV6NGxJV0tDaWtROHRRNVdUUTJJRDA2ZlRKRG5GRGVOUjFNZjI0dVYwc0gxNi0zTE9taWZ3clhwaVdCM29xcVFHRko2YzVBZVhpZDk?oc=5",
+      "source": "Semafor",
+      "summary": "",
+      "date": "2026-12-30T22:32:00.000Z"
+    },
     {
       "title": "Google hacked: Code stolen from two Gemini models",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5",
@@ -14,6 +28,13 @@
       "source": "Investor's Business Daily",
       "summary": "",
       "date": "2026-12-30T20:34:00.000Z"
+    },
+    {
+      "title": "Watch Hacker steals Gemini AI code, alarming security experts",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnZfY0dadHEteGFwUTk5N1JuOV80UHpTRUdrUXduYVFJOXNHNGdQbWZxcDE3VGtxVlp0OThlYWc1MVFESzJkVHBkVWtfLUkza1FxSlBUSDYzWVB5VllqNTFVTUlsb3Q4T3JucTZiTGVCWGVMLUVhVG00QXR5M2E5Y19PWVFxT0gycnZXM01jLU5HSzcyeEhYRkFjSU8zZVc5VUxQaXlQVzNibmtZRFE?oc=5",
+      "source": "Bloomberg.com",
+      "summary": "",
+      "date": "2026-12-30T20:25:39.000Z"
     },
     {
       "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
@@ -226,6 +247,13 @@
       "date": "2026-12-30T02:17:39.000Z"
     },
     {
+      "title": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
+      "source": "Bloomberg.com",
+      "summary": "",
+      "date": "2026-12-30T01:32:00.000Z"
+    },
+    {
       "title": "Hacker Stole Google Gemini AI Code",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMSWJxZVhBdHlNZFJFVXBlazlmVTFPeE5jRHFFYXhOT2xpOGJKX05peTNjb2YyUkd1QlFQSXRLYUVKZlphODZnVUlrdUcwYlkwWmF4NUVyNWhrYnVONHVId1dpbHlzdjV5Snk4QmNUNVhvNnJWNE5lUFdhcnQ?oc=5",
       "source": "MacRumors",
@@ -240,46 +268,18 @@
       "date": "2026-12-29T23:15:51.000Z"
     },
     {
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+      "source": "Reuters",
+      "summary": "",
+      "date": "2026-12-29T22:13:28.000Z"
+    },
+    {
       "title": "I replaced Google Search with Gemini on Android for a month; the experiment surprised me",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHJweTgzLUZOYXJZTXphb2ozemkzN3NhbVNwQTBzbnBtQ0RGUFZweE5pYVB4a2hiSGVpVmE0V1U2Qk1ZRVkwTF8tdUNtbzJha0dTQ09LUlJRajBEeWZtd0tPeFRTRFpQWF9HcGtWSHQ5M2IwcGpJVkJNeVNFM3gzR2pIb0FjYWx2M0RNYnFDR1NXYzlLcWQ3V19SaHhPZWNIaWdCcW12enlNUUF5OUxGaGZ1LTk?oc=5",
       "source": "Android Police",
       "summary": "",
       "date": "2026-12-29T22:00:17.000Z"
-    },
-    {
-      "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5",
-      "source": "The Guardian",
-      "summary": "",
-      "date": "2026-12-29T21:57:00.000Z"
-    },
-    {
-      "title": "Google Gemini models stolen in major AI code breach",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXU2Q2hXYTJIZU5YS0NLMk14N0N3a3V0SnU0VC1ia2NLVHJ6MjNZaWFzUGVrSm1VcE9GcWh0RUtORUxGaW81WDNFTmJvcERsdTJyRkloV2hQcWg4WkpkUV9zYnVncWtDSjYtSXNYUUNqc0ZIZVBINEhtUDhPdDRzbmpDMDR5NEtoZlVjQVpmXzFxSEVyeGR6MDBR?oc=5",
-      "source": "AppleInsider",
-      "summary": "",
-      "date": "2026-12-29T21:45:00.000Z"
-    },
-    {
-      "title": "Two of Google’s Most Powerful AI Models Were Hacked Over Christmas",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQazQzcTZ4N2ktTUxURGFzZEhNakdIRVZFM2VPbE16X3UzRWV1T2FuQkhFRmtxUGNmYjZGUWs1dFYxOTFNR2QxbHVZODQ5NGVwd2w0OVh2TzRwc1VlM0o2WDNYMThBSzhNaVBHcWVRWU5DZnE0V1Y5OUhaYkF3MXR6SGRqdzJTc2k0QkktUUs2U0tpMFowME1RT2loc1Y?oc=5",
-      "source": "Gizmodo",
-      "summary": "",
-      "date": "2026-12-29T21:30:28.000Z"
-    },
-    {
-      "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUkkyNlA2VlVRQ0ptUjRfWFpIUlNyOWFlZl93bE1qdlVQbkx0UHpSQ1lsd2pWTnJLOWNYOG5pOUlDRXBZNzMybXk5N0E2VHJ5elZtUUZpRDNYQ1RuNE8wc2xHVTZvUUZDRktvRVZhRnluYW93b21QbWtKVTBGZ1hfc3lzZ3VsZ2lkQ2ZkTDluNU9VZw?oc=5",
-      "source": "Decrypt",
-      "summary": "",
-      "date": "2026-12-29T20:34:57.000Z"
-    },
-    {
-      "title": "AI-free Haiku OS seeing lots of AI-related activity",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWEhaWF9ZZU5YbjNfS0F1UzNpc0R4LVV2VVZmakRNVUJ3b1J0RTBnWWlLTjVnRDFYUzZFbEZzVVVPTV9jSmhqNzVCV3FPZWphYUhMdVZDT01nblBaY2FnWTc4c0w5QzhBLU9RamVxbjdTdGJjbTZpLWVtNGIxNVcyQ3pORzI2MVAyc1R2U3kyb2JvUEhnQWxUQ1JqLVFOOU1JT3lfZ1RzZWhVX2xKM3h6VQ?oc=5",
-      "source": "The Register",
-      "summary": "",
-      "date": "2026-12-29T19:58:57.000Z"
     }
   ]
 }
