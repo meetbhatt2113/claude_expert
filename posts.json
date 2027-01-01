@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2027-01-01T04:33:33.717Z",
+  "updatedAt": "2027-01-01T14:08:11.793Z",
   "posts": [
+    {
+      "title": "I let ChatGPT choose where I hiked and slept for 2 weeks. A scare on a mountain made me realize I trusted it too much.",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ2lodXVvbl81M09fdEFFMmdqNzJIY3hOdUlueUgzcVJmb2piRmxWOWh2UmZFTWJRbVozTjA0Zk5ZS3l6c05aSUhzd1RVUzNual9UV0JHbTFzZEx6dWJrcnNjMGtyV3pZMmZ2OUlIVXV2Q21wQVlfOEtHSXV1ZmIzTkdzMzZJVXY0ZVZOU1RPU1VVU0xpa2t4dXRQWUhibl9hZmEyZHpoQQ?oc=5",
+      "source": "Business Insider",
+      "summary": "",
+      "date": "2027-01-01T09:41:00.000Z"
+    },
+    {
+      "title": "Gemini, January 2027: Your Monthly Horoscope",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTE4wRmZTU3NtWVJRQzZhbTB4SERYaW1aSHUwOUtqQjRlMXNkOXk3ZFRBQkkyRWZrbWliY1kyMWJicU1oRjRJcGhyelpGcG1uRnBCZFdObXRvOWEyM2lfOWNFWV96T1BCSnlEMlZnRzc5NzMzWkJ0emRkZ2Ffay1ZZw?oc=5",
+      "source": "VICE",
+      "summary": "",
+      "date": "2027-01-01T06:00:00.000Z"
+    },
+    {
+      "title": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWd2elhRdk1kdko3amowb1d1OVRGNHp6Xzhhc2hkUmR2TFMyMy1yeGFmTnBFdTdIQURycWdta3ZudFNMVGJLVDBEMVFRMGNOa3RBcm83aXRUZ3pkSzNuNi1DSkVMUXR4YWxITXRmZ292MUJBU011Ml94MzhyWG0yQzdoVUxvNHoyaVZ0bldubzhLUVhLRWJuM3A0Nm95djRoWlB3dVRteklqOXR5YmlaT096UkE4eWQ1RjBZ?oc=5",
+      "source": "Forbes",
+      "summary": "",
+      "date": "2027-01-01T05:05:12.000Z"
+    },
+    {
+      "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1QxMEJjVVpFOHRFQTRCbHNYUDlENzVzWC1fRlBNS1dEY1d2a2xUMEhzaWJvV3l6b0pmcGo4RVVQY2dLNllxbDB5ZDVKRklXemM3cURxR3haNUpBMU5ENmp1LURURE1HQlh0X3UwZkJjMmNOT0VaZDVNaldOQ0EyRU1WaEhtMzVkZUMtMkswZFhxWmZZNXJkdXlaNlg?oc=5",
+      "source": "Business Insider",
+      "summary": "",
+      "date": "2027-01-01T04:53:00.000Z"
+    },
+    {
+      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+      "source": "Reuters",
+      "summary": "",
+      "date": "2027-01-01T03:14:44.000Z"
+    },
     {
       "title": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUotUlBod3FWSFhteF9uZjFsVXZlN3d4LWdfUWNCU0V2Wl9ucndDcUNWYjg2NnlTM3lXd0dfUG05c3VHMVdheHNfTEhibExHM2t2QThCSUltTXJQVWtWVjV1MDI4ZkhsMWhreFoxYk5DRFFlbDItSlRCVHptdFM3b3NmZE50WWxFdHJXc3lONUNxZk9w?oc=5",
@@ -14,6 +49,13 @@
       "source": "NewsNation",
       "summary": "",
       "date": "2027-01-01T01:51:33.000Z"
+    },
+    {
+      "title": "A scam center was about to sell him for $15,000. He asked ChatGPT for help",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlhnWFpMSDZJS1NRcV9uMlNpVnN2dGFMaDlKS0xZY25ZNE50UEVhSGJ3TG5pdEluUHdxWkticWI3bGZMZC1GQjJBSV8xUVlyMFhJbTBlX0ZuY3UyaUR5ekFPdHp5Z3ZOWkFnWW82R0JVYWtKZjdzV3lPN1l0bmxYc2wyQ3RrNm9POFozbUVEenlqZHB4b2RTYjJkNUVZM1FQeEg3clhR?oc=5",
+      "source": "AP News",
+      "summary": "",
+      "date": "2026-12-31T20:27:00.000Z"
     },
     {
       "title": "OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex",
@@ -238,48 +280,6 @@
       "source": "InsideEVs",
       "summary": "",
       "date": "2026-12-30T13:28:59.000Z"
-    },
-    {
-      "title": "Ex-FBI official on Gemini code: why build it ‘when you can steal it’",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NT0w3M0Z5R0RabUIyRmV6Q2Y3ci1nLU5pOGk2c1ZxS2ZnZmtKb1ZrZ3ZTWHFncWhZbGdJeHlueFYxbTRTX3hWMnlZTTNxdXE1eGd6STlfWFk2MVVGNHZVa1RPeUpGaHlscGNLT1F2NzBjdmkxTW1Sbw?oc=5",
-      "source": "The Next Web",
-      "summary": "",
-      "date": "2026-12-30T13:05:45.000Z"
-    },
-    {
-      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbHpJRE9Qck1rdHdZcXB1N3NmSV9Mam1nWXRiMkgxRUN1cFB2NDB0Ql9CUzZhbjZ0QkpsZDROcVU2Tm1wVkF2RHNHMjlPNzA0dFNMZ014cFhCYkNOOHM5RE4xOW41ZUNZUnFGdFVGWDdYWDJpSkk3T3NITVloejNyMkRZWGQydi11elpaTHg1Z3lpaEhaLUhuSUhKdnRWMEk?oc=5",
-      "source": "The Decoder",
-      "summary": "",
-      "date": "2026-12-30T11:21:33.000Z"
-    },
-    {
-      "title": "AI encryption fears grow as Google investigates Gemini code theft",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWTlJXzd0OWRZRHEtcGE5V0w0ajdfOTVGRjVucW1iQ2hBdDFocE5CVFJuNnBuVi1tWWsyRVRSM1N6cEUwX2d4SnduNW5adFdWQlFHQ3FNYllETTJ3S0ZGeTdSakNYbkxBbkg0YW9lTDNIZGZmRGQxbXVXM3RsTldXejdqdWp6NU9iNExMaXJfUDNTX1RlVlpZeEdKS0ZMbmlXVTdFVmt4QVdzWEZMUFhnZTg0Mk5xQQ?oc=5",
-      "source": "Los Angeles Times",
-      "summary": "",
-      "date": "2026-12-30T11:00:00.000Z"
-    },
-    {
-      "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of a 'material cybersecurity incident'",
-      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPMzlWaUF4NlphS3JKWnczalRkV3A3X1pKVEpZOG5mQVIzbGVwNTdEaHh6U3hoUGhMLWFPTndRdl9EQjRLZThNVC1xRXRPMEZOUzlRS3B1anhwZ2xkZ0QtUVZMaHJ2UndxckFVMTl1ZHhnTXNRUjkwaU41UjFtUlM0NmJwQm5fTVdOUFBsUHFMWktOWk1XeTdGdWpjT1pVdlEyV29uUXdTN1VZTjNtRjBUNm1ZTVRVd0xHTzMtQ2hSWWRxSlJLYXlxbGdveVNQTEhwazJESldUWHJhZnZBOGFEc0w5eXNpUUpMdHk0OVVaQWl1OTF5VGJ6Z1FGM0J4UEZ0Mi1LaTgzUGtmNXBGVVVBRGVHYkFUQTAzck13MlRMcWYwSlhOZ0pyZlotdGlZU2MwbF84UFQtTkpfeHNLZDlueXpET0N6QVBjakE?oc=5",
-      "source": "Tom's Hardware",
-      "summary": "",
-      "date": "2026-12-30T11:00:00.000Z"
-    },
-    {
-      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5",
-      "source": "AP News",
-      "summary": "",
-      "date": "2026-12-30T10:46:00.000Z"
-    },
-    {
-      "title": "Google's Gemini AI code stolen by unknown hacker on Christmas",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JLM09uQm5SVlQ2ekthTWsxeFl3U2sydlY2TlRGMXQ1VnRSUzNnRmdDRjhsVURrN0JQcHRaYWJZUUxnU0tocDZRSFJaMW5ESGduZVpwRnRISFFfSVZYcWR0NmFUelBSbkdqQlpEdG9vUnh2SEpkZS1XZjBiYXJhVm1jZmJBS3PSAYcBQVVfeXFMTmxWTHpfZVZuS3ltTzdYRTBxTm9GWGpwN2RZVGR5dE9mSzlROW5vel83emYzLTdxbVZKNVI2a05QNlA0c0QtR251bTRXaHhrc1Y0N2U0aEgtN2JZTVd4VFVSZ3g2MTFkRVBRRFE2VVVORHNsNXNILUkxZm03QVZZTjFQOFJVVDlZ?oc=5",
-      "source": "DW.com",
-      "summary": "",
-      "date": "2026-12-30T10:08:17.000Z"
     }
   ]
 }
