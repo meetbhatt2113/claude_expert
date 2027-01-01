@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-31T22:56:04.402Z",
+  "updatedAt": "2027-01-01T04:33:33.717Z",
   "posts": [
+    {
+      "title": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUotUlBod3FWSFhteF9uZjFsVXZlN3d4LWdfUWNCU0V2Wl9ucndDcUNWYjg2NnlTM3lXd0dfUG05c3VHMVdheHNfTEhibExHM2t2QThCSUltTXJQVWtWVjV1MDI4ZkhsMWhreFoxYk5DRFFlbDItSlRCVHptdFM3b3NmZE50WWxFdHJXc3lONUNxZk9w?oc=5",
+      "source": "SiliconANGLE",
+      "summary": "",
+      "date": "2027-01-01T01:56:00.000Z"
+    },
+    {
+      "title": "‘If you’re Sarah, who am I?’ Therapist says ChatGPT took on her identity",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWlLckhXcnlDbHF3ZjVoeF9SZmVBbnZpWWR4RkdndVVfckpyS1I2bE1WVWFQS0h1UTdxS2NfeVV2R3pDZ09qVWxnXzBhV0lVX2dUS2R4eWFRcUo0WWxqQ0RwWDVvOGdRVGtQb2REaTFIOUxqb0hUMlh1QlYxU05xWUx3UzVkQjJPOWfSAY8BQVVfeXFMTXJqOERrN0JGMDFvRnZwWUxxeGJNc0ItY0oxT240eU9fcnZYQzFmX1BwY1NVYzlNdjdvMUtBejdOZ1FBS2x4aUt5aFM0VlZfYjNmMkRwOVZWcF9oQllRakY5VE9GY1dPaWpsYVVWeGZxOUI5RHpmSjUyNUZ0NWJqS0VfWHplQWFnbFk0MndJSjQ?oc=5",
+      "source": "NewsNation",
+      "summary": "",
+      "date": "2027-01-01T01:51:33.000Z"
+    },
     {
       "title": "OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEFGMW1Ec3NVTzAyU3p0SGZGcW9mT0k5bERabS0tU1ZUaEd6c1VyWmNXSkxBdUFRbFA0R1hMY2N0a2pieEN3WkFxTEF2cF9QSmI2U1BDNlVCZ3RnSHpOTkZ1NUpsNml4TmNmSEtYR0VHRzFNaEozUzJpMVBsME93SWdHdkRRV0o2aV9rdjh3ZDM2WU5wVzdfNA?oc=5",
@@ -105,6 +119,13 @@
       "source": "Mashable",
       "summary": "",
       "date": "2026-12-30T19:29:31.000Z"
+    },
+    {
+      "title": "SpaceX Reportedly Used Anthropic's AI Models To Train Grok",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY0ZmMHVYSzcxRU5Xc0NxSmw0RkF5elBDXzQ0NUNEWTF0UlBPX0FibzFiZXZ2SlhyVmtucy1KMmd6ZXFnTnZpbnRJRXMyMHRUMFYwQkxyNjNxZnAtLTBRWmM4dFQ1THlUZFlSeUpRME55YmtKT3ZsVUNyZjBSeXFWbVdxZmQ1b3dvZEhqanFRMWJnQnJ0Wmc?oc=5",
+      "source": "Engadget",
+      "summary": "",
+      "date": "2026-12-30T18:56:55.000Z"
     },
     {
       "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
@@ -259,27 +280,6 @@
       "source": "DW.com",
       "summary": "",
       "date": "2026-12-30T10:08:17.000Z"
-    },
-    {
-      "title": "Bugatti Creates One-Off W16 Mistral Royale Inspired By A Legendary Classic",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40NzNRVG92dWhWVlBaSXVpYUx3Z1E2ekw2UzZxMzBrRzk0Q0Fscks2MXo5R044LUtodFBtRHlvSlJaNVBxWE5FdklicDJsdGMyOVU0eGN4eklDV0pXVkhoWHN6RGFyNTRHX1lCS0dqZG03YkpJMUE?oc=5",
-      "source": "Motor1.com",
-      "summary": "",
-      "date": "2026-12-30T09:44:20.000Z"
-    },
-    {
-      "title": "Hacker copied code for two Gemini AI models, Google says",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbEpyQkxfdDBBdmFMb0I2TjBXdV81cFVMMmtjTndFczdTRExWUm1WNVMwaVB3VjFyV0VESWZva3IxM3RjemVpbUlFR1FCQXdMOUliZldjU0tLSV93QUxuaW56Nm9JaDkwWDMtY0ZDUVVxUXZQNEMwQmtHOHkyTDR2bGRtMmlicEcyNU12UEhxMWJUUjhReUxMV1ZHNXV6OWU1N2IzMmZB?oc=5",
-      "source": "France 24",
-      "summary": "",
-      "date": "2026-12-30T08:16:15.000Z"
-    },
-    {
-      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - ABC News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1hOdk1jQXEwb0ZTSl81R1BRRnFKVXV3MS1zcm1hOWQ5dlV0MGhzS0xabUhfNnY0VnVFU0xzaW9CMzl6QjJZaUIwcVZHUEFtOGtWRVZfVXJqdjV0dEdVMDlMZVNwWDFzRjlPRm1IZ1RCeVNVRlZZYzg4MnZwRV9SMVFDWloyaFZkaEVPQ1A2Q1Z1cnctQWF5Vk5wZGs5cVhYS2fSAacBQVVfeXFMUHhJT1BkS2t6VlY0SVRWaVN2bk5pWGRObEhpXzJqSm1HRTNlN2pyS1Y1ZkZSeXR0cFRjSGNpRVZtbXEtaWhUbVc2T0s5RFdoNlpYZWhDR0U5V21QYVNkckxyUUZaSlRXa3VBX2J3M055QXlkOHU4RWNzb2pOYmhweVdBXzVuaGZyUDdaRElQY281b2xLaFoydWtxa2ZLM1h2RGk1Mk1YdXc?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "summary": "",
-      "date": "2026-12-30T08:14:09.000Z"
     }
   ]
 }
