@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:59:07.465Z",
+  "updatedAt": "2027-01-02T03:59:10.350Z",
   "posts": [
     {
       "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
@@ -7,6 +7,13 @@
       "source": "The Verge",
       "summary": "",
       "date": "2027-01-01T16:56:47.000Z"
+    },
+    {
+      "title": "Google Maps Is Getting Gemini AI In CarPlay",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
+      "source": "InsideEVs",
+      "summary": "",
+      "date": "2027-01-01T15:01:59.000Z"
     },
     {
       "title": "Anthropic's data scandal grows as more tracking tools surface",
@@ -70,6 +77,13 @@
       "source": "NewsNation",
       "summary": "",
       "date": "2027-01-01T01:51:33.000Z"
+    },
+    {
+      "title": "How much energy and water does a ChatGPT answer use? OpenAI says it depends heavily on the request - ABC News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb0d6M1gyeGFLYnB5X0hhUEduWjBOSVNlV2ozRXNUeEJTSzhCMEJqaDRDOFdfTzJXcFhPSzd5UGZEM1Q3cUVNVHY2X2tPRVZQcWhBQnRFT2w2NU5RWXVjUDNlYkZzNG9VLXhPUFY2TUI4cTFROHVFNFl3bDd5SDV4Y3JKMUNXM1pMUVJsWFpabkl3VmVnMUVDVFdLRWdQMEVqOUpNM0I3blVUNWZJ0gGyAUFVX3lxTE9mZ1pkWDBaV05MSUg0N0JqbFlrVzN2YkVNT3hZNVdLRGY2ZnNNRUpUMElwZk5vTi1BNnl5SzhsZzJNaU5QTjc4NUZPSGt5V0owTzFCaWtXdzBkNjIta2tJeGlwMWV1TWVJSmdLdFVid0VpZzhrOExTcnBmT2tRMlpOZ04zRzdvaG1WQm1kZkV4NDBZMFVmR0t3cFY0VDVQQ1ZvZ0wxLVJzZHQ4Z2lfT2JLNXc?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "summary": "",
+      "date": "2026-12-31T23:40:12.000Z"
     },
     {
       "title": "A scam center was about to sell him for $15,000. He asked ChatGPT for help",
@@ -161,6 +175,13 @@
       "source": "The Hill",
       "summary": "",
       "date": "2026-12-31T00:05:00.000Z"
+    },
+    {
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters | Amazon Web Services",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVUVOUzYtT0RPbVlvSGlWblljSGJyZlRHMkdPTGRoQTQtM1JrOTdfdERLN3ZvNjc5eEZhNGttbTRycDN2SHhEYjl3STB3NmpTWTlTMGpvd2ExN19FZ012eWtXcU5ZbjBVNXk0aWF1S0hjdHNacWdfdGtMREpfOGMtcHlVN0dYb09sMFNhZzIzS2tLSml5TmxjQURUX3J3MlRsR0tmbnRkZnhWYjhqYlZESWVLSldfeGNMWlZ2ZUpsYVZzUVVENUEtOHRkZmdfcDAzbHNMNE1CeUNwWmdiaXk1MUhJSkVyWmNoWkZrYXJMMmkxOHRhc0tQY2ZfNWs5THdOZ2VaSA?oc=5",
+      "source": "Amazon Web Services",
+      "summary": "",
+      "date": "2026-12-30T23:30:18.000Z"
     },
     {
       "title": "SpaceX accused of training AI model on Anthropic’s Claude",
@@ -259,27 +280,6 @@
       "source": "CNBC",
       "summary": "",
       "date": "2026-12-30T17:20:35.000Z"
-    },
-    {
-      "title": "Hacker steals Google's powerful AI code, feds search for attacker",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTVxdzFQYmphdllaUHB6b2xDWDU0MTN6a29CUzZZTWhvZm1kaU4tZkpxTkJ2bE9CcncxNkJ6emluT1RUZl85YXhJb0xCdkhHaEp4UjZQb0VqSUsyWDdERC15eFZqcHpqRXNnNmNDaVMweXktRHhXWnZDUFJTRnpQd0JSRzEwSXM1aGFIWV93R0h1dmlUcG9rZWRaSnBScUw0UWY0dFFSTjFXdlFx?oc=5",
-      "source": "NPR",
-      "summary": "",
-      "date": "2026-12-30T17:16:54.000Z"
-    },
-    {
-      "title": "SpaceX stopped using Anthropic's AI to train Grok after getting caught, NYT reports",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYkVObThZazRSTzI4YmYyY2ZhdmI0Ny1OS2QtMlF4MWthRXYyMXJ1SlZPU2llU3pXc05waGhaOXhSRURSUzhRTjh0SXdaYk15SFFPSFhKN2RTa1E1YTZYakJvSlpmZ19FN3FfeVgzcmUxaVRCY01temRnNUg1U0VJb2xUWEstZ3RhaHFqRUU4NHhZS09ncElWal9ycExuVVRVejNBUURVTUNsU2tyZUtTYXVwajQ3VnNMNzl3cUVtTUd4bFY2YkhiTmpVTU9vZ1BOcUxtZmhURWU?oc=5",
-      "source": "Yahoo Finance",
-      "summary": "",
-      "date": "2026-12-30T16:40:29.000Z"
-    },
-    {
-      "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fc0xQTFVhZ2c1M2FWQ3FNVFBVV3NObS1MazJyUW9VenlEM09wbGpBbmlWbVBMTVN4ZUpoSWRVaF8zZEdvR2R3a0dRTkw1bzV2MHRCMXA4Rm9Oa244YWlnUllYTnR3Si1fMExSLWJPcWR3VmphNjNYUXpadjc?oc=5",
-      "source": "Electrek",
-      "summary": "",
-      "date": "2026-12-30T16:08:00.000Z"
     }
   ]
 }
